@@ -1,43 +1,48 @@
-# 资源下载
+---
+title: Downloads
+description: Training decks for management, internal teams and supplier onboarding, plus links to templates
+---
 
-本页提供尽职调查系列培训材料的下载，涵盖管理层汇报、内部团队培训及供应商导入三类演示文稿。
+# Downloads
 
-:::warning 使用前请注意
-本页所有可下载文件（演示文稿、模板、问卷等）**仅供参考，不构成法律意见**。文件内容基于公开资料编制，可能不反映最新法规修订。在正式使用前，请由具备资质的合规或法律专业人员进行审核，并以各适用法规的官方原文为准。
+Training materials for the due diligence series: three presentation decks for management briefings, internal team training and supplier onboarding.
+
+::: warning Before you use them
+All downloadable files on this page (presentations, templates, questionnaires) are **for reference only and are not legal advice**. They are based on public sources and may not reflect the latest changes in the law. Have them reviewed by a qualified compliance or legal professional before formal use, and rely on the official text of each applicable law.
 :::
 
 ---
 
-## PPT 演示文稿
+## PowerPoint decks
 
-以下演示文稿均为 PowerPoint (.pptx) 格式，可按需修改为企业品牌样式。
+All decks are PowerPoint (.pptx) files you can restyle with your own branding. **They are currently in Chinese only.**
 
-| 文件 | 用途 | 受众 | 幻灯片数 |
-|------|------|------|---------|
-| [📊 管理层商业案例](/downloads/ppt/01_management_business_case_zh.pptx) | 向高管/董事会汇报，说明开展供应链尽职调查的必要性、监管压力、风险敞口及投资回报 | CEO、CFO、董事会 | ~14 张 |
-| [📋 内部团队培训](/downloads/ppt/02_internal_team_training_zh.pptx) | 为采购、合规、工厂管理团队讲解尽职调查方法论、六大支柱、SAQ与审核流程 | 采购/合规/运营团队 | ~20 张 |
-| [🏭 供应商导入培训](/downloads/ppt/03_supplier_onboarding_zh.pptx) | 向供应商工厂管理层介绍合规期望、SCoC要求、SAQ填写方式及审核流程 | 供应商管理层 | ~15 张 |
+| File | Purpose | Audience | Slides |
+|------|---------|----------|--------|
+| [📊 Management business case (Chinese)](/downloads/ppt/01_management_business_case_zh.pptx) | Brief executives or the board on why supply chain due diligence is needed: regulatory pressure, risk exposure and return on investment | CEO, CFO, board | ~14 |
+| [📋 Internal team training (Chinese)](/downloads/ppt/02_internal_team_training_zh.pptx) | Teach sourcing, compliance and factory management teams the due diligence method, the six topics, SAQs and the audit process | Sourcing, compliance and operations teams | ~20 |
+| [🏭 Supplier onboarding (Chinese)](/downloads/ppt/03_supplier_onboarding_zh.pptx) | Explain to supplier management what is expected: the supplier code of conduct, how to fill in the SAQ, and the audit process | Supplier management | ~15 |
 
-::: tip 使用建议
-- 演示前请将"[演讲者姓名/职位]"和"[日期]"占位符替换为实际信息
-- 可根据企业情况调整数据和案例
-- 如需中英文双语版本，可参考英文指南内容自行改编
+::: tip Tips
+- Replace the "[speaker name / title]" and "[date]" placeholders before presenting.
+- Adapt the figures and cases to your company.
+- For an English or bilingual version, adapt the slides using the English guides on this site, such as the [Due Diligence Handbook](/en/dd-guide).
 :::
 
 ---
 
-## 模板文件
+## Templates
 
-模板文件请访问 **[模板总览](/zh/templates/)** 页面，包含：
+Templates are on the **[template overview (Chinese)](/zh/templates/)** page:
 
-- 供应商行为准则（SCoC）
-- 供应商自评问卷（SAQ）
-- 审核前文件请求清单
-- 访谈问题库
-- 操作表单与政策模板
+- Supplier code of conduct
+- Supplier self-assessment questionnaire (SAQ)
+- Pre-audit document request list
+- Interview question bank
+- Forms and policy templates
 
 ---
 
-## 行业专项模板
+## Industry templates
 
-各行业专项模板请访问 **[行业模板总览](/zh/industry/)** 页面，涵盖服装与纺织、消费电子、食品农业、化工危险品、建筑工程五大行业。
+Industry-specific templates are on the **[industry template overview (Chinese)](/zh/industry/)** page, covering garments and textiles, consumer electronics, food and agriculture, chemicals and hazardous goods, and construction.
