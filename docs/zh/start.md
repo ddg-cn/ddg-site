@@ -69,11 +69,11 @@ flowchart LR
 
 | 步骤 | 要回答的问题 | 不做的后果 | 指南 | 工具 | 模板 |
 |-|-|-|-|-|-|
-| **① 政策与管理体系** | 谁负责？承诺了什么？ | 问卷第一页就答不上来 | [尽责管理实操指南](/zh/dd-guide) 第一章 | [制度文件一致性检查](/zh/tools/policy-qc) | [政策模板](/zh/templates/policies)、[供应商行为准则](/zh/templates/supplier-code) |
+| **① 政策与管理体系** | 谁负责？承诺了什么？ | 问卷第一页就答不上来 | [尽责管理实操指南](/zh/dd-guide) 第4章 | [制度文件一致性检查](/zh/tools/policy-qc) | [政策模板](/zh/templates/policies)、[供应商行为准则](/zh/templates/supplier-code) |
 | **② 识别与评估风险** | 风险在哪个国家、哪一级供应商、哪个议题？ | 看不见的风险最贵；进口禁令常常打在没摸清的上游 | [六大议题指南](#六大议题指南)、[国际法规框架](/zh/international/ddg) | [国家与地区参考](/zh/tools/country-ref)、[ESG 评级一览](/zh/tools/esg-glance) | [供应商自评问卷](/zh/templates/saq)、[行业问卷](/zh/industry/) |
 | **③ 停止、预防、减轻** | 怎么核实？怎么整改？ | 审核只找问题不跟进，同样的问题年年出现 | [六大议题指南](#六大议题指南) | [报告质检](/zh/tools/report-qc)、[SLCP 核查工具质检](/zh/tools/slcp-qc)、[碳足迹表格检查](/zh/tools/carbon-qc) | [审核文件清单](/zh/templates/audit-checklist)、[访谈问题库](/zh/templates/interview-questions)、[操作表单](/zh/templates/forms) |
-| **④ 跟踪成效** | 整改真的有效吗？ | 拿不出数据证明进步 | [尽责管理实操指南](/zh/dd-guide) 第六、七章 | [报告数据提取](/zh/tools/data-extract) | [操作表单](/zh/templates/forms) |
-| **⑤ 对外沟通** | 怎么向客户、监管和公众说明？ | 披露经不起追问，反成风险 | [尽责管理实操指南](/zh/dd-guide) 第七章 | [ESG 报告透镜](/zh/tools/esg-lens) | — |
+| **④ 跟踪成效** | 整改真的有效吗？ | 拿不出数据证明进步 | [尽责管理实操指南](/zh/dd-guide) 第7章 | [报告数据提取](/zh/tools/data-extract) | [操作表单](/zh/templates/forms) |
+| **⑤ 对外沟通** | 怎么向客户、监管和公众说明？ | 披露经不起追问，反成风险 | [尽责管理实操指南](/zh/dd-guide) 第8章 | [ESG 报告透镜](/zh/tools/esg-lens) | — |
 | **⑥ 补救** | 伤害已经发生，怎么弥补？ | 小纠纷变成群体事件或诉讼 | [申诉渠道](/zh/grievance-guide)、[负责任退出指南](/zh/exit-guide)、[负责任签约](/zh/contract-guide) | — | [退出核对清单](/zh/exit-checklist)、[退出政策范本](/zh/exit-policies) |
 
 ---
@@ -99,7 +99,7 @@ flowchart LR
 
 ### 我是买方（品牌、进口商、贸易公司）
 1. 读[全景图谱](/zh/ddg)，弄清范围。
-2. 用[尽责管理实操指南](/zh/dd-guide)第一至四章搭体系、给供应商评分。
+2. 用[尽责管理实操指南](/zh/dd-guide)第4、5章搭体系、给供应商评分。
 3. 用[供应商行为准则](/zh/templates/supplier-code)和[自评问卷](/zh/templates/saq)把要求传下去。
 4. 收到审核报告后，用[报告质检](/zh/tools/report-qc)和[报告数据提取](/zh/tools/data-extract)核对与汇总。
 
