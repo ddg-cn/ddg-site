@@ -3301,7 +3301,7 @@ UFLPA（2022年6月施行）规定：全部或部分在新疆生产的商品，�
 |[审核前文件请求清单 一（CSR）](/zh/templates/audit-checklist)|现场审核前30天发出|
 |[访谈问题库：工人保密访谈 / CSR管理层访谈 / 反强迫劳动专项](/zh/templates/interview-questions)|现场审核当天|
 |[整改行动计划（CAP）](/zh/templates/forms#表单三整改行动计划cap)|审核后发现项整改|
-|:::||
+:::
 
 ---
 
