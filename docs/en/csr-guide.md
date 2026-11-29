@@ -3312,7 +3312,7 @@ Paste the prompts below into Claude, ChatGPT or another AI to quickly generate C
 **Generate a labour SAQ:**
 
 ```
-You are a senior supply chain CSR auditor. Generate a labour compliance self-assessment questionnaire (SAQ) for a \\\\\\\[industry] factory,
+You are a senior supply chain CSR auditor. Generate a labour compliance self-assessment questionnaire (SAQ) for a [industry] factory,
 covering: working hours and rest days, wages and benefits, child labour and forced labour, freedom of association, occupational health and safety.
 For each question include: applicable standard (SA8000/SMETA/ILO convention number), required evidence documents, and a 0-1-2 scoring scale.
 Output: Markdown table, in English.
@@ -3321,16 +3321,16 @@ Output: Markdown table, in English.
 **Generate a worker interview question bank:**
 
 ```
-Generate a confidential worker interview question bank for an on-site audit of a \\\\\\\[industry] factory.
+Generate a confidential worker interview question bank for an on-site audit of a [industry] factory.
 Requirements: mainly open questions; cover working hours/wages/safety/grievance channels/accommodation.
-Mark each sensitive question with a \\\\\\\[Sensitive] tag, and add tips for the interviewer on how to handle it.
+Mark each sensitive question with a [Sensitive] tag, and add tips for the interviewer on how to handle it.
 Avoid leading questions. Output: annotated numbered list, in English.
 ```
 
 **Generate a corrective action plan (CAP):**
 
 ```
-Generate a corrective action plan template for the following audit finding: \\\\\\\[paste finding description].
+Generate a corrective action plan template for the following audit finding: [paste finding description].
 Structure: root cause analysis (5 Whys) → immediate corrective action (7 days) → systemic corrective action (90 days) → preventive measures → evidence required for completion.
 ```
 
