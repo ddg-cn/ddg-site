@@ -6,8 +6,8 @@ hero:
   tagline: An operational manual for Compliance, Procurement, and ESG professionals.
   actions:
     - theme: brand
-      text: SCDD Practical Guide
-      link: /en/ddg
+      text: Start here
+      link: /en/start
     - theme: alt
       text: 中文版
       link: /zh/

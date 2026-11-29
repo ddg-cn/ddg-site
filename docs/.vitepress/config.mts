@@ -13,20 +13,94 @@ export default withMermaid(defineConfig({
       link: '/en/',
       themeConfig: {
         nav: [
-          { text: 'Home', link: '/en/' },
-          { text: 'Guides', link: '/en/ddg' },
+          { text: 'Start here', link: '/en/start' },
+          { text: 'Guides', items: [
+            { text: 'Overview', link: '/en/ddg' },
+            { text: 'Due Diligence Handbook', link: '/en/dd-guide' },
+            { text: 'CSR Auditing', link: '/en/csr-guide' },
+            { text: 'Environmental Compliance', link: '/en/env-guide' },
+            { text: 'Supply Chain Security', link: '/en/security-guide' },
+            { text: 'IP Protection', link: '/en/ip-guide' },
+            { text: 'Ethics & Financial Resilience', link: '/en/ethics-guide' },
+          ]},
+          { text: 'Tools', link: '/en/tools' },
+          { text: 'About', link: '/en/about' },
         ],
         sidebar: [
           {
+            text: 'Start here',
             items: [
-              { text: 'Overview', link: '/en/ddg' },
-              { text: 'CSR Auditing', link: '/en/csr-guide' },
-              { text: 'Environmental Compliance Auditing', link: '/en/env-guide' },
-              { text: 'Supply Chain Security Compliance', link: '/en/security-guide' },
-              { text: 'IP Protection & Anti-Counterfeiting', link: '/en/ip-guide' },
-              { text: 'Business Ethics & Financial Resilience', link: '/en/ethics-guide' },
-              { text: 'Due Diligence Handbook', link: '/en/dd-guide' },
+              { text: 'Why, what and how', link: '/en/start' },
+              { text: 'Overview: six topics, DD and BCM', link: '/en/ddg' },
+            ],
+          },
+          {
+            text: '1. Policy and management',
+            collapsed: true,
+            items: [
+              { text: '📘 Due Diligence Handbook', link: '/en/dd-guide' },
+              { text: '🧰 Policy Consistency Check', link: '/en/policy-qc' },
+            ],
+          },
+          {
+            text: '2. Identify and assess',
+            collapsed: true,
+            items: [
+              { text: '🧰 Country Reference', link: '/en/country-ref' },
+              { text: '🧰 ESG Ratings at a Glance', link: '/en/esg-glance' },
+              { text: '🧰 Social Compliance Programs', link: '/en/peer-programs' },
+            ],
+          },
+          {
+            text: '3. Cease, prevent, mitigate',
+            collapsed: true,
+            items: [
+              { text: '📘 CSR Auditing', link: '/en/csr-guide' },
+              { text: '📘 Environmental Compliance', link: '/en/env-guide' },
+              { text: '📘 Supply Chain Security', link: '/en/security-guide' },
+              { text: '📘 IP Protection', link: '/en/ip-guide' },
+              { text: '📘 Ethics & Financial Resilience', link: '/en/ethics-guide' },
+              { text: '🧰 Report QC', link: '/en/report-qc' },
+              { text: '🧰 SLCP Verifier Tool QC', link: '/en/slcp-qc' },
+              { text: '🧰 Carbon Footprint Form Check', link: '/en/carbon-qc' },
+              { text: '🧰 Farm Produce Carbon', link: '/en/farm-carbon' },
+            ],
+          },
+          {
+            text: '4. Track',
+            collapsed: true,
+            items: [
+              { text: '🧰 Report Data Extractor', link: '/en/data-extract' },
+            ],
+          },
+          {
+            text: '5. Communicate',
+            collapsed: true,
+            items: [
+              { text: '🧰 ESG Report Lens', link: '/en/esg-lens' },
+            ],
+          },
+          {
+            text: '6. Remediate',
+            collapsed: true,
+            items: [
+              { text: '📘 Grievance Channels', link: '/en/grievance-guide' },
+              { text: '📘 Responsible Exit Guide', link: '/en/exit-guide' },
+              { text: '📄 Responsible Exit Checklist', link: '/en/exit-checklist' },
+              { text: '📄 Sample Exit Policies', link: '/en/exit-policies' },
+              { text: '📘 Responsible Contracting', link: '/en/contract-guide' },
+            ],
+          },
+          {
+            text: 'Reference',
+            collapsed: true,
+            items: [
+              { text: 'All tools', link: '/en/tools' },
+              { text: 'Cost Guide', link: '/en/cost-guide' },
+              { text: 'AI prompts', link: '/en/ai-prompts' },
+              { text: 'Downloads', link: '/en/downloads' },
               { text: 'Glossary', link: '/en/glossary' },
+              { text: 'All pages', link: '/en/toc' },
             ],
           },
         ],
@@ -38,85 +112,122 @@ export default withMermaid(defineConfig({
       link: '/zh/',
       themeConfig: {
         nav: [
-          { text: '首页', link: '/zh/' },
+          { text: '从这里开始', link: '/zh/start' },
           { text: '指南', items: [
+            { text: '全景图谱', link: '/zh/ddg' },
+            { text: '尽责管理实操指南', link: '/zh/dd-guide' },
             { text: '劳工与社会责任', link: '/zh/csr-guide' },
             { text: '环境合规', link: '/zh/env-guide' },
             { text: '供应链安全', link: '/zh/security-guide' },
             { text: '知识产权保护', link: '/zh/ip-guide' },
             { text: '商业道德与财务韧性', link: '/zh/ethics-guide' },
-            { text: '尽职调查', link: '/zh/dd-guide' },
           ]},
+          { text: '工具', link: '/zh/tools/' },
+          { text: '模板', link: '/zh/templates/' },
+          { text: '案例', link: '/zh/cases/' },
           { text: '关于/联系', link: '/zh/about' },
         ],
         sidebar: [
-          // ─── 总览 ──────────────────────────────────────────────
           {
-            text: '总览',
-            collapsed: true,
+            text: '从这里开始',
             items: [
-              { text: '六大支柱', link: '/zh/ddg' },
-              { text: '关于我们 / 联系我们', link: '/zh/about' },
-              { text: '服务条款', link: '/zh/terms' },
-            ],
-          },
-
-          // ─── 六大支柱指南 ─────────────────────────────────────
-          {
-            text: '劳工与社会责任',
-            collapsed: true,
-            items: [
-              { text: '审核指南', link: '/zh/csr-guide' },
-              { text: '🌎 国际实践参考', link: '/zh/international/csr' },
+              { text: '为什么、做什么、怎么做', link: '/zh/start' },
+              { text: '全景图谱：六大议题与BCM', link: '/zh/ddg' },
             ],
           },
           {
-            text: '环境合规',
+            text: '① 政策与管理体系',
             collapsed: true,
             items: [
-              { text: '审核指南', link: '/zh/env-guide' },
-              { text: '🌎 国际实践参考', link: '/zh/international/env' },
+              { text: '📘 尽责管理实操指南', link: '/zh/dd-guide' },
+              { text: '📄 政策模板', link: '/zh/templates/policies' },
+              { text: '📄 供应商行为准则', link: '/zh/templates/supplier-code' },
+              { text: '🧰 制度文件一致性检查', link: '/zh/tools/policy-qc' },
             ],
           },
           {
-            text: '供应链安全',
+            text: '② 识别与评估风险',
             collapsed: true,
             items: [
-              { text: '审核指南', link: '/zh/security-guide' },
-              { text: '🌎 国际实践参考', link: '/zh/international/security' },
+              { text: '📘 国际法规框架', link: '/zh/international/ddg' },
+              { text: '📄 供应商自评问卷（SAQ）', link: '/zh/templates/saq' },
+              { text: '📄 行业专项模板', link: '/zh/industry/' },
+              { text: '🧰 国家与地区参考', link: '/zh/tools/country-ref' },
+              { text: '🧰 气候与ESG评级一览', link: '/zh/tools/esg-glance' },
+              { text: '🧰 社会责任审核项目一览', link: '/zh/tools/peer-programs' },
             ],
           },
           {
-            text: '知识产权保护',
+            text: '③ 停止、预防与减轻',
             collapsed: true,
             items: [
-              { text: '审核指南', link: '/zh/ip-guide' },
-              { text: '🌎 国际实践参考', link: '/zh/international/ip' },
+              { text: '📘 劳工与社会责任', link: '/zh/csr-guide' },
+              { text: '📘 环境合规', link: '/zh/env-guide' },
+              { text: '📘 供应链安全', link: '/zh/security-guide' },
+              { text: '📘 知识产权保护', link: '/zh/ip-guide' },
+              { text: '📘 商业道德与财务韧性', link: '/zh/ethics-guide' },
+              { text: '📘 欧盟电池法实操指南', link: '/zh/eubr-dd-guide' },
+              {
+                text: '🌎 国际实践参考',
+                collapsed: true,
+                items: [
+                  { text: '劳工与社会责任', link: '/zh/international/csr' },
+                  { text: '环境合规', link: '/zh/international/env' },
+                  { text: '供应链安全', link: '/zh/international/security' },
+                  { text: '知识产权保护', link: '/zh/international/ip' },
+                  { text: '商业道德', link: '/zh/international/ethics' },
+                ],
+              },
+              { text: '📄 审核前文件清单', link: '/zh/templates/audit-checklist' },
+              { text: '📄 访谈问题库', link: '/zh/templates/interview-questions' },
+              { text: '🧰 报告质检', link: '/zh/tools/report-qc' },
+              { text: '🧰 SLCP 核查工具质检', link: '/zh/tools/slcp-qc' },
+              { text: '🧰 碳足迹表格检查', link: '/zh/tools/carbon-qc' },
+              { text: '🧰 农产品碳足迹计算器', link: '/zh/tools/farm-carbon' },
             ],
           },
           {
-            text: '商业道德与财务韧性',
+            text: '④ 跟踪成效',
             collapsed: true,
             items: [
-              { text: '审核指南', link: '/zh/ethics-guide' },
-              { text: '🌎 国际实践参考', link: '/zh/international/ethics' },
+              { text: '📄 操作表单（含CAP）', link: '/zh/templates/forms' },
+              { text: '🧰 报告数据提取', link: '/zh/tools/data-extract' },
             ],
           },
-
-          // ─── 供应链尽职调查 ───────────────────────────────────
           {
-            text: '供应链尽职调查',
+            text: '⑤ 对外沟通',
             collapsed: true,
             items: [
-              { text: '实操指南', link: '/zh/dd-guide' },
-              { text: '欧盟电池法实操指南', link: '/zh/eubr-dd-guide' },
-              { text: '🌎 国际法规框架', link: '/zh/international/ddg' },
+              { text: '🧰 ESG 报告透镜', link: '/zh/tools/esg-lens' },
+              { text: '📄 演示文稿下载', link: '/zh/downloads' },
+            ],
+          },
+          {
+            text: '⑥ 补救',
+            collapsed: true,
+            items: [
+              { text: '📘 申诉渠道', link: '/zh/grievance-guide' },
+              { text: '📘 负责任退出指南', link: '/zh/exit-guide' },
+              { text: '📄 负责任退出核对清单', link: '/zh/exit-checklist' },
+              { text: '📄 负责任退出政策范本', link: '/zh/exit-policies' },
+              { text: '📘 负责任签约', link: '/zh/contract-guide' },
+            ],
+          },
+          {
+            text: '参考',
+            collapsed: true,
+            items: [
+              { text: '全部工具', link: '/zh/tools/' },
+              { text: '全部模板', link: '/zh/templates/' },
+              { text: '案例研究', link: '/zh/cases/' },
               { text: '💰 尽职调查成本', link: '/zh/cost-guide' },
+              { text: '用AI生成定制文件', link: '/zh/ai-prompts' },
+              { text: '指南生成器', link: '/zh/guide-builder/' },
+              { text: '名词解释', link: '/zh/glossary' },
+              { text: '全站内容目录', link: '/zh/toc' },
+              { text: '关于我们 / 服务条款', link: '/zh/about' },
             ],
           },
-
-          // ─── 参考资源 ─────────────────────────────────────────
-          { text: '名词解释', link: '/zh/glossary' },
         ],
       },
     },

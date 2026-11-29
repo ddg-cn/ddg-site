@@ -2,6 +2,7 @@
 title: Responsible Exit Guide
 description: Ending a business relationship, closing or relocating a factory responsibly - for buyers and factories, with Chinese law, sanctions and import bans, checklists and templates
 outline: [2, 3]
+pageClass: exit-guide
 head:
   - - meta
     - name: robots
@@ -17,6 +18,32 @@ import { closureItems } from '../components/exit/checklists.js'
 import GlanceBars from '../components/GlanceBars.vue'
 import D, { series, TERMS, termValues } from '../components/exit/data.js'
 </script>
+
+<style>
+/* Exit guide: business-blue shading instead of grey/indigo */
+.exit-guide .vp-doc {
+  --vp-c-bg-soft: #eaf2fb;
+  --vp-c-default-soft: #dbe8f7;
+  --vp-c-brand-soft: #dbe8f7;
+  --vp-c-tip-soft: #eaf2fb;
+  --vp-custom-block-tip-bg: #eaf2fb;
+  --vp-custom-block-info-bg: #eaf2fb;
+  --vp-custom-block-details-bg: #eaf2fb;
+  --vp-code-block-bg: #eaf2fb;
+}
+.dark .exit-guide .vp-doc {
+  --vp-c-bg-soft: #16253a;
+  --vp-c-default-soft: #1d3050;
+  --vp-c-brand-soft: #1d3050;
+  --vp-c-tip-soft: #16253a;
+  --vp-custom-block-tip-bg: #16253a;
+  --vp-custom-block-info-bg: #16253a;
+  --vp-custom-block-details-bg: #16253a;
+  --vp-code-block-bg: #16253a;
+}
+.exit-guide .vp-doc th { background-color: #d6e4f5; }
+.dark .exit-guide .vp-doc th { background-color: #1d3050; }
+</style>
 
 # Responsible Exit Guide
 

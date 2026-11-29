@@ -6,8 +6,8 @@ hero:
   tagline: 面向合规、采购与ESG专业人员的作业手册
   actions:
     - theme: brand
-      text: 供应链尽责管理实操指南
-      link: /zh/ddg
+      text: 从这里开始
+      link: /zh/start
     - theme: alt
       text: Switch to English
       link: /en/
