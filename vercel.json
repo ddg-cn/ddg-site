@@ -42,6 +42,36 @@
       "source": "/en/tools/",
       "destination": "/en/tools.html",
       "permanent": false
+    },
+    {
+      "source": "/en/:sec(cases|guide-builder|industry|international|templates)/:path*",
+      "destination": "/zh/:sec/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/en/:p(dd-toolkit|eubr-dd-guide|industry-specific-dd-guide):ext(.html)?",
+      "destination": "/zh/:p",
+      "permanent": false
+    },
+    {
+      "source": "/en/tools/:t(bsci-qc|carbon-qc|cdp-qc|clarity-qc|country-ref|data-extract|ecovadis-qc|esg-glance|esg-lens|farm-carbon|peer-programs|policy-qc|rba-qc|report-qc|slcp-qc|smeta-qc):ext(.html)?",
+      "destination": "/en/:t",
+      "permanent": false
+    },
+    {
+      "source": "/zh/:t(bsci-qc|carbon-qc|cdp-qc|clarity-qc|country-ref|data-extract|ecovadis-qc|esg-glance|esg-lens|farm-carbon|peer-programs|policy-qc|rba-qc|report-qc|slcp-qc|smeta-qc):ext(.html)?",
+      "destination": "/zh/tools/:t",
+      "permanent": false
+    },
+    {
+      "source": "/zh/tools.html",
+      "destination": "/zh/tools/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/ex.html",
+      "destination": "/zh/",
+      "permanent": false
     }
   ],
   "headers": [

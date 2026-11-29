@@ -1397,7 +1397,7 @@ CBP 已发布外国制造商 MSC 的官方中文（繁体）版：<https://www.c
 |[供应商自评问卷 E节（信息安全）](/zh/templates/saq)|年度安全评估|
 |[审核前文件请求清单 三（安全与数据合规）](/zh/templates/audit-checklist)|现场审核前30天发出|
 |[访谈问题库：IT安全访谈](/zh/templates/interview-questions)|现场审核当天|
-|[整改行动计划（CAP）](/zh/templates/forms#表单三整改行动计划cap)|审核后发现项整改|
+|[整改行动计划（CAP）](/zh/templates/forms#表单三-整改行动计划-cap)|审核后发现项整改|
 |:::||
 
 ---

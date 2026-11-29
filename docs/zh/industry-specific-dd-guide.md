@@ -2036,9 +2036,9 @@ Note: CSRD ESRS, ISSB IFRS S2, and TCFD are technically separate frameworks but 
 |[供应商行为准则（SCoC）全套条款](/zh/templates/supplier-code)|供应商准入；合同附件|
 |[供应商自评问卷（SAQ）全套：A-H节](/zh/templates/saq)|年度供应商评估；准入审查|
 |[审核前文件请求清单（全部五类审核）](/zh/templates/audit-checklist)|综合尽职调查|
-|[供应商矿产申报/不含矿产声明](/zh/templates/forms#表单五供应商矿产申报不含矿产声明)|冲突矿产溯源（第6章）|
-|[财务预警升级申请表](/zh/templates/forms#表单七财务预警升级申请表)|财务健康监控|
-|[整改行动计划（CAP）](/zh/templates/forms#表单三整改行动计划cap)|审核后发现项整改|
+|[供应商矿产申报/不含矿产声明](/zh/templates/forms#表单五-供应商矿产申报-不含矿产声明)|冲突矿产溯源（第6章）|
+|[财务预警升级申请表](/zh/templates/forms#表单七-财务预警升级申请表)|财务健康监控|
+|[整改行动计划（CAP）](/zh/templates/forms#表单三-整改行动计划-cap)|审核后发现项整改|
 |:::||
 
 ---

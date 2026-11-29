@@ -14,9 +14,9 @@
 
 | 文件 | 用途 | 受众 | 幻灯片数 |
 |------|------|------|---------|
-| [📊 管理层商业案例](/downloads/ppt/01_management_business_case_zh.pptx) | 向高管/董事会汇报，说明开展供应链尽职调查的必要性、监管压力、风险敞口及投资回报 | CEO、CFO、董事会 | ~14 张 |
-| [📋 内部团队培训](/downloads/ppt/02_internal_team_training_zh.pptx) | 为采购、合规、工厂管理团队讲解尽职调查方法论、六大支柱、SAQ与审核流程 | 采购/合规/运营团队 | ~20 张 |
-| [🏭 供应商导入培训](/downloads/ppt/03_supplier_onboarding_zh.pptx) | 向供应商工厂管理层介绍合规期望、SCoC要求、SAQ填写方式及审核流程 | 供应商管理层 | ~15 张 |
+| <a href="/downloads/ppt/01_management_business_case_zh.pptx" download>📊 管理层商业案例</a> | 向高管/董事会汇报，说明开展供应链尽职调查的必要性、监管压力、风险敞口及投资回报 | CEO、CFO、董事会 | ~14 张 |
+| <a href="/downloads/ppt/02_internal_team_training_zh.pptx" download>📋 内部团队培训</a> | 为采购、合规、工厂管理团队讲解尽职调查方法论、六大支柱、SAQ与审核流程 | 采购/合规/运营团队 | ~20 张 |
+| <a href="/downloads/ppt/03_supplier_onboarding_zh.pptx" download>🏭 供应商导入培训</a> | 向供应商工厂管理层介绍合规期望、SCoC要求、SAQ填写方式及审核流程 | 供应商管理层 | ~15 张 |
 
 ::: tip 使用建议
 - 演示前请将"[演讲者姓名/职位]"和"[日期]"占位符替换为实际信息

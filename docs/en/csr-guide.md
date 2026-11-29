@@ -3299,7 +3299,7 @@ These templates match the content of this guide and can be used directly in soci
 |[Supplier Self-Assessment Questionnaire Section B (Labour and CSR) (Chinese)](/zh/templates/saq)|Annual supplier assessment|
 |[Pre-audit document request list Part 1 (CSR) (Chinese)](/zh/templates/audit-checklist)|Send 30 days before the on-site audit|
 |[Interview question bank: confidential worker interviews / CSR management interviews / forced labour focus (Chinese)](/zh/templates/interview-questions)|On the day of the on-site audit|
-|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三整改行动计划cap)|Corrective action on findings after the audit|
+|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三-整改行动计划-cap)|Corrective action on findings after the audit|
 :::
 
 ---

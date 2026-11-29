@@ -1397,7 +1397,7 @@ These templates match this guide and can be used directly in supply chain securi
 |[Supplier self-assessment questionnaire, Section E (information security) (Chinese)](/zh/templates/saq)|Annual security assessment|
 |[Pre-audit document request list, Part 3 (security and data compliance) (Chinese)](/zh/templates/audit-checklist)|Send 30 days before the on-site audit|
 |[Interview question bank: IT security interview (Chinese)](/zh/templates/interview-questions)|On the audit day|
-|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三整改行动计划cap)|Corrective action on findings after the audit|
+|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三-整改行动计划-cap)|Corrective action on findings after the audit|
 |:::||
 
 ---

@@ -1153,15 +1153,15 @@ ISO 37001（反贿赂管理体系）和 ISO 37002（举报管理体系）对上�
 |[供应商自评问卷 D节（道德）/ G节（财务）](/zh/templates/saq)|第二章 / 第五六章|
 |[审核前文件请求清单 五（道德与财务）](/zh/templates/audit-checklist)|第八章 审核指引|
 |[访谈问题库：财务负责人 / 合规负责人 / 采购负责人](/zh/templates/interview-questions)|第八章|
-|[利益冲突申报表](/zh/templates/forms#表单一利益冲突申报表)|第三章 利益冲突管理|
-|[礼品与招待台账](/zh/templates/forms#表单二礼品与招待台账单笔记录表)|第三章 礼品招待|
-|[整改行动计划（CAP）](/zh/templates/forms#表单三整改行动计划cap)|第八章 审核结果处置|
-|[制裁名单筛查记录表](/zh/templates/forms#表单四制裁名单筛查记录表)|第四章 制裁合规|
-|[财务预警升级申请表](/zh/templates/forms#表单七财务预警升级申请表)|第六章 财务尽调|
-|[反贿赂与反腐败政策（模板）](/zh/templates/policies#政策一反贿赂与反腐败政策)|第二章|
-|[礼品与招待政策（模板）](/zh/templates/policies#政策二礼品与招待政策)|第三章|
-|[利益冲突政策（模板）](/zh/templates/policies#政策三利益冲突政策)|第三章|
-|[举报人保护政策（模板）](/zh/templates/policies#政策四举报人保护政策)|第七章 举报机制|
+|[利益冲突申报表](/zh/templates/forms#表单一-利益冲突申报表)|第三章 利益冲突管理|
+|[礼品与招待台账](/zh/templates/forms#表单二-礼品与招待台账-单笔记录表)|第三章 礼品招待|
+|[整改行动计划（CAP）](/zh/templates/forms#表单三-整改行动计划-cap)|第八章 审核结果处置|
+|[制裁名单筛查记录表](/zh/templates/forms#表单四-制裁名单筛查记录表)|第四章 制裁合规|
+|[财务预警升级申请表](/zh/templates/forms#表单七-财务预警升级申请表)|第六章 财务尽调|
+|[反贿赂与反腐败政策（模板）](/zh/templates/policies#政策一-反贿赂与反腐败政策)|第二章|
+|[礼品与招待政策（模板）](/zh/templates/policies#政策二-礼品与招待政策)|第三章|
+|[利益冲突政策（模板）](/zh/templates/policies#政策三-利益冲突政策)|第三章|
+|[举报人保护政策（模板）](/zh/templates/policies#政策四-举报人保护政策)|第七章 举报机制|
 |:::||
 
 ---

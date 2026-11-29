@@ -525,7 +525,7 @@ CAP（Corrective Action Plan / 纠正行动计划）是供应商在审核后提�
 |[模板库](/zh/templates/)|可直接下载使用的 SAQ、CAP、SCoC、审核清单模板（Word / Excel / PDF）|
 |[成本指南](/zh/cost-guide)|各类审核、认证、合规体系建设的费用基准数据|
 |[行业指南](/zh/industry/)|服装纺织、消费电子、食品农业、化工危品、建筑施工专项合规指引|
-|[国际法规速查](/zh/international/)|LkSG、CSDDD、UFLPA、EUDR、UK MSA 等主要法规条款摘要|
+|[国际法规速查](/zh/international/ddg)|LkSG、CSDDD、UFLPA、EUDR、UK MSA 等主要法规条款摘要|
 |DD Tools（Streamlit 应用）|配套工具：AI Template Builder、供应商风险打分、CAP 追踪看板（联系项目团队获取访问权限）|
 
 :::info 持续更新

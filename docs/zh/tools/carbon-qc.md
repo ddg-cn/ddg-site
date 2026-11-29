@@ -53,7 +53,7 @@ import CarbonQc from '../../components/CarbonQc.vue'
 
 还没有表格，或客户表格未被识别？请下载对应标准的表格，填写后拖到上方检查。表格为中英双语，含填写说明（附该标准的要求）、研究信息和清单三个工作表，清单会自动计算排放量和 DQR。填好的表格在**自动**模式下按其对应的标准检查。
 
-[欧盟电池](/tools/carbon-templates/pcf-form-battery.xlsx) · [PEF](/tools/carbon-templates/pcf-form-pef.xlsx) · [ISO 14067](/tools/carbon-templates/pcf-form-iso14067.xlsx) · [GHG Protocol](/tools/carbon-templates/pcf-form-ghg.xlsx) · [PACT](/tools/carbon-templates/pcf-form-pact.xlsx) · [Catena-X](/tools/carbon-templates/pcf-form-catenax.xlsx) · [TfS](/tools/carbon-templates/pcf-form-tfs.xlsx)
+<a href="/tools/carbon-templates/pcf-form-battery.xlsx" download>欧盟电池</a> · <a href="/tools/carbon-templates/pcf-form-pef.xlsx" download>PEF</a> · <a href="/tools/carbon-templates/pcf-form-iso14067.xlsx" download>ISO 14067</a> · <a href="/tools/carbon-templates/pcf-form-ghg.xlsx" download>GHG Protocol</a> · <a href="/tools/carbon-templates/pcf-form-pact.xlsx" download>PACT</a> · <a href="/tools/carbon-templates/pcf-form-catenax.xlsx" download>Catena-X</a> · <a href="/tools/carbon-templates/pcf-form-tfs.xlsx" download>TfS</a>
 
 其他表格按列名识别，列的顺序不限：材料或组件名称、用量、排放因子，以及（如有）数据来源、数据集、地理、TeR / GeR / TiR / P 和 DQR（可用简写、英文全称如 "Technological representativeness" 或中文名称如"技术代表性"）。支持 Excel（.xlsx、.xlsm、.xls、.xlsb）和 CSV。
 

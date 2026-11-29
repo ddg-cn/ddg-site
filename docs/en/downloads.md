@@ -19,9 +19,9 @@ All decks are PowerPoint (.pptx) files you can restyle with your own branding. *
 
 | File | Purpose | Audience | Slides |
 |------|---------|----------|--------|
-| [📊 Management business case (Chinese)](/downloads/ppt/01_management_business_case_zh.pptx) | Brief executives or the board on why supply chain due diligence is needed: regulatory pressure, risk exposure and return on investment | CEO, CFO, board | ~14 |
-| [📋 Internal team training (Chinese)](/downloads/ppt/02_internal_team_training_zh.pptx) | Teach sourcing, compliance and factory management teams the due diligence method, the six topics, SAQs and the audit process | Sourcing, compliance and operations teams | ~20 |
-| [🏭 Supplier onboarding (Chinese)](/downloads/ppt/03_supplier_onboarding_zh.pptx) | Explain to supplier management what is expected: the supplier code of conduct, how to fill in the SAQ, and the audit process | Supplier management | ~15 |
+| <a href="/downloads/ppt/01_management_business_case_zh.pptx" download>📊 Management business case (Chinese)</a> | Brief executives or the board on why supply chain due diligence is needed: regulatory pressure, risk exposure and return on investment | CEO, CFO, board | ~14 |
+| <a href="/downloads/ppt/02_internal_team_training_zh.pptx" download>📋 Internal team training (Chinese)</a> | Teach sourcing, compliance and factory management teams the due diligence method, the six topics, SAQs and the audit process | Sourcing, compliance and operations teams | ~20 |
+| <a href="/downloads/ppt/03_supplier_onboarding_zh.pptx" download>🏭 Supplier onboarding (Chinese)</a> | Explain to supplier management what is expected: the supplier code of conduct, how to fill in the SAQ, and the audit process | Supplier management | ~15 |
 
 ::: tip Tips
 - Replace the "[speaker name / title]" and "[date]" placeholders before presenting.

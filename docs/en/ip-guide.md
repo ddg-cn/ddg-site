@@ -1115,8 +1115,8 @@ The templates below match this guide and can be used directly in IP protection w
 |[Supplier self-assessment questionnaire, Section F (IP protection) (Chinese)](/zh/templates/saq)|Annual IP assessment|
 |[Pre-audit document request list, Part 4 (IP compliance) (Chinese)](/zh/templates/audit-checklist)|Send 30 days before on-site audit|
 |[Interview question bank: IP interviews (Chinese)](/zh/templates/interview-questions)|On the audit day|
-|[IP incident report form (Chinese)](/zh/templates/forms#表单六知识产权事件报告表)|Fill in within 24 hours of finding an IP incident|
-|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三整改行动计划cap)|Corrective action on findings after the audit|
+|[IP incident report form (Chinese)](/zh/templates/forms#表单六-知识产权事件报告表)|Fill in within 24 hours of finding an IP incident|
+|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三-整改行动计划-cap)|Corrective action on findings after the audit|
 |:::||
 
 ---

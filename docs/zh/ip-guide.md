@@ -1113,8 +1113,8 @@ WTO《与贸易有关的知识产权协定》（TRIPS）第51–60条要求成�
 |[供应商自评问卷 F节（IP保护）](/zh/templates/saq)|年度IP评估|
 |[审核前文件请求清单 四（IP合规）](/zh/templates/audit-checklist)|现场审核前30天发出|
 |[访谈问题库：知识产权访谈](/zh/templates/interview-questions)|现场审核当天|
-|[知识产权事件报告表](/zh/templates/forms#表单六知识产权事件报告表)|发现IP事件时24小时内填报|
-|[整改行动计划（CAP）](/zh/templates/forms#表单三整改行动计划cap)|审核后发现项整改|
+|[知识产权事件报告表](/zh/templates/forms#表单六-知识产权事件报告表)|发现IP事件时24小时内填报|
+|[整改行动计划（CAP）](/zh/templates/forms#表单三-整改行动计划-cap)|审核后发现项整改|
 |:::||
 
 ---

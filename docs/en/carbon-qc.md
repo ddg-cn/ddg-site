@@ -53,7 +53,7 @@ Sources: [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/legal-content/EN/
 
 No form yet, or a customer form the checker does not read? Download the form for your standard, fill it in and drop it above. The forms are bilingual (English / Chinese). Each has an instructions sheet with the standard's rules, a study information sheet and an inventory sheet that works out the emissions and the DQR. A filled form is checked against its own standard under **Automatic**.
 
-[EU battery](/tools/carbon-templates/pcf-form-battery.xlsx) · [PEF](/tools/carbon-templates/pcf-form-pef.xlsx) · [ISO 14067](/tools/carbon-templates/pcf-form-iso14067.xlsx) · [GHG Protocol](/tools/carbon-templates/pcf-form-ghg.xlsx) · [PACT](/tools/carbon-templates/pcf-form-pact.xlsx) · [Catena-X](/tools/carbon-templates/pcf-form-catenax.xlsx) · [TfS](/tools/carbon-templates/pcf-form-tfs.xlsx)
+<a href="/tools/carbon-templates/pcf-form-battery.xlsx" download>EU battery</a> · <a href="/tools/carbon-templates/pcf-form-pef.xlsx" download>PEF</a> · <a href="/tools/carbon-templates/pcf-form-iso14067.xlsx" download>ISO 14067</a> · <a href="/tools/carbon-templates/pcf-form-ghg.xlsx" download>GHG Protocol</a> · <a href="/tools/carbon-templates/pcf-form-pact.xlsx" download>PACT</a> · <a href="/tools/carbon-templates/pcf-form-catenax.xlsx" download>Catena-X</a> · <a href="/tools/carbon-templates/pcf-form-tfs.xlsx" download>TfS</a>
 
 Other forms are read by their column headers, in any order: a material or component name, a quantity, an emission factor, and data source, dataset, geography, TeR / GeR / TiR / P and DQR where present (short codes, full names such as "Technological representativeness" or Chinese names such as 技术代表性). Excel (.xlsx, .xlsm, .xls, .xlsb) and CSV are accepted.
 

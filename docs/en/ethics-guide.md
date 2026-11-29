@@ -1155,15 +1155,15 @@ These templates match this guide and can be used directly in day-to-day procurem
 |[Supplier self-assessment questionnaire Section D (ethics) / Section G (finance) (Chinese)](/zh/templates/saq)|Chapter 2 / Chapters 5 and 6|
 |[Pre-audit document request list, Part 5 (ethics and finance) (Chinese)](/zh/templates/audit-checklist)|Chapter 8 Audit guidance|
 |[Interview question bank: finance head / compliance head / purchasing head (Chinese)](/zh/templates/interview-questions)|Chapter 8|
-|[Conflict of interest declaration form (Chinese)](/zh/templates/forms#表单一利益冲突申报表)|Chapter 3 Conflict of interest management|
-|[Gifts and hospitality register (Chinese)](/zh/templates/forms#表单二礼品与招待台账单笔记录表)|Chapter 3 Gifts and hospitality|
-|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三整改行动计划cap)|Chapter 8 Handling audit results|
-|[Sanctions screening record form (Chinese)](/zh/templates/forms#表单四制裁名单筛查记录表)|Chapter 4 Sanctions compliance|
-|[Financial early-warning escalation form (Chinese)](/zh/templates/forms#表单七财务预警升级申请表)|Chapter 6 Financial due diligence|
-|[Anti-bribery and anti-corruption policy (template) (Chinese)](/zh/templates/policies#政策一反贿赂与反腐败政策)|Chapter 2|
-|[Gifts and hospitality policy (template) (Chinese)](/zh/templates/policies#政策二礼品与招待政策)|Chapter 3|
-|[Conflict of interest policy (template) (Chinese)](/zh/templates/policies#政策三利益冲突政策)|Chapter 3|
-|[Whistleblower protection policy (template) (Chinese)](/zh/templates/policies#政策四举报人保护政策)|Chapter 7 Speak-up mechanism|
+|[Conflict of interest declaration form (Chinese)](/zh/templates/forms#表单一-利益冲突申报表)|Chapter 3 Conflict of interest management|
+|[Gifts and hospitality register (Chinese)](/zh/templates/forms#表单二-礼品与招待台账-单笔记录表)|Chapter 3 Gifts and hospitality|
+|[Corrective action plan (CAP) (Chinese)](/zh/templates/forms#表单三-整改行动计划-cap)|Chapter 8 Handling audit results|
+|[Sanctions screening record form (Chinese)](/zh/templates/forms#表单四-制裁名单筛查记录表)|Chapter 4 Sanctions compliance|
+|[Financial early-warning escalation form (Chinese)](/zh/templates/forms#表单七-财务预警升级申请表)|Chapter 6 Financial due diligence|
+|[Anti-bribery and anti-corruption policy (template) (Chinese)](/zh/templates/policies#政策一-反贿赂与反腐败政策)|Chapter 2|
+|[Gifts and hospitality policy (template) (Chinese)](/zh/templates/policies#政策二-礼品与招待政策)|Chapter 3|
+|[Conflict of interest policy (template) (Chinese)](/zh/templates/policies#政策三-利益冲突政策)|Chapter 3|
+|[Whistleblower protection policy (template) (Chinese)](/zh/templates/policies#政策四-举报人保护政策)|Chapter 7 Speak-up mechanism|
 |:::||
 
 ---

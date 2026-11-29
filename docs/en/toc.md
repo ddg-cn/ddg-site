@@ -28,12 +28,12 @@ This page lists all content within the site. It is designed for first-time visit
 
 | Page | Content |
 | :--- | :--- |
-| [**Global Framework Overview**](/en/international/ddg) | Quick lookup for **LkSG, CSDDD, UFLPA, and EUDR** clauses. |
-| [**CSR International Practice**](/en/international/csr) | Comparative analysis of SA8000, SMETA, and ILO Conventions. |
-| [**Environmental Int'l Practice**](/en/international/env) | ISO 14001, EUDR, REACH, and **CBAM** global frameworks. |
-| [**Security International Practice**](/en/international/security) | C-TPAT, AEO, and ISO 28000 international frameworks. |
-| [**IP International Practice**](/en/international/ip) | TRIPS and IP enforcement comparison across jurisdictions. |
-| [**Ethics International Practice**](/en/international/ethics) | Comparison of FCPA, UK Bribery Act, and OECD Conventions. |
+| [**Global Framework Overview** (Chinese)](/zh/international/ddg) | Quick lookup for **LkSG, CSDDD, UFLPA, and EUDR** clauses. |
+| [**CSR International Practice** (Chinese)](/zh/international/csr) | Comparative analysis of SA8000, SMETA, and ILO Conventions. |
+| [**Environmental Int'l Practice** (Chinese)](/zh/international/env) | ISO 14001, EUDR, REACH, and **CBAM** global frameworks. |
+| [**Security International Practice** (Chinese)](/zh/international/security) | C-TPAT, AEO, and ISO 28000 international frameworks. |
+| [**IP International Practice** (Chinese)](/zh/international/ip) | TRIPS and IP enforcement comparison across jurisdictions. |
+| [**Ethics International Practice** (Chinese)](/zh/international/ethics) | Comparison of FCPA, UK Bribery Act, and OECD Conventions. |
 
 ---
 
@@ -42,17 +42,17 @@ This page lists all content within the site. It is designed for first-time visit
 ### 🔍 Auditor Toolkit
 | Template | Usage |
 | :--- | :--- |
-| [**Template Overview**](/en/templates/) | Categorized navigation for all available templates. |
-| [**Pre-audit Document Request**](/en/templates/audit-checklist) | List for suppliers (categorized by Essential vs. Reference). |
-| [**Worker Interview Bank**](/en/templates/interview-questions) | On-site interview questions and open-ended design principles. |
-| [**Operational Forms**](/en/templates/forms) | COI, Gift Logs, CAP, Sanctions, Minerals, IP, and Finance. |
-| [**Policy Templates**](/en/templates/policies) | Anti-bribery, Gifts, Conflict of Interest, and Whistleblower. |
+| [**Template Overview** (Chinese)](/zh/templates/) | Categorized navigation for all available templates. |
+| [**Pre-audit Document Request** (Chinese)](/zh/templates/audit-checklist) | List for suppliers (categorized by Essential vs. Reference). |
+| [**Worker Interview Bank** (Chinese)](/zh/templates/interview-questions) | On-site interview questions and open-ended design principles. |
+| [**Operational Forms** (Chinese)](/zh/templates/forms) | COI, Gift Logs, CAP, Sanctions, Minerals, IP, and Finance. |
+| [**Policy Templates** (Chinese)](/zh/templates/policies) | Anti-bribery, Gifts, Conflict of Interest, and Whistleblower. |
 
 ### 🏭 Supplier Resource Pack
 | Template | Usage |
 | :--- | :--- |
-| [**Supplier Code of Conduct (SCoC)**](/en/templates/supplier-code) | Foundation for communicating compliance expectations. |
-| [**Self-Assessment (SAQ)**](/en/templates/saq) | Standardized annual compliance self-evaluation questionnaire. |
+| [**Supplier Code of Conduct (SCoC)** (Chinese)](/zh/templates/supplier-code) | Foundation for communicating compliance expectations. |
+| [**Self-Assessment (SAQ)** (Chinese)](/zh/templates/saq) | Standardized annual compliance self-evaluation questionnaire. |
 
 ---
 
@@ -61,11 +61,11 @@ This page lists all content within the site. It is designed for first-time visit
 
 | Industry | Available Templates |
 | :--- | :--- |
-| [**Apparel & Textiles**](/en/industry/garment/) | [SAQ] · [Audit Checklist] · [Worker Interview Guide] |
-| [**Electronics & EMS**](/en/industry/electronics/) | [SAQ] · [Audit Checklist] |
-| [**Food & Agriculture**](/en/industry/food/) | [SAQ] · [Audit Checklist] |
-| [**Chemicals & HazMat**](/en/industry/chemicals/) | [SAQ] |
-| [**Construction & Engineering**](/en/industry/construction/) | [SAQ] |
+| [**Apparel & Textiles** (Chinese)](/zh/industry/garment/) | [SAQ] · [Audit Checklist] · [Worker Interview Guide] |
+| [**Electronics & EMS** (Chinese)](/zh/industry/electronics/) | [SAQ] · [Audit Checklist] |
+| [**Food & Agriculture** (Chinese)](/zh/industry/food/) | [SAQ] · [Audit Checklist] |
+| [**Chemicals & HazMat** (Chinese)](/zh/industry/chemicals/) | [SAQ] |
+| [**Construction & Engineering** (Chinese)](/zh/industry/construction/) | [SAQ] |
 
 ---
 
@@ -73,20 +73,20 @@ This page lists all content within the site. It is designed for first-time visit
 *Analysis of real-world compliance events for training and risk identification.*
 
 ### 👩‍🔧 Labor & Social Responsibility
-* [**Rana Plaza Collapse (2013)**](/en/cases/csr/rana-plaza)
-* [**Foxconn/Apple: The Labor Rights Struggle**](/en/cases/csr/foxconn-apple)
+* [**Rana Plaza Collapse (2013)** (Chinese)](/zh/cases/csr/rana-plaza)
+* [**Foxconn/Apple: The Labor Rights Struggle** (Chinese)](/zh/cases/csr/foxconn-apple)
 
 ### ⚖️ Business Ethics
-* [**Alstom "The American Trap" (2014)**](/en/cases/ethics/alstom)
-* [**Siemens Global Bribery Scandal (2008)**](/en/cases/ethics/siemens)
+* [**Alstom "The American Trap" (2014)** (Chinese)](/zh/cases/ethics/alstom)
+* [**Siemens Global Bribery Scandal (2008)** (Chinese)](/zh/cases/ethics/siemens)
 
 ### 🔒 Supply Chain Security
-* [**Target HVAC Vendor Breach (2013)**](/en/cases/security/target-hvac)
-* [**NotPetya: Supply Chain Weaponization (2017)**](/en/cases/security/notpetya)
+* [**Target HVAC Vendor Breach (2013)** (Chinese)](/zh/cases/security/target-hvac)
+* [**NotPetya: Supply Chain Weaponization (2017)** (Chinese)](/zh/cases/security/notpetya)
 
 ### 💡 Intellectual Property
-* [**GE Aviation Turbine Blade Theft (2019)**](/en/cases/ip/ge-aviation)
-* [**Waymo vs. Uber Trade Secret Litigation (2017)**](/en/cases/ip/waymo-uber)
+* [**GE Aviation Turbine Blade Theft (2019)** (Chinese)](/zh/cases/ip/ge-aviation)
+* [**Waymo vs. Uber Trade Secret Litigation (2017)** (Chinese)](/zh/cases/ip/waymo-uber)
 
 ---
 
@@ -102,13 +102,13 @@ This page lists all content within the site. It is designed for first-time visit
 
 | Module | Link |
 | :--- | :--- |
-| [**Methodology Overview**](/en/guide-builder/) | Core methods, tool selection, and QA principles. |
-| [**Comprehensive DD (6 Pillars)**](/en/guide-builder/full-ddg) | Generate a full-process end-to-end DDG guide. |
-| [**CSR & Labor**](/en/guide-builder/csr) | Labor compliance guide generation. |
-| [**Environmental Compliance**](/en/guide-builder/env) | Environmental audit guide generation. |
-| [**Supply Chain Security**](/en/guide-builder/security) | Security compliance guide generation. |
-| [**IP Protection**](/en/guide-builder/ip) | IP protection guide generation. |
-| [**Ethics & Financial Resilience**](/en/guide-builder/ethics) | Ethics compliance guide generation. |
+| [**Methodology Overview** (Chinese)](/zh/guide-builder/) | Core methods, tool selection, and QA principles. |
+| [**Comprehensive DD (6 Pillars)** (Chinese)](/zh/guide-builder/full-ddg) | Generate a full-process end-to-end DDG guide. |
+| [**CSR & Labor** (Chinese)](/zh/guide-builder/csr) | Labor compliance guide generation. |
+| [**Environmental Compliance** (Chinese)](/zh/guide-builder/env) | Environmental audit guide generation. |
+| [**Supply Chain Security** (Chinese)](/zh/guide-builder/security) | Security compliance guide generation. |
+| [**IP Protection** (Chinese)](/zh/guide-builder/ip) | IP protection guide generation. |
+| [**Ethics & Financial Resilience** (Chinese)](/zh/guide-builder/ethics) | Ethics compliance guide generation. |
 
 ---
 
@@ -123,7 +123,7 @@ This page lists all content within the site. It is designed for first-time visit
 | **Verification** | Auditor Registry · Supplier Profiles · KPI Dashboard |
 | **Reporting** | Annual Report Gen · Presentation Gen · Disclosure Tracker |
 
-> **[View Full Tool Documentation →](/en/tools/)**
+> **[View Full Tool Documentation →](/en/tools)**
 
 ---
 
