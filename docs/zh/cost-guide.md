@@ -360,7 +360,7 @@ ESG 评级良好的供应商可获得供应链金融优惠利率：
 * 对于年融资规模 ¥5,000 万的供应商，150 bps 的利率优惠每年节约 ¥75,000
 
 :::tip 核心数据参考
-BSR（商业社会责任组织）研究显示：在供应链合规项目上**每投入 $1，可避免约 $3–6 的供应链中断成本**（保守估算，含延误、罚款、声誉损失及客户流失）。国际劳工组织（ILO）数据显示，工作场所安全投入的平均 ROI 超过 **2.2 倍**。
+BSR（商业社会责任组织）研究显示：在供应链合规项目上**每投入 $1，可避免约 $3–6 的供应链中断成本**（保守估算，含延误、罚款、声誉损失及客户流失）。国际社会保障协会（ISSA）2011 年研究显示，职业安全健康投入的平均回报约 **2.2 倍**（见第四部分）。
 :::
 
 **合规 vs. 失去主要买家：量化比较**
@@ -421,6 +421,133 @@ BSR（商业社会责任组织）研究显示：在供应链合规项目上**每
 :::warning 使用前重要说明
 本页所有数据为**参考基准值**，综合参考了 Sedex、amfori、SAI、BSR、ILO 及多家认证机构公开资料，以及行业实践经验（数据截至 2025 年）。**正式预算前，强烈建议先进行差距分析（Gap Assessment）**，通常费用为 ¥5,000–20,000（$700–2,800），可将预算准确性从 ±50% 提升至 ±20%。具体项目请以认证机构和审核公司实际报价为准。
 :::
+
+---
+
+## 第四部分：商业论证——ESG 投入值不值？
+
+前三部分算的是“花多少钱”。各专项指南讲的是“不做会怎样”。本部分回答财务部门真正关心的问题：**这笔投入几年能收回？**
+
+“做好事带来好业绩”（doing well by doing good），还是“业绩好才有余力做好事”（doing good by doing well）？学术界研究了三十多年，结论比口号更有用：**只有与本行业财务相关的（实质性）议题，投入才有回报；回报主要来自降成本和避免损失，而不是评级分数。**
+
+### 4.1 研究说了什么
+
+|研究|发现|对你的意义|
+|-|-|-|
+|Khan、Serafeim、Yoon（哈佛商学院），*The Accounting Review*，2016|在**本行业实质性议题**（按 SASB 划分）上表现好的企业，股票超额收益明显更高；在非实质性议题上投入则看不出效果|先做与本行业相关的少数几件事，不要平均用力|
+|Eccles、Ioannou、Serafeim（哈佛商学院），*Management Science*，2014|1993 年前后就建立可持续治理的“高可持续性”企业，在约 18 年里股票回报和资产回报率都优于对照企业|治理和长期导向是回报的前提，单个项目做不出来|
+|Edmans，*Journal of Financial Economics*，2011|“最佳雇主 100 强”企业 1984–2009 年每年超额收益约 2.3–3.8%|员工满意度是被市场低估的资产，对劳动密集型工厂尤其相关|
+|Lins、Servaes、Tamayo，*Journal of Finance*，2017|2008–09 年金融危机中，社会责任表现好的企业股票回报高出约 4–7 个百分点|ESG 的价值在危机中最明显：它像保险|
+|Godfrey、Merrill、Hansen，*Strategic Management Journal*，2009；Krüger，*Journal of Financial Economics*，2015|社会责任投入在负面事件发生时减轻股价损失；负面 ESG 新闻会显著拉低股价|“避免损失”是可计算的收益，见 4.2|
+|Friede、Busch、Bassen，*Journal of Sustainable Finance & Investment*，2015|汇总约 2,200 项实证研究：约 90% 显示 ESG 与财务表现的关系为非负，多数为正|“ESG 一定牺牲利润”没有证据支持|
+|Whelan、Atz 等（纽约大学 Stern 商学院与 Rockefeller Asset Management），2021|2015–2020 年 1,000 多篇论文：针对企业的研究中约 58% 为正相关、8% 为负；时间越长、越关注风险管理，正向越明显|回报要看 5–10 年，不是一两年|
+|Better Work（ILO 与 IFC）独立影响评估（Tufts 大学，2016）|参与项目、工作条件改善的服装厂，生产率和利润率更高，员工流失更少|对供应商工厂最直接的证据|
+|ISSA（国际社会保障协会）“预防回报”研究，2011|职业安全健康每投入 1 元，平均回报约 2.2 元|安全投入可单独算回收期|
+|OECD《负责任商业行为尽责管理的成本、收益与风险量化》，2016|给出企业层面的尽责管理成本收益框架和评估工具（以服装鞋类为例）|可直接借用的计算框架|
+|McKinsey《ESG 创造价值的五种方式》，2019|收入增长、降低成本、减少监管干预、提高员工生产率、优化投资和资产配置|收益分类清单，见 4.2|
+|哈佛商学院“影响加权账户”（Serafeim 等，2019 起）|把企业的环境和雇佣影响折算成美元，与利润放在同一张表上比较|把“影响”变成钱的方法参考|
+
+:::warning 两个提醒
+* **相关不等于因果。** 研究证明的是“ESG 好的企业业绩也好”，不能证明 ESG 单独导致了业绩好。
+* **不要用评级代替测量。** OECD《ESG 投资：实践、进展与挑战》（2020）和 Berg、Kölbel、Rigobon（*Review of Finance*，2022）都发现，不同机构的 ESG 评级相关性很低，同一家企业可能一家给高分、一家给低分。算账要用你自己的能耗、工伤、流失率、订单数据。
+:::
+
+### 4.2 把收益算成钱
+
+一笔 ESG 投入的年收益可以拆成四块：
+
+**年收益 = 节约的成本 + 避免的预期损失 + 保住或新增的订单毛利 + 融资和保险优惠**
+
+**回收期 = 投入 ÷ 年收益**（企业通常要求少于 10 年，节能和安全项目常在 1–3 年）
+
+|收益|怎么算|数据从哪来|
+|-|-|-|
+|节约的成本|能源、水、废物处置、原料损耗、工伤赔偿和停工、招聘培训（流失率 × 每人招聘培训成本）|电费单、工伤台账、人事报表|
+|避免的预期损失|每项风险的**发生概率 × 损失金额**，逐项相加|各专项指南的“后果”章节、本页 1.6|
+|保住或新增的订单|要求审核、科学碳目标或行为准则的客户的订单 × **毛利率**（不是销售额）|销售数据|
+|融资和保险优惠|可持续发展挂钩贷款利率优惠 × 贷款额；保费差异|银行、保险报价|
+
+**“避免的预期损失”示例**：一家 3,000 人电子厂，年销售 $1.5 亿，毛利率 15%。
+
+|风险|年发生概率（估计）|损失金额|预期损失/年|
+|-|-|-|-|
+|主要客户因审核不合格减少订单（$3,000 万销售额）|10%|$3,000 万 × 15% = $450 万毛利|$45 万|
+|美国海关依据 UFLPA 扣货|3%|$100 万（货值、滞留、律师费）|$3 万|
+|重大工伤或火灾停产 2 周|2%|$600 万销售额 × 15% + 赔偿 $50 万 = $140 万|$2.8 万|
+|环保处罚并限产|5%|$40 万|$2 万|
+|**合计**|||**约 $53 万/年**|
+
+如果建立合规体系的投入是第一年 $40 万、之后每年 $15 万，只算避免的损失，回收期约 1 年；再加上节约的成本，回收更快。概率是估计值：先用行业经验和过往事件填，逐年用实际数据修正。
+
+### 4.3 碳：用“每单位价值的排放”定目标
+
+你可以用企业价值除以排放，反过来就是“每单位价值的排放”逐年下降的目标。这正是金融界已在用的方法：
+
+* **欧盟气候基准**（《欧盟巴黎协定对齐基准与气候转型基准条例》(EU) 2020/1818）：用“每百万欧元企业价值（含现金，EVIC）的排放吨数”衡量碳强度，要求**每年至少下降 7%**。投资人按 PCAF 标准计算投资组合排放时也用这个口径。
+* **科学碳目标倡议（SBTi）GEVA 方法**：用“每单位增加值（约等于毛利）的排放”定目标，同样要求**每年下降约 7%**。多数供应商没有上市，没有股价，用增加值比用市值更合适。
+
+**计算示例**
+
+|项目|上市企业（按企业价值）|未上市供应商（按增加值）|
+|-|-|-|
+|基数|企业价值 $10 亿，排放 5 万吨|毛利 $4,000 万，排放 2 万吨|
+|当前强度|50 吨 / 百万美元|500 吨 / 百万美元|
+|每年下降 7%，10 年后|50 × 0.93¹⁰ ≈ **24 吨 / 百万美元**|500 × 0.93¹⁰ ≈ **242 吨 / 百万美元**|
+|业务每年增长 5% 时的绝对排放|—|2 万 × (0.93 × 1.05)¹⁰ ≈ **1.58 万吨**（10 年降约 21%）|
+
+**公式：第 n 年目标强度 = 基准强度 × (1 − 7%)ⁿ；允许的绝对排放 = 目标强度 × 当年企业价值（或增加值）。**
+
+注意：用市值作分母时，股价上涨会让强度“自动”下降。年度考核最好同时看绝对排放。
+
+### 4.4 内部碳定价与集团内部碳交易
+
+|方式|做法|适合|
+|-|-|-|
+|影子价格|投资决策时，每吨排放加一个内部价格（常见 $50–100/吨或更高；欧盟碳市场近年约 €70–90/吨）一起算回收期|所有企业，最容易起步|
+|内部碳费|按排放向各事业部或工厂实际收费，资金用于减排项目|有多个利润中心的集团|
+|集团内部碳交易|集团按 4.3 的强度目标给各子公司分配配额；减排成本低的子公司多减，把剩余配额按内部价格卖给减排成本高的子公司。集团整体用最低成本达标|有多家姊妹公司的集团|
+
+**影子价格示例**：空压机和照明改造投入 ¥50 万，每年省电费 ¥15 万、减排 300 吨。只算电费，回收期 3.3 年；按 ¥500/吨（约 $70）的影子价格再加 ¥15 万，回收期缩短到 1.7 年。
+
+出口欧盟的企业要注意：欧盟碳边境调节机制（CBAM）自 2026 年起进入正式征收期，钢铁、铝、水泥、化肥等产品的进口商要按欧盟碳价购买证书，影子价格正在变成真实成本。
+
+集团内部交易前要请财税顾问确认：内部配额转让涉及转让定价和税务处理；内部交易不能当作对外的碳抵消宣传。
+
+### 4.5 碳以外：用“每单位收入的风险敞口”定目标
+
+劳工、安全、商业道德没有市场价格，但可以用同样的思路：
+
+**风险强度 = 避免的预期损失合计（4.2 的表）÷ 年收入**
+
+示例中的电子厂：$53 万 ÷ $1.5 亿 ≈ **每百万美元收入 $3,500 的风险敞口**。像碳强度一样设每年下降目标，例如每年下降 10–15%，靠整改高概率、高损失的风险项来实现。这样管理层看到的是一个和财务报表同口径的数字，而不是一张审核不合格项清单。
+
+### 4.6 给管理层的一页纸
+
+1. **只投实质性议题**：先用行业重要性（如 SASB 行业标准）筛出 3–5 个议题。
+2. **每个项目算回收期**：节约 + 避免的预期损失 + 订单毛利 + 融资优惠；回收期少于 10 年即值得做，节能和安全项目通常 1–3 年。
+3. **碳用强度目标**：每单位增加值的排放每年降 7%，配合影子价格评估项目。
+4. **其他议题用风险强度**：预期损失 ÷ 收入，逐年下降。
+5. **每年用实际数据复核**：概率、损失和节约金额都换成实际发生值。
+
+### 4.7 参考文献
+
+* Khan, M., Serafeim, G., & Yoon, A. (2016). Corporate Sustainability: First Evidence on Materiality. *The Accounting Review*, 91(6).
+* Eccles, R. G., Ioannou, I., & Serafeim, G. (2014). The Impact of Corporate Sustainability on Organizational Processes and Performance. *Management Science*, 60(11).
+* Edmans, A. (2011). Does the Stock Market Fully Value Intangibles? Employee Satisfaction and Equity Prices. *Journal of Financial Economics*, 101(3).
+* Lins, K., Servaes, H., & Tamayo, A. (2017). Social Capital, Trust, and Firm Performance. *Journal of Finance*, 72(4).
+* Godfrey, P., Merrill, C., & Hansen, J. (2009). The Relationship between CSR and Shareholder Value. *Strategic Management Journal*, 30(4).
+* Krüger, P. (2015). Corporate Goodness and Shareholder Wealth. *Journal of Financial Economics*, 115(2).
+* Friede, G., Busch, T., & Bassen, A. (2015). ESG and Financial Performance: Aggregated Evidence from More than 2000 Empirical Studies. *Journal of Sustainable Finance & Investment*, 5(4).
+* Whelan, T., Atz, U., Van Holt, T., & Clark, C. (2021). *ESG and Financial Performance*. NYU Stern Center for Sustainable Business & Rockefeller Asset Management.
+* Brown, D. et al. (2016). *Progress and Potential: How Better Work is Improving Garment Workers' Lives and Boosting Factory Competitiveness*. ILO / IFC Better Work（Tufts 大学独立评估）.
+* ISSA (2011). *The Return on Prevention: Calculating the Costs and Benefits of Investments in Occupational Safety and Health in Companies*.
+* OECD (2016). *Quantifying the Costs, Benefits and Risks of Due Diligence for Responsible Business Conduct*.
+* OECD (2020). *ESG Investing: Practices, Progress and Challenges*.
+* Berg, F., Kölbel, J., & Rigobon, R. (2022). Aggregate Confusion: The Divergence of ESG Ratings. *Review of Finance*, 26(6).
+* Henisz, W., Koller, T., & Nuttall, R. (2019). Five Ways that ESG Creates Value. *McKinsey Quarterly*.
+* Harvard Business School, Impact-Weighted Accounts Project（Serafeim 等）.
+* Commission Delegated Regulation (EU) 2020/1818（欧盟气候转型基准与巴黎协定对齐基准最低标准）.
+* SBTi. *Science Based Targets Criteria*（GEVA 强度方法）.
 
 ---
 
