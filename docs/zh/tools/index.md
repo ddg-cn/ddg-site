@@ -10,7 +10,7 @@ head:
 
 # 🧰 工具
 
-按手头的任务选工具。所有检查都在您的浏览器中运行：文件在本机读取，不会上传。每个工具都在页面上列出检查结果，并可导出为 Excel。"步骤"一栏表示该工具在[尽责管理六步](/zh/start#怎么做-六步一张图)中的位置。
+按手头的任务选工具。所有检查都在您的浏览器中运行：文件在本机读取，不会上传。每个工具都在页面上列出检查结果，并可导出为 Excel。"步骤"一栏表示该工具在[尽职调查六步](/zh/start#怎么做-六步一张图)中的位置。
 
 <!-- 英文页 /en/tools.md 为准；修改时请同步本页。 -->
 
@@ -26,7 +26,7 @@ head:
 | 工具 | 用途 | 输入 | 步骤 | English |
 |------|------|------|------|------|
 | [📚 制度文件一致性检查](/zh/tools/policy-qc.html) | 一套政策、手册、程序和表单：同一规定数字不同、引用的文件名称或编号错误、术语两种定义、保存期限、中国法定最低要求 | .docx / PDF / .txt（多个） | ① | [English](/en/policy-qc.html) |
-| [🧪 SLCP 核查工具在线质检](/zh/tools/slcp-qc.html) | 已填写的离线 SLCP 核查工具 1.7.x，包括 SLCP 平台的自动数据质量检查 | .xlsm | ③ | [English](/en/slcp-qc.html) |
+| [🧪 SLCP 工具在线质检](/zh/tools/slcp-qc.html) | 已填写的离线 SLCP 工厂工具或核查工具 1.7.x（自动识别）；核查工具检查包括 SLCP 平台的自动数据质量检查 | .xlsm | ③ | [English](/en/slcp-qc.html) |
 | [🌡️ 碳足迹表格检查](/zh/tools/carbon-qc.html) | 产品碳足迹表格（欧盟电池碳足迹模板、客户 PCF 模板、LCI 数据表），按所选标准检查（欧盟电池、PEF、ISO 14067、GHG Protocol、PACT、Catena-X、TfS）：数据集与部件对应、TeR / GeR / TiR / P、DQR 计算、排放因子范围、数量 × 排放因子 | .xlsx / .xlsm（多个） | ③ | [English](/en/carbon-qc.html) |
 
 ## 我要筛查国家、供应商或审核项目

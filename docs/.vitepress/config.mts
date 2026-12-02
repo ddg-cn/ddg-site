@@ -115,7 +115,7 @@ export default withMermaid(defineConfig({
           { text: '从这里开始', link: '/zh/start' },
           { text: '指南', items: [
             { text: '全景图谱', link: '/zh/ddg' },
-            { text: '尽责管理实操指南', link: '/zh/dd-guide' },
+            { text: '尽职调查实操指南', link: '/zh/dd-guide' },
             { text: '劳工与社会责任', link: '/zh/csr-guide' },
             { text: '环境合规', link: '/zh/env-guide' },
             { text: '供应链安全', link: '/zh/security-guide' },
@@ -139,7 +139,7 @@ export default withMermaid(defineConfig({
             text: '① 政策与管理体系',
             collapsed: true,
             items: [
-              { text: '📘 尽责管理实操指南', link: '/zh/dd-guide' },
+              { text: '📘 尽职调查实操指南', link: '/zh/dd-guide' },
               { text: '📄 政策模板', link: '/zh/templates/policies' },
               { text: '📄 供应商行为准则', link: '/zh/templates/supplier-code' },
               { text: '🧰 制度文件一致性检查', link: '/zh/tools/policy-qc' },

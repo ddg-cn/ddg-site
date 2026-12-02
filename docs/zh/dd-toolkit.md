@@ -150,7 +150,7 @@ streamlit run app.py
 
 ## 第三步：风险应对
 
-### 🚨 纠正行动计划（CAP Generator + Tracker）
+### 🚨 整改计划（CAP Generator + Tracker）
 
 双标签页工具：
 
@@ -172,9 +172,9 @@ streamlit run app.py
 
 ---
 
-## 第四步：验证与追踪
+## 第四步：核查与追踪
 
-### 🏛️ 验证机构注册库（Verification Register）
+### 🏛️ 核查机构注册库（Verification Register）
 
 双标签页工具：
 
@@ -253,7 +253,7 @@ streamlit run app.py
 | D1. 政策与管理体系 | 25 分 | 政策文件完备性、高层承诺 |
 | D2. 风险评估覆盖度 | 25 分 | 供应商覆盖率、多维度评估 |
 | D3. 风险应对与行动 | 20 分 | CAP 完成率、整改有效性 |
-| D4. 验证与保证 | 15 分 | 第三方审核、认证覆盖 |
+| D4. 核查与保证 | 15 分 | 第三方审核、认证覆盖 |
 | D5. 报告与透明度 | 15 分 | 公开披露质量、利益相关方沟通 |
 
 输出成熟度等级（Initial → Managed → Defined → Optimizing）及优先改进建议。

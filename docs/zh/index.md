@@ -1,7 +1,7 @@
 ---
 layout: home
 hero:
-  name: 供应链尽责管理
+  name: 供应链尽职调查
   text: 负责任供应链
   tagline: 面向合规、采购与ESG专业人员的作业手册
   actions:
@@ -16,7 +16,7 @@ features:
     details: 社会审核指南、主流标准（RBA、SMETA、SA8000）比较，及劳工、职业健康与安全合规实操。
     link: /zh/csr-guide
   - title: 环境合规审核
-    details: 环境审核指引、监管框架与纠正行动计划，适合各层级合规人员。
+    details: 环境审核指引、监管框架与整改计划，适合各层级合规人员。
     link: /zh/env-guide
   - title: 供应链安全审核
     details: CTPAT、AEO及制造业与物流供应商实体安全审核框架。
