@@ -25,7 +25,7 @@ Traditional supply chain management focuses on price, delivery, and quality. How
 | **3. Supply Chain Security** | Can the supplier guarantee goods and data integrity? | C-TPAT, AEO, ISO 27001, GDPR |
 | **4. IP & Anti-Counterfeiting** | Does the supplier infringe IP or use fake materials? | TRIPS, US NDAA, SAE AS5553 |
 | **5. Ethics & Finance** | Is the business conduct honest and financially healthy? | ISO 37001, FCPA, D&B Credit Ratings |
-| **6. Mineral Traceability** | Does the raw material source meet responsible standards? | OECD 5-Step, RMAP, UFLPA |
+| **6. Mineral and Raw Material Traceability** | Does the raw material source meet responsible standards? | OECD 5-Step, RMAP, UFLPA |
 
 ---
 
@@ -71,11 +71,14 @@ We use a 100-point weighted system to classify suppliers and determine audit fre
 | Ethics & Finance | 20% | Credit ratings, Anti-bribery policy |
 | Traceability | 15% | CMRT quality, Smelter compliance |
 
+*Adjusting the weights by industry: the base weights suit general manufacturing. For mineral and raw-material suppliers, raise Traceability to 25% and lower Security; for technology and automotive suppliers, raise Security to 30% and lower Traceability; for suppliers in high-risk sourcing countries, raise Ethics & Finance to 30%. Keep the total at 100% and record the reason.*
+
 ### Action Matrix
 * **85–100 (Low):** Audit every 2 years. Preferred status.
 * **70–84 (Med):** Annual audit. Focus on specific improvements.
 * **55–69 (High):** Audit every 6 months. Mandatory Corrective Action Plan (CAP).
-* **< 40 (Fail):** Immediate suspension of orders and start of replacement process.
+* **40–54 (Very high):** Quarterly follow-up; consider pausing new orders; escalate to senior management; time-bound remediation.
+* **< 40 (Fail):** Escalate at once: pause new orders and start a planned, responsible exit if remediation fails, following the [Responsible Exit Guide](/en/exit-guide) (notice, worker impact, remediation of wages owed), rather than cutting orders overnight.
 
 ---
 
@@ -90,7 +93,7 @@ Quality (ISO 9001) is a **foundational indicator**, not a standalone DD pillar.
 
 ## 0.6 Scope of Application: Who gets audited?
 
-| Supplier Type | Social | Env | Security | IP | Ethics | Minerals |
+| Supplier Type | Social | Env | Security | IP | Ethics | Traceability |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Manufacturers** | Full | Full | Full | As needed | Basic | If applicable |
 | **Traders** | Basic | Basic | Key | Full | Full | Transparency |
@@ -108,7 +111,7 @@ This guide is part of a larger toolkit. For deep dives, refer to the following s
 2.  **Environmental Guide:** ISO 14001 and carbon footprinting.
 3.  **Security & Data Guide:** Physical C-TPAT and digital GDPR/ISO 27001.
 4.  **IP & Ethics Guides:** Anti-counterfeiting and anti-corruption protocols.
-5.  **Mineral Traceability Guide:** OECD 5-step methodology.
+5.  **Mineral and Raw Material Traceability Guide:** OECD 5-step methodology.
 
 
 ---
@@ -129,7 +132,7 @@ flowchart TD
 
 | Stage | Question | Guide | Size |
 |---|---|---|---|
-| **1 Before business** | Should we work with this supplier, and can we survive if it fails? | [Due Diligence Handbook](/en/dd-guide) (risk assessment, onboarding); section 0.3–0.4 above (BCM triggers, risk scoring); [Country Reference](/en/country-ref). A full value-chain BCM guide is in preparation. | Full guide |
+| **1 Before business** | Should we work with this supplier, and can we survive if it fails? | [Due Diligence Handbook](/en/dd-guide) (risk assessment, onboarding); section 0.3–0.4 above (BCM triggers, risk scoring); [Country Reference](/en/country-ref). | Full guide |
 | **2 Beginning** | What do we promise each other, and what happens if things change? | [Responsible Contracting](/en/contract-guide): two-way clauses, payment and order terms, a contract checklist | Short guide + checklist |
 | **3 In business** | Is the supplier meeting the standards, and are we buying responsibly? | [CSR](/en/csr-guide), [Environmental](/en/env-guide), [Security](/en/security-guide), [IP](/en/ip-guide), [Ethics & Financial Resilience](/en/ethics-guide); continuous audits in the [Due Diligence Handbook](/en/dd-guide) | Full guides |
 | **4 Ending** | How do we end the relationship, close or relocate without leaving the workers to pay? | [Responsible Exit](/en/exit-guide), with a [role-based checklist](/en/exit-checklist) and [sample policies](/en/exit-policies) | Full guide + tools |

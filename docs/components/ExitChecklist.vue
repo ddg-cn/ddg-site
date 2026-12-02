@@ -33,11 +33,18 @@ const groups = computed(() => {
 const count = computed(() => visible.value.filter(i => done.value[i.id]).length)
 const reset = () => { const d = { ...done.value }; visible.value.forEach(i => delete d[i.id]); done.value = d }
 const roleLabel = computed(() => props.roles.find(r => r.k === role.value)?.label || '')
+// Print only this checklist: mark it, hide everything else for the print, then clear the mark.
+const root = ref(null)
+const printMe = () => {
+  const b = document.body; root.value.classList.add('ck-print'); b.classList.add('ck-printing')
+  const done = () => { b.classList.remove('ck-printing'); root.value?.classList.remove('ck-print'); window.removeEventListener('afterprint', done) }
+  window.addEventListener('afterprint', done); window.print()
+}
 const num = computed(() => { const m = {}; let k = 0; groups.value.forEach(g => g.items.forEach(i => { m[i.id] = ++k })); return m })
 </script>
 
 <template>
-  <div class="ck">
+  <div class="ck" ref="root">
     <div v-if="roles.length" class="pick">
       <div class="lbl">{{ t('I am', '我是') }}</div>
       <div class="chips" role="radiogroup">
@@ -55,7 +62,7 @@ const num = computed(() => { const m = {}; let k = 0; groups.value.forEach(g => 
       <span class="prog"><b>{{ count }}</b> / {{ visible.length }} {{ t('done', '已完成') }}<span v-if="roleLabel" class="who"> · {{ roleLabel }}</span></span>
       <span class="track"><span class="fill" :style="{ width: visible.length ? (count / visible.length * 100) + '%' : 0 }"></span></span>
       <button @click="reset">{{ t('Untick all', '全部取消') }}</button>
-      <button onclick="window.print()">{{ t('Print', '打印') }}</button>
+      <button @click="printMe">{{ t('Print', '打印') }}</button>
     </div>
     <div v-for="g in groups" :key="g.k || 'x'" class="grp">
       <div v-if="g.label" class="gh">{{ g.label }}</div>
@@ -90,4 +97,12 @@ const num = computed(() => { const m = {}; let k = 0; groups.value.forEach(g => 
 .ref { display: inline-block; margin-left: 6px; font-size: 11.5px; color: var(--vp-c-text-3); }
 .priv { font-size: 12px; color: var(--vp-c-text-3); margin-top: 8px; }
 @media print { .pick button:not(.on), .bar button, .priv { display: none; } .item { break-inside: avoid; } }
+</style>
+
+<style>
+@media print {
+  body.ck-printing * { visibility: hidden; }
+  body.ck-printing .ck-print, body.ck-printing .ck-print * { visibility: visible; }
+  body.ck-printing .ck-print { position: absolute; left: 0; top: 0; width: 100%; }
+}
 </style>

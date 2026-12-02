@@ -33,7 +33,7 @@ import { G_ROLES, G_PHASES, grievanceItems } from '../components/exit/grievance.
 
 | Evidence | Finding |
 |---|---|
-| SOMO and GoodElectronics, 40 electronics factories in China and four other countries (2014) | Very few workers trusted company mechanisms; most did not know how complaints were handled; contract workers were often excluded |
+| SOMO and GoodElectronics, 40 electronics factories in China and four other countries (2014) | Very few workers trusted company mechanisms; most did not know how complaints were handled; agency and dispatch workers were often excluded |
 | Amader Kotha helpline, Bangladesh (about 520,000 calls, 2014–2026) | Only **22%** of callers would give their name to the factory, against **85%** to the independent helpline |
 | ETI study of grievance mechanisms for migrant farm workers in Spain and Italy | "Widespread distrust of formal grievance systems"; mechanisms poorly communicated and inaccessible |
 | Better Work, 41 Cambodian factories (2025) | Workers' understanding of the grievance mechanism rose from **31% to 93%** after training: awareness can be fixed |

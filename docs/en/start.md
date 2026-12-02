@@ -91,7 +91,7 @@ The six steps are *how*. The six topics are *what*.
 | Supply chain security | Are goods, people and data secure? | [Security Compliance](/en/security-guide) |
 | Intellectual property | Infringement and counterfeit materials | [IP Protection](/en/ip-guide) |
 | Ethics and financial resilience | Bribery; can the supplier survive? | [Ethics & Financial Resilience](/en/ethics-guide) |
-| Minerals and raw materials | Where does the material come from? | [Due Diligence Handbook](/en/dd-guide) |
+| Minerals and raw materials traceability | Where does the material come from? | [Due Diligence Handbook](/en/dd-guide) |
 
 How the topics connect, and how due diligence differs from business continuity management (BCM): [Overview](/en/ddg).
 

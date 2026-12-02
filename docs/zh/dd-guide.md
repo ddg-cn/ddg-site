@@ -9,6 +9,11 @@ import ExitChecklist from '../components/ExitChecklist.vue'
 import { DD_PHASES, DD_ROLES, ddItems } from '../components/dd/checklist.js'
 </script>
 
+<style>
+.dd-m { background: var(--vp-c-brand-soft); border-left: 3px solid var(--vp-c-brand-1); padding: 1px 6px; border-radius: 3px; }
+.dd-o { background: var(--vp-c-default-soft); border-left: 3px solid var(--vp-c-text-3); padding: 1px 6px; border-radius: 3px; }
+</style>
+
 # 供应链尽职调查实操指南
 
 **找出供应链上对人和环境的伤害，预防它、减轻它、弥补它，并且能拿出证据说明你做了什么。**
@@ -232,23 +237,25 @@ CSDDD要求企业建立并执行以下六项义务，这些义务与OECD五步DD
 
 • 文件6　申诉与补救机制程序文件（Grievance \& Remediation Procedure）
 
-▌常见错误：  为了应对客户问询和审核，企业不断优化政策文件语言，而推迟启动实际的供应商信息收集。建议：文件1和文件2应在30天内完成v1.0版本并发布，哪怕尚不完美（完美是有效的敌人）。
+::: warning 常见错误
+为了应对客户问询和审核，企业不断优化政策文件语言，而推迟启动实际的供应商信息收集。建议：文件1和文件2应在30天内完成v1.0版本并发布，哪怕尚不完美（完美是有效的敌人）。
+:::
 
 ### 4.1　文件1：供应链尽职调查（或尽职调查）政策模板
 
-模板说明：M=必填，O=建议填写。以下为核心条款结构，企业可在此基础上扩展。
+模板说明：<span class="dd-m">蓝色底纹＝必填</span>，<span class="dd-o">灰色底纹＝建议填写</span>，复制文字时不会带上标记。以下为核心条款结构，企业可在此基础上扩展。
 
 **【模板】供应链负责任采购与尽职调查政策**
 
-M 文件编号与版本：DD-POL-001 v1.0
+<span class="dd-m">文件编号与版本：DD-POL-001 v1.0</span>
 
-M **生效日期：***\[请填写]*
+<span class="dd-m">**生效日期：***\[请填写]*</span>
 
-M 批准人（职务）：首席执行官 / 董事会主席
+<span class="dd-m">批准人（职务）：首席执行官 / 董事会主席</span>
 
-M 适用范围：集团全体员工及在本公司授权下开展采购活动的第三方
+<span class="dd-m">适用范围：集团全体员工及在本公司授权下开展采购活动的第三方</span>
 
-M 审查周期：每年审查一次，或在相关法规发生重大变化时及时审查
+<span class="dd-m">审查周期：每年审查一次，或在相关法规发生重大变化时及时审查</span>
 
 第一条　政策目的
 
@@ -296,29 +303,25 @@ SCoC须作为采购合同附件，合同中须明确注明"违反SCoC构成重�
 
 • 商业道德：禁止贿赂；利益冲突披露；反洗钱合规；数据保护
 
-• M 矿产专用条款：对采购矿产开展OECD DDG尽职调查；披露所有冶炼厂/精炼厂名称及来源国；不得从武装团体控制矿区采购；支持独立核查；向二级供应商传递等效要求。
+• <span class="dd-m">矿产专用条款：对采购矿产开展OECD DDG尽职调查；披露所有冶炼厂/精炼厂名称及来源国；不得从武装团体控制矿区采购；支持独立核查；向二级供应商传递等效要求。</span>
 
-• M ASM特殊披露：如供应链含ASM矿产，额外披露矿区坐标（如可获取）、中间贸易商名称、采用的尽职调查措施（CRAFT评估、IPIS核查等）
+• <span class="dd-m">ASM特殊披露：如供应链含ASM矿产，额外披露矿区坐标（如可获取）、中间贸易商名称、采用的尽职调查措施（CRAFT评估、IPIS核查等）</span>
 
-• O 级联要求：供应商须将准则要求传递至其直接供应商，并负有监督其一级供应商合规的义务。
+• <span class="dd-o">级联要求：供应商须将准则要求传递至其直接供应商，并负有监督其一级供应商合规的义务。</span>
 
 ### 4.3　文件3：RACI矩阵（核心活动责任分配）
 
 R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
-• 供应商风险分级　R:采购/供应链  A:合规总监  C:法务  I:高管层
-
-• SAQ收集与核查　R:采购  A:合规  C:质量  I:财务
-
-• 高风险供应商整改计划　R:采购+合规  A:VP采购  C:法务+HR  I:CEO
-
-• 第三方核查委托　R:合规  A:合规总监  C:采购+法务  I:审计委员会
-
-• 对外年度报告　R:ESG/合规  A:CEO  C:法务+IR  I:董事会
-
-• 申诉案件处理　R:合规  A:合规总监  C:法务+HR  I:CEO（重大案件）
-
-• 政策年度审查　R:合规  A:CEO/董事会  C:全部职能部门  I:全体员工
+| 活动 | R 负责执行 | A 最终问责 | C 需咨询 | I 知情即可 |
+|-|-|-|-|-|
+| 供应商风险分级 | 采购/供应链 | 合规总监 | 法务 | 高管层 |
+| SAQ收集与核查 | 采购 | 合规 | 质量 | 财务 |
+| 高风险供应商整改计划 | 采购+合规 | VP采购 | 法务+HR | CEO |
+| 第三方核查委托 | 合规 | 合规总监 | 采购+法务 | 审计委员会 |
+| 对外年度报告 | ESG/合规 | CEO | 法务+IR | 董事会 |
+| 申诉案件处理 | 合规 | 合规总监 | 法务+HR | CEO（重大案件） |
+| 政策年度审查 | 合规 | CEO/董事会 | 全部职能部门 | 全体员工 |
 
 ### 4.4　供应商SAQ设计原则
 
@@ -328,7 +331,7 @@ R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
 • 问"事实"而非"承诺"：不问"你是否承诺不使用童工"，而问"截至本季度，年龄16-18岁工人在总员工中占比？他们从事的工种是否经过职业健康风险评估？"
 
-• M 矿产版关键题目：列出本季度所有3TG/钴/锂矿产供应商名称（含企业注册编号）；哪些已通过RMAP审核？对未通过RMAP的，如何核查其矿产来源？已知的所有冶炼厂名称及RMAP状态。
+• <span class="dd-m">矿产版关键题目：列出本季度所有3TG/钴/锂矿产供应商名称（含企业注册编号）；哪些已通过RMAP审核？对未通过RMAP的，如何核查其矿产来源？已知的所有冶炼厂名称及RMAP状态。</span>
 
 • 设计"一致性陷阱"：同一信息两种问法（如"最低时薪"和"月工资÷工时"），用于识别编造答案
 
@@ -403,11 +406,11 @@ R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
 • 供应链层级风险（Tier Opacity Risk）：权重20%，满分16分
 
-• 供应商合规状态（Compliance Status）：权重20%，满分16分（反向评分：合规越好分越低）
+• 供应商合规状态（Compliance Status）：权重20%，满分16分
 
 • 制裁与监管暴露（Regulatory Exposure）：权重10%，满分8分；命中制裁名单者直接触发即时行动，不参与常规评分
 
-综合风险评级划分：
+综合风险评级划分（反向评分：分越高风险越高；合规状态维度合规越好分越低）：
 
 • 极高风险（80-100）：立即行动，暂停采购，强化尽职调查
 
@@ -431,7 +434,9 @@ R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
 • FSI>90：+2分；70-90：+1分；<70：+0分
 
-▌示例对比　DRC：TI-CPI约20(+8)+HIIK等级5(+6)+不自由(+4)+FSI>100(+2) = 20/20。智利：TI-CPI约67(+3)+HIIK等级1(+0)+自由(+0)+FSI约45(+0) = 3/20。同一钴供应商，来源地不同，地理风险相差17分。
+::: tip 示例对比
+DRC：TI-CPI约20(+8)+HIIK等级5(+6)+不自由(+4)+FSI>100(+2) = 20/20。智利：TI-CPI约67(+3)+HIIK等级1(+0)+自由(+0)+FSI约45(+0) = 3/20。同一钴供应商，来源地不同，地理风险相差17分。
+:::
 
 ### 5.5　维度二：矿种固有风险（0-20分）
 
@@ -485,7 +490,9 @@ R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
 • 位于DoL ILAB商品清单中的矿种x来源国组合：+3分
 
-▌制裁命中处理原则　若供应商本身、其UBO、或其主要贸易商直接命中OFAC SDN、UFLPA Entity List、EU制裁或UN制裁名单，不进入常规评分流程，直接启动"即时暂停与法律评估"程序。
+::: warning 制裁命中处理原则
+若供应商本身、其UBO、或其主要贸易商直接命中OFAC SDN、UFLPA Entity List、EU制裁或UN制裁名单，不进入常规评分流程，直接启动"即时暂停与法律评估"程序。
+:::
 
 ### 5.9　实践经验：信息收集
 
@@ -541,23 +548,23 @@ R=负责执行，A=最终问责，C=需咨询，I=知情即可：
 
 ### 6.2　审核委托书的必要内容
 
-M 审核对象：冶炼厂名称/矿区名称/贸易商名称+地址+联系人
+<span class="dd-m">审核对象：冶炼厂名称/矿区名称/贸易商名称+地址+联系人</span>
 
-M 审核方法：文件审查（Desk Review）/ 现场访问（On-site Visit）/ 远程访问（Remote Assessment）
+<span class="dd-m">审核方法：文件审查（Desk Review）/ 现场访问（On-site Visit）/ 远程访问（Remote Assessment）</span>
 
-M 审核标准：如：OECD DDG五步法；RMI RMAP审核协议；CRAFT Code v2.1；定制化审核要求
+<span class="dd-m">审核标准：如：OECD DDG五步法；RMI RMAP审核协议；CRAFT Code v2.1；定制化审核要求</span>
 
-M 覆盖矿种：如：钴；或3TG全矿种；或特定批次来源核查
+<span class="dd-m">覆盖矿种：如：钴；或3TG全矿种；或特定批次来源核查</span>
 
-M 地理范围：核查地点坐标范围（尤其对矿区级核查）
+<span class="dd-m">地理范围：核查地点坐标范围（尤其对矿区级核查）</span>
 
 M：重点审核项（必须明确列出）：武装团体存在/税收证据；原料来源批次记录完整性；ASM/LSM混合情况；工人访谈（须包含匿名保护措施）；拒绝访问或信息限制记录
 
-M 报告格式要求：执行摘要；不符合项清单（分级）；证据附件；审核员APSCA认证编号（如适用）
+<span class="dd-m">报告格式要求：执行摘要；不符合项清单（分级）；证据附件；审核员APSCA认证编号（如适用）</span>
 
-M 数据共享权利：审核结果是否可向客户共享？是否可上传至SEDEX/RMI平台？
+<span class="dd-m">数据共享权利：审核结果是否可向客户共享？是否可上传至SEDEX/RMI平台？</span>
 
-M 核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*
+<span class="dd-m">核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*</span>
 
 ### 6.3　供应商文件准备清单（按审核类型分）
 
@@ -611,7 +618,7 @@ M 核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*
 
 • 近12个月薪资发放记录（须包含加班费计算明细）
 
-• 考勤记录（须与薪资记录交叉一致）
+• 考勤记录（含请假记录，须与薪资记录交叉一致）
 
 • 学生工/实习生名册及相关协议（如有）
 
@@ -635,7 +642,7 @@ M 核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*
 
 • 文件核查阶段：观察员不干预，但记录审核员是否要求查阅B/C类文件，对缺失文件是否充分追问
 
-• M 工人访谈：访谈是否在管理人员不在场的私密环境进行？访谈者是否使用工人母语？被访谈工人是随机选取还是供应商管理层安排？访谈内容是否涉及申诉渠道、工人对工资准确性的感知、是否自愿就业等？
+• <span class="dd-m">工人访谈：访谈是否在管理人员不在场的私密环境进行？访谈者是否使用工人母语？被访谈工人是随机选取还是供应商管理层安排？访谈内容是否涉及申诉渠道、工人对工资准确性的感知、是否自愿就业等？</span>
 
 • 矿区/设施巡检：审核员是否访问了全部区域，还是被限制进入某些区域？限制访问的区域名称和理由是什么？
 
@@ -649,11 +656,13 @@ M 核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*
 
 ### 6.5　整改行动计划（CAP）有效设计
 
+• 两套不同的分级：发现项按严重程度分级（严重/重大/次要），供应商按综合风险评级（极高风险至极低风险，见5.3节）。出现一项严重不符合项，通常在关闭前将该供应商列为极高风险。
+
 • 每项不符合项必须区分"即时纠正（Correction）"和"系统性纠正措施（Corrective Action）"：前者处理已发生的问题（如向工人补发欠付工资），后者修复导致问题的管理漏洞（如建立工资核查机制）。仅做前者不能防止复发。
 
 • 严重不符合项（如CAHRA矿产混入）的CAP须包含：对问题来源矿产暂停采购及生效时间、替代供应商开发计划、向上级管理层和监管机构的报告时限。
 
-• M 时限标准：严重级<=30天；重大级<=60天；次要级<=90天。超过时限未关闭者，自动升级至高一级处理程序。
+• <span class="dd-m">时限标准：严重级<=30天；重大级<=60天；次要级<=90天。超过时限未关闭者，自动升级至高一级处理程序。</span>
 
 • 跟踪机制：每个CAP须指定内部跟踪负责人（非审核机构），并在系统中设置到期提醒。
 
@@ -747,13 +756,15 @@ M 核查期限与费用：*参考：[尽职调查成本指南](/zh/cost-guide)*
 
 ### 8.1　对外年度报告：让报告“经得住追问”
 
-• M 必须披露：本年度识别到的最重要风险（不仅说“我们开展了风险评估”，还要说“识别到了什么”）；已关闭的重大不符合项（案例摘要，脱敏处理）；尚未完全解决的风险及原因。
+• <span class="dd-m">必须披露：本年度识别到的最重要风险（不仅说“我们开展了风险评估”，还要说“识别到了什么”）；已关闭的重大不符合项（案例摘要，脱敏处理）；尚未完全解决的风险及原因。</span>
 
-• M 必须披露：申诉机制的实际运行情况（收到多少申诉？类别分布？处理时限达标率？）
+• <span class="dd-m">必须披露：申诉机制的实际运行情况（收到多少申诉？类别分布？处理时限达标率？）</span>
 
 • 建议披露：供应链覆盖数据；核查活动数量（委托了多少次独立核查？覆盖哪些矿种/来源地区？）
 
-▌检验标准　发布年度报告之前，尝试回答这个问题：“如果外部监管人员拿到我们的报告，他/她能否据此判断我们是否真的认真开展了尽职调查？”如果答案是“不能”，则需要重新审阅报告的披露内容。
+::: tip 检验标准
+发布年度报告之前，尝试回答这个问题：“如果外部监管人员拿到我们的报告，他/她能否据此判断我们是否真的认真开展了尽职调查？”如果答案是“不能”，则需要重新审阅报告的披露内容。
+:::
 
 ### 8.2　向品牌客户/买方的沟通
 
@@ -1015,7 +1026,9 @@ OECD DDG明确指出：突然切断与问题供应商的关系，可能使工人
 
 • 第六层：零部件制造商 → 产品制造商 → 品牌方 → 消费者
 
-▌核心矛盾　OECD DDG要求溯源至冶炼厂，而RMI的RMAP仅对冶炼厂开展审核。即使冶炼厂通过了RMAP，也不等于其原料来源没有问题——它仅意味着冶炼厂在其采购环节执行了OECD流程。ASM矿产进入正规冶炼厂之前往往经过2-4个贸易商，每一层都可能发生混矿（commingling），使溯源在实践中极为困难。
+::: info 核心矛盾
+OECD DDG要求溯源至冶炼厂，而RMI的RMAP仅对冶炼厂开展审核。即使冶炼厂通过了RMAP，也不等于其原料来源没有问题——它仅意味着冶炼厂在其采购环节执行了OECD流程。ASM矿产进入正规冶炼厂之前往往经过2-4个贸易商，每一层都可能发生混矿（commingling），使溯源在实践中极为困难。
+:::
 
 ### A.2　贸易商问题：信息被如何系统性掩盖
 
@@ -1063,7 +1076,9 @@ OECD DDG明确指出：突然切断与问题供应商的关系，可能使工人
 
 • 步骤6：将以上信息汇总为供应链地图（电子表格或可视化工具如Sourcemap），标注每个节点的风险状态和待核查项。
 
-▌ASM实践提示　对于ASM来源的矿产，不要追求与工业矿山同等水平的溯源精度——这在实践中不可能实现。OECD DDG的立场是"按比例"——关键是能证明采取了与风险相称的合理措施。可接受的替代路径包括：供应商采用CRAFT Code自评、参与Fairmined或Fair Cobalt Alliance认证项目、或委托经认可机构对矿区进行独立访问评估。
+::: tip ASM实践提示
+对于ASM来源的矿产，不要追求与工业矿山同等水平的溯源精度——这在实践中不可能实现。OECD DDG的立场是"按比例"——关键是能证明采取了与风险相称的合理措施。可接受的替代路径包括：供应商采用CRAFT Code自评、参与Fairmined或Fair Cobalt Alliance认证项目、或委托经认可机构对矿区进行独立访问评估。
+:::
 
 ### A.4　冲突与高风险地区识别：三角核查组合
 
@@ -1075,7 +1090,9 @@ OECD DDG明确指出：突然切断与问题供应商的关系，可能使工人
 
 • IPIS DRC矿区数据库：专针对DRC/刚果共和国/中非的矿区级数据，含2800+矿点的武装团体存在情况、矿种和开采状况。对于采购DRC矿产的企业，这是不可或缺的直接数据来源。
 
-▌操作示例　某供应商声称其钴来自刚果东部某LSM矿山。操作步骤：(1)在IPIS地图检索该矿区坐标；(2)在ACLED查询该坐标周边50公里12个月内事件记录；(3)将HIIK对DRC卡塔加省的冲突评级纳入背景判断；(4)综合判断是否满足CAHRA认定条件。如三个来源均显示该区域存在活跃武装团体，该来源应标记为"CAHRA高风险"，触发第三方独立矿区核查要求。
+::: tip 操作示例
+某供应商声称其钴来自刚果东部某LSM矿山。操作步骤：(1)在IPIS地图检索该矿区坐标；(2)在ACLED查询该坐标周边50公里12个月内事件记录；(3)将HIIK对DRC卡塔加省的冲突评级纳入背景判断；(4)综合判断是否满足CAHRA认定条件。如三个来源均显示该区域存在活跃武装团体，该来源应标记为"CAHRA高风险"，触发第三方独立矿区核查要求。
+:::
 
 ### A.5　矿种专属项目的实际使用方法
 
@@ -1108,130 +1125,130 @@ OECD DDG明确指出：突然切断与问题供应商的关系，可能使工人
 ### A.6　冶炼厂/精炼厂审核项目
 
 > RMI RMAP（3TG + 钴合规冶炼厂名单）
-  https://www.responsiblemineralsinitiative.org/rmap/conformant-smelters-and-refiners/\\\\\\\*
+  https://www.responsiblemineralsinitiative.org/rmap/conformant-smelters-and-refiners/
 
 -> 合规冶炼厂名单查询；了解哪些冶炼厂处于有效审核状态
 
 > LBMA 负责任黄金精炼厂名单
-  https://www.lbma.org.uk/responsible-sourcing/responsible-sourcing-gold/gold-refiners\\\\\\\*
+  https://www.lbma.org.uk/responsible-sourcing/responsible-sourcing-gold/gold-refiners
 
 -> 黄金精炼厂合规核查，与OFAC有联动机制
 
 > RJC 认证成员查询（黄金/PGMs/钻石）
-  https://www.responsiblejewellery.com/members/\\\\\\\*
+  https://www.responsiblejewellery.com/members/
 
 -> 珠宝行业完整供应链认证查询，2024版COP/COC已于2025年1月生效
 
 ### A.7　矿山级认证项目
 
 > IRMA 认证矿区查询
-  https://responsiblemining.net/irma-certification/certified-sites/\\\\\\\*
+  https://responsiblemining.net/irma-certification/certified-sites/
 
--> 工业矿山社会环境绩效认证，适用所有矿种（排除能源矿产），v2.0修订中\*
+-> 工业矿山社会环境绩效认证，适用所有矿种（排除能源矿产），v2.0修订中
 
 > Fairmined 认证矿组织名单
-  https://fairmined.org/fairmined-certified-mines/\\\\\\\*
+  https://fairmined.org/fairmined-certified-mines/
 
--> ASM黄金/白银/PGMs认证，最严格的ASM标准之一\*
+-> ASM黄金/白银/PGMs认证，最严格的ASM标准之一
 
 > CRAFT Code v2.1（开源框架，CC BY-SA 4.0）
-  https://www.craftmines.org/the-code/\\\\\\\*
+  https://www.craftmines.org/the-code/
 
--> ASM尽职调查评估框架，与OECD完全对齐，免费使用\*
+-> ASM尽职调查评估框架，与OECD完全对齐，免费使用
 
 > Fair Cobalt Alliance / Re|Source（钴积分+溯源）
-  https://faircobaltalliance.org/\\\\\\\*
+  https://faircobaltalliance.org/
 
--> ASM钴供应链积分机制与区块链可追溯平台\*
+-> ASM钴供应链积分机制与区块链可追溯平台
 
 > Alliance for Responsible Mining（ARM）— Fairmined总部
-  https://www.responsiblemines.org/en/\\\\\\\*
+  https://www.responsiblemines.org/en/
 
--> ASM矿产负责任采购的最大推动机构\*
+-> ASM矿产负责任采购的最大推动机构
 
 ### A.8　冲突及高风险地区（CAHRA）识别工具
 
 > HIIK 冲突晴雨表（海德堡）
-  https://hiik.de/conflict-barometer/?lang=en\\\\\\\*
+  https://hiik.de/conflict-barometer/?lang=en
 
--> 年度全球冲突分级，每年12月发布，用于设定CAHRA年度基线\*
+-> 年度全球冲突分级，每年12月发布，用于设定CAHRA年度基线
 
 > ACLED 武装冲突数据库（含API）
-  https://acleddata.com/data/\\\\\\\*
+  https://acleddata.com/data/
 
--> 实时冲突事件，支持坐标查询，可与矿区位置叠加分析，免费注册使用\*
+-> 实时冲突事件，支持坐标查询，可与矿区位置叠加分析，免费注册使用
 
 > Fund for Peace 脆弱国家指数（FSI，含Excel下载）
-  https://fragilestatesindex.org/excel/\\\\\\\*
+  https://fragilestatesindex.org/excel/
 
--> 国家脆弱性年度评分，用于地理风险评分\*
+-> 国家脆弱性年度评分，用于地理风险评分
 
 > IPIS 刚果盆地矿区互动地图（DRC/COG/CAR）
-  https://ipisresearch.be/mapping/webmapping/drcongo/\\\\\\\*
+  https://ipisresearch.be/mapping/webmapping/drcongo/
 
--> DRC 2800+矿点武装活动记录，DRC供应链最关键的公开数据\*
+-> DRC 2800+矿点武装活动记录，DRC供应链最关键的公开数据
 
 > Global Witness 调查报告库
-  https://www.globalwitness.org/en/campaigns/conflict-minerals/\\\\\\\*
+  https://www.globalwitness.org/en/campaigns/conflict-minerals/
 
--> 深度调查案例，提供具体冲突矿产交易链证据\*
+-> 深度调查案例，提供具体冲突矿产交易链证据
 
 > Enough Project — DRC矿产报告
-  https://enoughproject.org/\\\\\\\*
+  https://enoughproject.org/
 
--> 刚果民主共和国武装团体与矿产融资的深度调查\*
+-> 刚果民主共和国武装团体与矿产融资的深度调查
 
 ### A.9　矿种专属负责任采购项目
 
 > ASI — 铝行业管理倡议（认证实体查询）
-  https://aluminium-stewardship.org/asi-certifications/certified-entities/\\\\\\\*
+  https://aluminium-stewardship.org/asi-certifications/certified-entities/
 
--> 铝全价值链认证\*
+-> 铝全价值链认证
 
 > CopperMark（铜/镍/锌/钼，认证参与方）
-  https://coppermark.org/participants/\\\\\\\*
+  https://coppermark.org/participants/
 
--> 矿区和精炼厂认证，覆盖30%+全球铜产量\*
+-> 矿区和精炼厂认证，覆盖30%+全球铜产量
 
 > NickelMark（镍，CopperMark扩展）
-  https://nickelinstitute.org/en/sustainability/esg/responsible-sourcing-and-esg-due-diligence\\\\\\\*
+  https://nickelinstitute.org/en/sustainability/esg/responsible-sourcing-and-esg-due-diligence
 
--> 镍供应链尽职调查框架，与CopperMark共用架构\*
+-> 镍供应链尽职调查框架，与CopperMark共用架构
 
 > Responsible Mica Initiative（云母，印度/马达加斯加）
-  https://responsible-mica-initiative.com/our-members/\\\\\\\*
+  https://responsible-mica-initiative.com/our-members/
 
--> 云母供应链认证，化妆品/汽车涂料行业必查\*
+-> 云母供应链认证，化妆品/汽车涂料行业必查
 
 > ResponsibleSteel（钢铁，认证站点）
-  https://www.responsiblesteel.org/find-certified-sites/\\\\\\\*
+  https://www.responsiblesteel.org/find-certified-sites/
 
--> 钢铁全链认证，覆盖80+站点\*
+-> 钢铁全链认证，覆盖80+站点
 
 > TI-CMC — 钨冲突矿产委员会
-  https://www.ti-cmc.org/\\\\\\\*
+  https://www.ti-cmc.org/
 
--> 钨行业OECD合规核查机制\*
+-> 钨行业OECD合规核查机制
 
 > Cobalt Institute 负责任采购标准（2021版）
-  https://www.cobaltinstitute.org/responsible-supply-chain/\\\\\\\*
+  https://www.cobaltinstitute.org/responsible-supply-chain/
 
--> 钴精炼厂尽职调查标准\*
+-> 钴精炼厂尽职调查标准
 
 > LME 负责任采购要求（2025年4月起强制公开披露）
-  https://www.lme.com/Sustainability-and-Physical-Markets/Sustainability/Responsible-sourcing\\\\\\\*
+  https://www.lme.com/Sustainability-and-Physical-Markets/Sustainability/Responsible-sourcing
 
--> 主要金属交易所合规要求\*
+-> 主要金属交易所合规要求
 
 > Global Battery Alliance — 电池护照
-  https://www.globalbattery.org/battery-passport/\\\\\\\*
+  https://www.globalbattery.org/battery-passport/
 
--> 电动汽车电池供应链全链可追溯，回应欧盟电池法规\*
+-> 电动汽车电池供应链全链可追溯，回应欧盟电池法规
 
 > RJC — 负责任珠宝委员会（黄金/PGMs/钻石）
-  https://www.responsiblejewellery.com/\\\\\\\*
+  https://www.responsiblejewellery.com/
 
--> 珠宝行业完整供应链标准，含Chain of Custody认证，2000+成员\*
+-> 珠宝行业完整供应链标准，含Chain of Custody认证，2000+成员
 
 ---
 
@@ -1311,7 +1328,9 @@ OECD DDG明确指出：突然切断与问题供应商的关系，可能使工人
 
 ────────────────────────────────────────────────────────────────────────
 
-▌样本说明　以上样本约650字，对应实际政策文件建议长度（单独政策文件建议1500-3000字，包含更详细的程序描述）。注意：本样本中的空白处（如电话号码、公司名称）须在实际文件中填写完整后方可发布。发布前须经法律顾问审核以确保与所在地法律要求一致。
+::: tip 样本说明
+以上样本约650字，对应实际政策文件建议长度（单独政策文件建议1500-3000字，包含更详细的程序描述）。注意：本样本中的空白处（如电话号码、公司名称）须在实际文件中填写完整后方可发布。发布前须经法律顾问审核以确保与所在地法律要求一致。
+:::
 
 ### B.2　供应商矿产溯源申报表——完整填写样本
 
@@ -1544,7 +1563,9 @@ OECD DDG矿产指南第三步（设计并实施风险应对策略）；供应商
 
 • 整改计划草稿生成：根据核查报告中的不符合项，使用LLM自动生成CAP初稿（含纠正措施建议和时限）。人工审核后作为与供应商沟通的起始文件，可将CAP制定时间从数天缩短至数小时。
 
-▌重要边界　所有AI生成的分析和文件均须经过合规人员的实质性审核。特别是：供应商上制裁名单的最终确认、风险评级决定、以及整改计划的批准，须由具备资质的人员执行（AI是效率工具，不是决策主体）。
+::: warning 重要边界
+所有AI生成的分析和文件均须经过合规人员的实质性审核。特别是：供应商上制裁名单的最终确认、风险评级决定、以及整改计划的批准，须由具备资质的人员执行（AI是效率工具，不是决策主体）。
+:::
 
 ### C.5　商业平台 vs 自建系统的选择框架
 
@@ -1577,140 +1598,140 @@ OECD DDG矿产指南第三步（设计并实施风险应对策略）；供应商
 ### D.1　制裁与实体名单（所有提供批量下载）
 
 > OpenSanctions（汇聚329个制裁来源，含API）
-  https://www.opensanctions.org/\\\\\\\*
+  https://www.opensanctions.org/
 
--> 免费研究；商业API批量筛查；推荐用于多名单同时筛查\*
+-> 免费研究；商业API批量筛查；推荐用于多名单同时筛查
 
 > OFAC SDN名单（XML/CSV批量下载）
-  https://www.treasury.gov/ofac/downloads/sdn.xml\\\\\\\*
+  https://www.treasury.gov/ofac/downloads/sdn.xml
 
--> 最重要的美国制裁名单，每日更新，支持批量自动解析\*
+-> 最重要的美国制裁名单，每日更新，支持批量自动解析
 
 > US BIS Entity List（Excel下载）
-  https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list\\\\\\\*
+  https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list
 
--> 美国出口管制实体名单，主要影响技术类商品\*
+-> 美国出口管制实体名单，主要影响技术类商品
 
 > UFLPA Entity List（DHS/CBP）
-  https://www.dhs.gov/uflpa-entity-list\\\\\\\*
+  https://www.dhs.gov/uflpa-entity-list
 
--> 新疆强迫劳动相关实体，持续新增，建议季度自动筛查\*
+-> 新疆强迫劳动相关实体，持续新增，建议季度自动筛查
 
 > EU财政制裁数据库（FSF）及制裁地图
-  https://www.sanctionsmap.eu/\\\\\\\*
+  https://www.sanctionsmap.eu/
 
--> 欧盟制裁交互式地图；金融制裁数据库提供批量下载\*
+-> 欧盟制裁交互式地图；金融制裁数据库提供批量下载
 
 > UN安理会制裁综合名单（XML下载）
-  https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list\\\\\\\*
+  https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list
 
--> 全球最低基准制裁名单，727个个人+273个实体\*
+-> 全球最低基准制裁名单，727个个人+273个实体
 
 > CBP WRO/发现清单（美国强迫劳动扣留令）
-  https://www.cbp.gov/trade/forced-labor/withhold-release-orders-and-findings\\\\\\\*
+  https://www.cbp.gov/trade/forced-labor/withhold-release-orders-and-findings
 
--> 美国海关扣留订单，产品级别的强迫劳动执法记录\*
+-> 美国海关扣留订单，产品级别的强迫劳动执法记录
 
 ### D.2　国家/地区风险指数
 
 > Transparency International CPI（含Excel下载）
-  https://www.transparency.org/en/cpi\\\\\\\*
+  https://www.transparency.org/en/cpi
 
--> 腐败感知指数，年度发布，地理风险评分核心数据来源\*
+-> 腐败感知指数，年度发布，地理风险评分核心数据来源
 
 > Freedom House 全球自由报告
-  https://freedomhouse.org/report/freedom-world\\\\\\\*
+  https://freedomhouse.org/report/freedom-world
 
--> 政治权利与公民自由年度评级，195个国家\*
+-> 政治权利与公民自由年度评级，195个国家
 
 > WJP 法治指数（含数据下载）
-  https://worldjusticeproject.org/rule-of-law-index/\\\\\\\*
+  https://worldjusticeproject.org/rule-of-law-index/
 
--> 143国法治水平量化数据，覆盖腐败、基本权利、监管执行等8个维度\*
+-> 143国法治水平量化数据，覆盖腐败、基本权利、监管执行等8个维度
 
 > Walk Free 全球奴役指数
-  https://www.walkfree.org/global-slavery-index/\\\\\\\*
+  https://www.walkfree.org/global-slavery-index/
 
--> 强迫劳动和现代奴役的国别估算，160个国家\*
+-> 强迫劳动和现代奴役的国别估算，160个国家
 
 > ITUC 全球劳工权利指数（年度）
-  https://www.ituc-csi.org/global-rights-index\\\\\\\*
+  https://www.ituc-csi.org/global-rights-index
 
--> 年度工人权利保护评级，149个国家\*
+-> 年度工人权利保护评级，149个国家
 
 > US DoL ILAB 商品清单（Excel下载）
-  https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods\\\\\\\*
+  https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods
 
--> 204件商品x82个国家的童工/强迫劳动清单，2024年大幅扩容\*
+-> 204件商品x82个国家的童工/强迫劳动清单，2024年大幅扩容
 
 ### D.3　ESG与劳工评估平台
 
 > EcoVadis 供应商可持续性评级
-  https://ecovadis.com/\\\\\\\*
+  https://ecovadis.com/
 
--> 15万+企业评级，问卷+文件审查，非现场核查\*
+-> 15万+企业评级，问卷+文件审查，非现场核查
 
 > CDP 供应链项目
-  https://www.cdp.net/en/supply-chain\\\\\\\*
+  https://www.cdp.net/en/supply-chain
 
--> 供应商环境数据披露，年度披露周期，4.5万+供应商参与\*
+-> 供应商环境数据披露，年度披露周期，4.5万+供应商参与
 
 > Know the Chain 强迫劳动基准
-  https://www.business-humanrights.org/en/from-us/knowthechain/\\\\\\\*
+  https://www.business-humanrights.org/en/from-us/knowthechain/
 
--> 电子/服装/食品行业公司尽职调查成熟度评分及最佳实践\*
+-> 电子/服装/食品行业公司尽职调查成熟度评分及最佳实践
 
 > Business \\\\\\\& Human Rights Resource Centre
-  https://www.business-humanrights.org/\\\\\\\*
+  https://www.business-humanrights.org/
 
--> 企业人权相关新闻和案例的最大公开数据库\*
+-> 企业人权相关新闻和案例的最大公开数据库
 
 > CHRB — 企业人权基准（WBA）
-  https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark\\\\\\\*
+  https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark
 
--> 100家公司的人权绩效基准评估，含供应链尽职调查指标\*
+-> 100家公司的人权绩效基准评估，含供应链尽职调查指标
 
 ### D.4　自动化、AI与贸易数据工具
 
 > OpenSanctions API（制裁筛查API）
-  https://www.opensanctions.org/api/\\\\\\\*
+  https://www.opensanctions.org/api/
 
--> 329个制裁来源的统一API接口，免费（非商业）/商业版均可用\*
+-> 329个制裁来源的统一API接口，免费（非商业）/商业版均可用
 
 > ACLED API（实时冲突数据API）
-  https://acleddata.com/data/\\\\\\\*
+  https://acleddata.com/data/
 
--> 按坐标/国家/时间范围查询实时冲突数据，免费注册使用\*
+-> 按坐标/国家/时间范围查询实时冲突数据，免费注册使用
 
 > Sourcemap — 供应链可视化与监控
-  https://www.sourcemap.com/\\\\\\\*
+  https://www.sourcemap.com/
 
--> 供应链地图绘制+卫星监控+AI欺诈检测\*
+-> 供应链地图绘制+卫星监控+AI欺诈检测
 
 > Assent Compliance — 矿产合规自动化
-  https://www.assent.com/\\\\\\\*
+  https://www.assent.com/
 
--> 矿产合规专属平台，CMRT收集与冶炼厂筛查自动化\*
+-> 矿产合规专属平台，CMRT收集与冶炼厂筛查自动化
 
 > IntegrityNext — 多层供应链合规
-  https://www.integritynext.com/\\\\\\\*
+  https://www.integritynext.com/
 
--> 500+采购团队使用，覆盖REACH/EUDR/冲突矿产/碳排放\*
+-> 500+采购团队使用，覆盖REACH/EUDR/冲突矿产/碳排放
 
 > Sphera SCRM — 供应链风险管理
-  https://sphera.com/solutions/supply-chain-risk-management/\\\\\\\*
+  https://sphera.com/solutions/supply-chain-risk-management/
 
--> 实时风险监控+AI预警，适合大型供应链\*
+-> 实时风险监控+AI预警，适合大型供应链
 
 > Import Genius — 贸易数据分析
-  https://www.importgenius.com/\\\\\\\*
+  https://www.importgenius.com/
 
--> 8M+企业贸易记录，核查供应商可信度和供应链关系\*
+-> 8M+企业贸易记录，核查供应商可信度和供应链关系
 
 > Panjiva（S\\\\\\\&P Global）— 供应链情报
-  https://panjiva.com/\\\\\\\*
+  https://panjiva.com/
 
--> 9M+企业、30个数据来源的贸易记录，供应链可见度分析\*
+-> 9M+企业、30个数据来源的贸易记录，供应链可见度分析
 
 ### D.5　主要国际指南文件（仅列出，已广泛可获取）
 

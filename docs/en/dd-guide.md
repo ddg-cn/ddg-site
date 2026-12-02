@@ -9,6 +9,11 @@ import ExitChecklist from '../components/ExitChecklist.vue'
 import { DD_PHASES, DD_ROLES, ddItems } from '../components/dd/checklist.js'
 </script>
 
+<style>
+.dd-m { background: var(--vp-c-brand-soft); border-left: 3px solid var(--vp-c-brand-1); padding: 1px 6px; border-radius: 3px; }
+.dd-o { background: var(--vp-c-default-soft); border-left: 3px solid var(--vp-c-text-3); padding: 1px 6px; border-radius: 3px; }
+</style>
+
 # Supply Chain Due Diligence Practical Guide
 
 **Find the harm to people and the environment in your supply chain. Prevent it, reduce it, put it right, and be able to show evidence of what you did.**
@@ -232,23 +237,25 @@ Before doing any real due diligence work, what written documents does a company 
 
 • Document 6 Grievance and remediation procedure (Grievance \& Remediation Procedure)
 
-▌Common mistake:  To respond to customer enquiries and audits, companies keep polishing the wording of their policy documents and delay starting to collect real supplier information. Advice: Documents 1 and 2 should be completed and published as v1.0 within 30 days, even if they are not yet perfect (perfect is the enemy of effective).
+::: warning Common mistake
+To respond to customer enquiries and audits, companies keep polishing the wording of their policy documents and delay starting to collect real supplier information. Advice: Documents 1 and 2 should be completed and published as v1.0 within 30 days, even if they are not yet perfect (perfect is the enemy of effective).
+:::
 
 ### 4.1 Document 1: Supply chain due diligence policy template
 
-Template notes: M = mandatory, O = recommended. Below is the structure of the core clauses; companies can expand on it.
+Template notes: <span class="dd-m">blue shading = mandatory</span>, <span class="dd-o">grey shading = recommended</span>. The shading is not copied with the text. Below is the structure of the core clauses; companies can expand on it.
 
 **[Template] Supply chain responsible sourcing and due diligence policy**
 
-M Document number and version: DD-POL-001 v1.0
+<span class="dd-m">Document number and version: DD-POL-001 v1.0</span>
 
-M **Effective date:***\[please fill in]*
+<span class="dd-m">**Effective date:***\[please fill in]*</span>
 
-M Approved by (position): Chief Executive Officer / Chair of the Board
+<span class="dd-m">Approved by (position): Chief Executive Officer / Chair of the Board</span>
 
-M Scope: all group employees and third parties carrying out purchasing on the company's authority
+<span class="dd-m">Scope: all group employees and third parties carrying out purchasing on the company's authority</span>
 
-M Review cycle: reviewed once a year, or promptly when relevant laws change significantly
+<span class="dd-m">Review cycle: reviewed once a year, or promptly when relevant laws change significantly</span>
 
 Article 1 Purpose of the policy
 
@@ -266,9 +273,9 @@ Article 4 Supplier requirements
 
 All suppliers must sign and comply with the Supplier Code of Conduct, and cooperate with information collection, site visits and third-party verification. Compliance will be taken into account in supplier qualification, renewal decisions and allocation of purchases.
 
-M: Clause for mineral supply chains: suppliers must also comply with the Supplementary Requirements for Responsible Mineral Sourcing, including providing CMRT reports, proving the RMAP compliance status of smelters, and providing proof of origin for high-risk mining areas.
+<span class="dd-m">Clause for mineral supply chains: suppliers must also comply with the Supplementary Requirements for Responsible Mineral Sourcing, including providing CMRT reports, proving the RMAP compliance status of smelters, and providing proof of origin for high-risk mining areas.</span>
 
-O: UFLPA clause: where applicable, set out disclosure requirements and handling procedures for supply chains linked to Xinjiang
+<span class="dd-o">UFLPA clause: where applicable, set out disclosure requirements and handling procedures for supply chains linked to Xinjiang</span>
 
 Article 5 Responsibility
 
@@ -296,29 +303,25 @@ The SCoC must be an annex to the purchase contract, and the contract must state 
 
 • Business ethics: no bribery; disclosure of conflicts of interest; anti-money laundering compliance; data protection
 
-• M Clause for minerals: carry out OECD DDG due diligence on minerals sourced; disclose the names and countries of origin of all smelters/refiners; do not source from mines controlled by armed groups; support independent verification; pass equivalent requirements to tier 2 suppliers.
+• <span class="dd-m">Clause for minerals: carry out OECD DDG due diligence on minerals sourced; disclose the names and countries of origin of all smelters/refiners; do not source from mines controlled by armed groups; support independent verification; pass equivalent requirements to tier 2 suppliers.</span>
 
-• M Special ASM disclosure: if the supply chain includes ASM minerals, also disclose mine site coordinates (if available), names of intermediate traders, and the due diligence measures used (CRAFT assessment, IPIS verification, etc.)
+• <span class="dd-m">Special ASM disclosure: if the supply chain includes ASM minerals, also disclose mine site coordinates (if available), names of intermediate traders, and the due diligence measures used (CRAFT assessment, IPIS verification, etc.)</span>
 
-• O Cascade requirement: suppliers must pass the code's requirements on to their direct suppliers, and have a duty to monitor the compliance of their tier 1 suppliers.
+• <span class="dd-o">Cascade requirement: suppliers must pass the code's requirements on to their direct suppliers, and have a duty to monitor the compliance of their tier 1 suppliers.</span>
 
 ### 4.3 Document 3: RACI matrix (responsibility for core activities)
 
 R = Responsible (does the work), A = Accountable (final accountability), C = Consulted, I = Informed:
 
-• Supplier risk tiering  R: Purchasing/supply chain  A: Compliance Director  C: Legal  I: Senior management
-
-• SAQ collection and checking  R: Purchasing  A: Compliance  C: Quality  I: Finance
-
-• Corrective plans for high-risk suppliers  R: Purchasing + Compliance  A: VP Purchasing  C: Legal + HR  I: CEO
-
-• Commissioning third-party verification  R: Compliance  A: Compliance Director  C: Purchasing + Legal  I: Audit Committee
-
-• External annual report  R: ESG/Compliance  A: CEO  C: Legal + IR  I: Board
-
-• Handling grievance cases  R: Compliance  A: Compliance Director  C: Legal + HR  I: CEO (major cases)
-
-• Annual policy review  R: Compliance  A: CEO/Board  C: All functions  I: All employees
+| Activity | R (does the work) | A (accountable) | C (consulted) | I (informed) |
+|-|-|-|-|-|
+| Supplier risk tiering | Purchasing/supply chain | Compliance Director | Legal | Senior management |
+| SAQ collection and checking | Purchasing | Compliance | Quality | Finance |
+| Corrective plans for high-risk suppliers | Purchasing + Compliance | VP Purchasing | Legal + HR | CEO |
+| Commissioning third-party verification | Compliance | Compliance Director | Purchasing + Legal | Audit Committee |
+| External annual report | ESG/Compliance | CEO | Legal + IR | Board |
+| Handling grievance cases | Compliance | Compliance Director | Legal + HR | CEO (major cases) |
+| Annual policy review | Compliance | CEO/Board | All functions | All employees |
 
 ### 4.4 Supplier SAQ design principles
 
@@ -328,7 +331,7 @@ Most SAQs fail because they ask too many questions that give little information.
 
 • Ask about "facts", not "commitments": do not ask "Do you commit not to use child labour?" Ask "As of this quarter, what share of total employees are workers aged 16–18? Has the work they do been through an occupational health risk assessment?"
 
-• M Key questions in the minerals version: list the names of all 3TG/cobalt/lithium mineral suppliers this quarter (with company registration numbers); which have passed RMAP audit? For those that have not passed RMAP, how do you check the origin of their minerals? Names and RMAP status of all known smelters.
+• <span class="dd-m">Key questions in the minerals version: list the names of all 3TG/cobalt/lithium mineral suppliers this quarter (with company registration numbers); which have passed RMAP audit? For those that have not passed RMAP, how do you check the origin of their minerals? Names and RMAP status of all known smelters.</span>
 
 • Build in "consistency traps": ask for the same information in two ways (for example "lowest hourly wage" and "monthly wage ÷ hours worked") to spot made-up answers
 
@@ -403,11 +406,11 @@ As of March 2025, the UFLPA Entity List included 144+ entities, and it keeps gro
 
 • Supply chain tier risk (Tier Opacity Risk): weight 20%, maximum 16 points
 
-• Supplier compliance status (Compliance Status): weight 20%, maximum 16 points (reverse scoring: better compliance gives a lower score)
+• Supplier compliance status (Compliance Status): weight 20%, maximum 16 points
 
 • Sanctions and regulatory exposure (Regulatory Exposure): weight 10%, maximum 8 points. A hit on a sanctions list triggers immediate action directly and does not go through normal scoring
 
-Overall risk rating bands:
+Overall risk rating bands (reverse scoring: a higher score means higher risk, so for compliance status, better compliance gives a lower score):
 
 • Very high risk (80-100): act now, suspend purchasing, enhanced due diligence
 
@@ -431,7 +434,9 @@ Data sources combined: TI-CPI + HIIK Conflict Barometer + Freedom House + WJP Ru
 
 • FSI >90: +2 points; 70-90: +1 point; <70: +0 points
 
-▌Example comparison DRC: TI-CPI about 20 (+8) + HIIK intensity 5 (+6) + Not Free (+4) + FSI >100 (+2) = 20/20. Chile: TI-CPI about 67 (+3) + HIIK intensity 1 (+0) + Free (+0) + FSI about 45 (+0) = 3/20. For the same cobalt supplier, a different source location means a 17-point difference in geographic risk.
+::: tip Example comparison
+DRC: TI-CPI about 20 (+8) + HIIK intensity 5 (+6) + Not Free (+4) + FSI >100 (+2) = 20/20. Chile: TI-CPI about 67 (+3) + HIIK intensity 1 (+0) + Free (+0) + FSI about 45 (+0) = 3/20. For the same cobalt supplier, a different source location means a 17-point difference in geographic risk.
+:::
 
 ### 5.5 Dimension 2: Mineral inherent risk (0-20 points)
 
@@ -485,7 +490,9 @@ Data sources combined: TI-CPI + HIIK Conflict Barometer + Freedom House + WJP Ru
 
 • Mineral x source country combination is on the DoL ILAB goods list: +3 points
 
-▌Principle for handling sanctions hits If the supplier itself, its UBO, or its main trader is a direct hit on OFAC SDN, the UFLPA Entity List, EU sanctions or UN sanctions lists, it does not enter the normal scoring process. Start the "immediate suspension and legal assessment" procedure directly.
+::: warning Principle for handling sanctions hits
+If the supplier itself, its UBO, or its main trader is a direct hit on OFAC SDN, the UFLPA Entity List, EU sanctions or UN sanctions lists, it does not enter the normal scoring process. Start the "immediate suspension and legal assessment" procedure directly.
+:::
 
 ### 5.9 Lessons from practice: collecting information
 
@@ -541,23 +548,23 @@ Good practice: A high overall risk for the source country (for example DRC geogr
 
 ### 6.2 What the audit engagement letter must contain
 
-M Audit subject: name of smelter / mine site / trader + address + contact person
+<span class="dd-m">Audit subject: name of smelter / mine site / trader + address + contact person</span>
 
-M Audit method: document review (Desk Review) / on-site visit (On-site Visit) / remote assessment (Remote Assessment)
+<span class="dd-m">Audit method: document review (Desk Review) / on-site visit (On-site Visit) / remote assessment (Remote Assessment)</span>
 
-M Audit standard: for example, the OECD DDG five-step framework; the RMI RMAP audit protocol; CRAFT Code v2.1; tailored audit requirements
+<span class="dd-m">Audit standard: for example, the OECD DDG five-step framework; the RMI RMAP audit protocol; CRAFT Code v2.1; tailored audit requirements</span>
 
-M Minerals covered: for example, cobalt; or all 3TG minerals; or source verification of specific batches
+<span class="dd-m">Minerals covered: for example, cobalt; or all 3TG minerals; or source verification of specific batches</span>
 
-M Geographic scope: coordinate range of the verification sites (especially for mine-site verification)
+<span class="dd-m">Geographic scope: coordinate range of the verification sites (especially for mine-site verification)</span>
 
-M: Priority audit items (must be listed clearly): presence of armed groups / evidence of taxes; completeness of batch records of raw material sources; mix of ASM and LSM; worker interviews (must include anonymity protection); records of refused access or restricted information
+<span class="dd-m">Priority audit items (must be listed clearly): presence of armed groups / evidence of taxes; completeness of batch records of raw material sources; mix of ASM and LSM; worker interviews (must include anonymity protection); records of refused access or restricted information</span>
 
-M Report format requirements: executive summary; list of non-compliances (graded); evidence annexes; auditor APSCA certification number (if applicable)
+<span class="dd-m">Report format requirements: executive summary; list of non-compliances (graded); evidence annexes; auditor APSCA certification number (if applicable)</span>
 
-M Data sharing rights: Can audit results be shared with customers? Can they be uploaded to the SEDEX/RMI platforms?
+<span class="dd-m">Data sharing rights: Can audit results be shared with customers? Can they be uploaded to the SEDEX/RMI platforms?</span>
 
-M Verification timeline and fees: *Reference: [Due Diligence Cost Guide](/en/cost-guide)*
+<span class="dd-m">Verification timeline and fees: *Reference: [Due Diligence Cost Guide](/en/cost-guide)*</span>
 
 ### 6.3 Supplier document preparation checklist (by audit type)
 
@@ -611,7 +618,7 @@ Send the following document checklist to the supplier at least 30 days before th
 
 • Payroll records for the last 12 months (must include overtime pay calculation details)
 
-• Attendance records (must match the payroll records)
+• Attendance records (including leave records; must match the payroll records)
 
 • Register of student workers/interns and related agreements (if any)
 
@@ -635,7 +642,7 @@ Send the following document checklist to the supplier at least 30 days before th
 
 • Document review stage: The observer does not intervene, but records whether the auditor asks to see Category B/C documents, and whether the auditor follows up properly on missing documents
 
-• M Worker interviews: Are interviews held in a private setting without managers present? Does the interviewer use the workers' native language? Are the interviewed workers chosen at random, or arranged by supplier management? Do the interviews cover grievance channels, workers' views on whether their pay is accurate, whether they work voluntarily, and so on?
+• <span class="dd-m">Worker interviews: Are interviews held in a private setting without managers present? Does the interviewer use the workers' native language? Are the interviewed workers chosen at random, or arranged by supplier management? Do the interviews cover grievance channels, workers' views on whether their pay is accurate, whether they work voluntarily, and so on?</span>
 
 • Mine site / facility walk-through: Did the auditor visit all areas, or was access to some areas restricted? What are the names of the restricted areas, and what reasons were given?
 
@@ -649,11 +656,13 @@ Send the following document checklist to the supplier at least 30 days before th
 
 ### 6.5 Designing an effective corrective action plan (CAP)
 
+• Two different scales: findings are graded by severity (critical / major / minor), while suppliers are rated by overall risk (very high to very low, section 5.3). One critical finding normally puts the supplier in the very-high-risk band until it is closed.
+
 • For every non-compliance, separate "immediate correction (Correction)" from "systemic corrective action (Corrective Action)". The first deals with a problem that has already happened (for example, paying workers their unpaid wages). The second fixes the management gap that caused it (for example, setting up a wage checking process). Doing only the first does not prevent the problem from happening again.
 
 • The CAP for a critical non-compliance (for example, CAHRA minerals mixed in) must include: suspension of purchases of the minerals from the problem source, and the date it takes effect; a plan to develop alternative suppliers; and deadlines for reporting to senior management and regulators.
 
-• M Deadline standards: critical <=30 days; major <=60 days; minor <=90 days. Items not closed by the deadline are escalated automatically to the next level of handling.
+• <span class="dd-m">Deadline standards: critical <=30 days; major <=60 days; minor <=90 days. Items not closed by the deadline are escalated automatically to the next level of handling.</span>
 
 • Tracking: Each CAP must have a named internal owner for tracking (not the audit body), with due-date reminders set in the system.
 
@@ -747,13 +756,15 @@ Set up two levels of internal reporting: an operational level (monthly/quarterly
 
 ### 8.1 Annual external report: make it "stand up to questions"
 
-• M Must disclose: the most important risks identified this year (do not only say "we carried out a risk assessment"; also say "what we found"); major non-conformities that were closed (case summaries, anonymised); risks not yet fully resolved, and why.
+• <span class="dd-m">Must disclose: the most important risks identified this year (do not only say "we carried out a risk assessment"; also say "what we found"); major non-conformities that were closed (case summaries, anonymised); risks not yet fully resolved, and why.</span>
 
-• M Must disclose: how the grievance mechanism actually works in practice (How many grievances were received? Breakdown by category? Share handled within the target time?)
+• <span class="dd-m">Must disclose: how the grievance mechanism actually works in practice (How many grievances were received? Breakdown by category? Share handled within the target time?)</span>
 
 • Recommended: supply chain coverage data; number of verification activities (How many independent verifications were commissioned? Which minerals / source regions did they cover?)
 
-▌Test　Before you publish the annual report, try to answer this question: "If an external regulator read our report, could he or she judge from it whether we really carried out due diligence seriously?" If the answer is "no", review the disclosures in the report again.
+::: tip Test
+Before you publish the annual report, try to answer this question: "If an external regulator read our report, could he or she judge from it whether we really carried out due diligence seriously?" If the answer is "no", review the disclosures in the report again.
+:::
 
 ### 8.2 Communication with brand customers / buyers
 
@@ -1015,7 +1026,9 @@ This appendix holds the in-depth material on mineral supply chains from the orig
 
 • Tier 6: Component manufacturer → product manufacturer → brand → consumer
 
-▌Core tension The OECD DDG requires traceability up to the smelter, and the RMI's RMAP audits only smelters. Even when a smelter passes RMAP, this does not mean its raw material sources are free of problems. It only means the smelter applied the OECD process in its own sourcing. Before ASM minerals reach a formal smelter, they often pass through 2-4 traders. At each layer, ore can be mixed (commingling), which makes traceability very hard in practice.
+::: info Core tension
+The OECD DDG requires traceability up to the smelter, and the RMI's RMAP audits only smelters. Even when a smelter passes RMAP, this does not mean its raw material sources are free of problems. It only means the smelter applied the OECD process in its own sourcing. Before ASM minerals reach a formal smelter, they often pass through 2-4 traders. At each layer, ore can be mixed (commingling), which makes traceability very hard in practice.
+:::
 
 ### A.2 The Trader Problem: How Information Is Systematically Hidden
 
@@ -1063,7 +1076,9 @@ Artisanal minerals are labelled as coming from an industrial mine that holds a f
 
 • Step 6: Bring all of this information together in a supply chain map (spreadsheet or a visual tool such as Sourcemap). Mark the risk status and open verification items for each node.
 
-▌ASM practice tip For ASM-sourced minerals, do not aim for the same traceability precision as for industrial mines. This is not possible in practice. The OECD DDG position is "proportionality": what matters is being able to show you took reasonable steps in line with the risk. Acceptable alternative routes include: suppliers using the CRAFT Code self-assessment; joining certification programmes such as Fairmined or the Fair Cobalt Alliance; or commissioning a recognised body to do an independent site visit and assessment.
+::: tip ASM practice tip
+For ASM-sourced minerals, do not aim for the same traceability precision as for industrial mines. This is not possible in practice. The OECD DDG position is "proportionality": what matters is being able to show you took reasonable steps in line with the risk. Acceptable alternative routes include: suppliers using the CRAFT Code self-assessment; joining certification programmes such as Fairmined or the Fair Cobalt Alliance; or commissioning a recognised body to do an independent site visit and assessment.
+:::
 
 ### A.4 Identifying Conflict-Affected and High-Risk Areas: A Triangulation Set
 
@@ -1075,7 +1090,9 @@ Using any one conflict database on its own leads to missed or wrong judgements. 
 
 • IPIS DRC mine site database: mine-level data for the DRC, the Republic of the Congo and the Central African Republic, covering more than 2,800 mine sites, with armed group presence, minerals and mining status. For companies buying DRC minerals, this is an essential direct data source.
 
-▌Worked example A supplier says its cobalt comes from an LSM mine in eastern Congo. Steps: (1) search the mine coordinates on the IPIS map; (2) query ACLED for events within 50 km of those coordinates in the past 12 months; (3) use HIIK's conflict rating for the DRC's Katanga province as background; (4) decide overall whether the CAHRA criteria are met. If all three sources show active armed groups in the area, mark the source as "CAHRA high risk". This triggers a requirement for an independent third-party mine site check.
+::: tip Worked example
+A supplier says its cobalt comes from an LSM mine in eastern Congo. Steps: (1) search the mine coordinates on the IPIS map; (2) query ACLED for events within 50 km of those coordinates in the past 12 months; (3) use HIIK's conflict rating for the DRC's Katanga province as background; (4) decide overall whether the CAHRA criteria are met. If all three sources show active armed groups in the area, mark the source as "CAHRA high risk". This triggers a requirement for an independent third-party mine site check.
+:::
 
 ### A.5 How to Use Mineral-Specific Programmes in Practice
 
@@ -1108,130 +1125,130 @@ Using any one conflict database on its own leads to missed or wrong judgements. 
 ### A.6 Smelter / Refiner Audit Programmes
 
 > RMI RMAP (3TG + cobalt conformant smelter list)
-  https://www.responsiblemineralsinitiative.org/rmap/conformant-smelters-and-refiners/\\\\\\\*
+  https://www.responsiblemineralsinitiative.org/rmap/conformant-smelters-and-refiners/
 
 -> Look up the conformant smelter list; see which smelters have an active audit status
 
 > LBMA Responsible Gold refiners list
-  https://www.lbma.org.uk/responsible-sourcing/responsible-sourcing-gold/gold-refiners\\\\\\\*
+  https://www.lbma.org.uk/responsible-sourcing/responsible-sourcing-gold/gold-refiners
 
 -> Compliance checks on gold refiners; linked to OFAC
 
 > RJC certified members search (gold / PGMs / diamonds)
-  https://www.responsiblejewellery.com/members/\\\\\\\*
+  https://www.responsiblejewellery.com/members/
 
 -> Search for full supply chain certification in the jewellery sector; the 2024 COP/COC took effect in January 2025
 
 ### A.7 Mine-Level Certification Programmes
 
 > IRMA certified sites search
-  https://responsiblemining.net/irma-certification/certified-sites/\\\\\\\*
+  https://responsiblemining.net/irma-certification/certified-sites/
 
--> Social and environmental performance certification for industrial mines; covers all minerals (excluding energy minerals); v2.0 under revision\*
+-> Social and environmental performance certification for industrial mines; covers all minerals (excluding energy minerals); v2.0 under revision
 
 > Fairmined list of certified mining organisations
-  https://fairmined.org/fairmined-certified-mines/\\\\\\\*
+  https://fairmined.org/fairmined-certified-mines/
 
--> Certification for ASM gold, silver and PGMs; one of the strictest ASM standards\*
+-> Certification for ASM gold, silver and PGMs; one of the strictest ASM standards
 
 > CRAFT Code v2.1 (open-source framework, CC BY-SA 4.0)
-  https://www.craftmines.org/the-code/\\\\\\\*
+  https://www.craftmines.org/the-code/
 
--> ASM due diligence assessment framework, fully aligned with the OECD, free to use\*
+-> ASM due diligence assessment framework, fully aligned with the OECD, free to use
 
 > Fair Cobalt Alliance / Re|Source (cobalt credits + traceability)
-  https://faircobaltalliance.org/\\\\\\\*
+  https://faircobaltalliance.org/
 
--> Credits mechanism and blockchain traceability platform for the ASM cobalt supply chain\*
+-> Credits mechanism and blockchain traceability platform for the ASM cobalt supply chain
 
 > Alliance for Responsible Mining (ARM) — home of Fairmined
-  https://www.responsiblemines.org/en/\\\\\\\*
+  https://www.responsiblemines.org/en/
 
--> The largest organisation promoting responsible sourcing of ASM minerals\*
+-> The largest organisation promoting responsible sourcing of ASM minerals
 
 ### A.8 Tools for Identifying Conflict-Affected and High-Risk Areas (CAHRAs)
 
 > HIIK Conflict Barometer (Heidelberg)
-  https://hiik.de/conflict-barometer/?lang=en\\\\\\\*
+  https://hiik.de/conflict-barometer/?lang=en
 
--> Yearly global conflict ratings, published every December; used to set the yearly CAHRA baseline\*
+-> Yearly global conflict ratings, published every December; used to set the yearly CAHRA baseline
 
 > ACLED armed conflict database (with API)
-  https://acleddata.com/data/\\\\\\\*
+  https://acleddata.com/data/
 
--> Real-time conflict events; supports coordinate queries and overlay with mine locations; free with registration\*
+-> Real-time conflict events; supports coordinate queries and overlay with mine locations; free with registration
 
 > Fund for Peace Fragile States Index (FSI, with Excel download)
-  https://fragilestatesindex.org/excel/\\\\\\\*
+  https://fragilestatesindex.org/excel/
 
--> Yearly country fragility scores; used for geographic risk scoring\*
+-> Yearly country fragility scores; used for geographic risk scoring
 
 > IPIS interactive map of Congo Basin mine sites (DRC/COG/CAR)
-  https://ipisresearch.be/mapping/webmapping/drcongo/\\\\\\\*
+  https://ipisresearch.be/mapping/webmapping/drcongo/
 
--> Records of armed activity at 2,800+ DRC mine sites; the most important public data for DRC supply chains\*
+-> Records of armed activity at 2,800+ DRC mine sites; the most important public data for DRC supply chains
 
 > Global Witness investigations library
-  https://www.globalwitness.org/en/campaigns/conflict-minerals/\\\\\\\*
+  https://www.globalwitness.org/en/campaigns/conflict-minerals/
 
--> In-depth case investigations, with evidence of specific conflict mineral trading chains\*
+-> In-depth case investigations, with evidence of specific conflict mineral trading chains
 
 > Enough Project — DRC minerals reports
-  https://enoughproject.org/\\\\\\\*
+  https://enoughproject.org/
 
--> In-depth investigations into armed groups and mineral financing in the Democratic Republic of the Congo\*
+-> In-depth investigations into armed groups and mineral financing in the Democratic Republic of the Congo
 
 ### A.9 Mineral-Specific Responsible Sourcing Programmes
 
 > ASI — Aluminium Stewardship Initiative (certified entities search)
-  https://aluminium-stewardship.org/asi-certifications/certified-entities/\\\\\\\*
+  https://aluminium-stewardship.org/asi-certifications/certified-entities/
 
--> Certification across the whole aluminium value chain\*
+-> Certification across the whole aluminium value chain
 
 > CopperMark (copper / nickel / zinc / molybdenum, certified participants)
-  https://coppermark.org/participants/\\\\\\\*
+  https://coppermark.org/participants/
 
--> Mine and refiner certification, covering 30%+ of global copper production\*
+-> Mine and refiner certification, covering 30%+ of global copper production
 
 > NickelMark (nickel, CopperMark extension)
-  https://nickelinstitute.org/en/sustainability/esg/responsible-sourcing-and-esg-due-diligence\\\\\\\*
+  https://nickelinstitute.org/en/sustainability/esg/responsible-sourcing-and-esg-due-diligence
 
--> Due diligence framework for the nickel supply chain, sharing CopperMark's structure\*
+-> Due diligence framework for the nickel supply chain, sharing CopperMark's structure
 
 > Responsible Mica Initiative (mica, India / Madagascar)
-  https://responsible-mica-initiative.com/our-members/\\\\\\\*
+  https://responsible-mica-initiative.com/our-members/
 
--> Mica supply chain certification; must be checked in cosmetics and automotive coatings\*
+-> Mica supply chain certification; must be checked in cosmetics and automotive coatings
 
 > ResponsibleSteel (steel, certified sites)
-  https://www.responsiblesteel.org/find-certified-sites/\\\\\\\*
+  https://www.responsiblesteel.org/find-certified-sites/
 
--> Whole-chain steel certification, covering 80+ sites\*
+-> Whole-chain steel certification, covering 80+ sites
 
 > TI-CMC — Tungsten Industry Conflict Minerals Council
-  https://www.ti-cmc.org/\\\\\\\*
+  https://www.ti-cmc.org/
 
--> OECD compliance validation mechanism for the tungsten sector\*
+-> OECD compliance validation mechanism for the tungsten sector
 
 > Cobalt Institute Responsible Sourcing standard (2021 edition)
-  https://www.cobaltinstitute.org/responsible-supply-chain/\\\\\\\*
+  https://www.cobaltinstitute.org/responsible-supply-chain/
 
--> Due diligence standard for cobalt refiners\*
+-> Due diligence standard for cobalt refiners
 
 > LME responsible sourcing requirements (mandatory public disclosure from April 2025)
-  https://www.lme.com/Sustainability-and-Physical-Markets/Sustainability/Responsible-sourcing\\\\\\\*
+  https://www.lme.com/Sustainability-and-Physical-Markets/Sustainability/Responsible-sourcing
 
--> Compliance requirements of the main metals exchange\*
+-> Compliance requirements of the main metals exchange
 
 > Global Battery Alliance — Battery Passport
-  https://www.globalbattery.org/battery-passport/\\\\\\\*
+  https://www.globalbattery.org/battery-passport/
 
--> Whole-chain traceability for EV battery supply chains, responding to the EU Batteries Regulation\*
+-> Whole-chain traceability for EV battery supply chains, responding to the EU Batteries Regulation
 
 > RJC — Responsible Jewellery Council (gold / PGMs / diamonds)
-  https://www.responsiblejewellery.com/\\\\\\\*
+  https://www.responsiblejewellery.com/
 
--> Full supply chain standard for the jewellery sector, including Chain of Custody certification, 2,000+ members\*
+-> Full supply chain standard for the jewellery sector, including Chain of Custody certification, 2,000+ members
 
 ---
 
@@ -1311,7 +1328,9 @@ The Company commits to: give an initial response within 5 working days of receiv
 
 ────────────────────────────────────────────────────────────────────────
 
-▌Note on the sample The sample above is about 650 Chinese characters long in the original. A stand-alone policy document is usually 1,500-3,000 characters, with more detailed procedure descriptions. Note: the blanks in this sample (such as phone number and company name) must be completed before the document is published. Before publication, have legal counsel review it to make sure it matches local legal requirements.
+::: tip Note on the sample
+The sample above is about 650 Chinese characters long in the original. A stand-alone policy document is usually 1,500-3,000 characters, with more detailed procedure descriptions. Note: the blanks in this sample (such as phone number and company name) must be completed before the document is published. Before publication, have legal counsel review it to make sure it matches local legal requirements.
+:::
 
 ### B.2 Supplier Mineral Traceability Declaration Form — Completed Sample
 
@@ -1544,7 +1563,9 @@ An automation architecture for a mid-sized compliance team (3–10 people) that 
 
 • Drafting corrective action plans: based on the non-conformities in a verification report, use an LLM to generate a first draft CAP (including suggested corrective actions and deadlines). After human review, use it as the starting document for discussion with the supplier. This can cut the time to prepare a CAP from several days to a few hours.
 
-▌Important limit All AI-generated analysis and documents must have a substantive review by compliance staff. In particular, final confirmation that a supplier is on a sanctions list, risk rating decisions and approval of corrective action plans must be done by qualified people (AI is a tool for efficiency, not the decision-maker).
+::: warning Important limit
+All AI-generated analysis and documents must have a substantive review by compliance staff. In particular, final confirmation that a supplier is on a sanctions list, risk rating decisions and approval of corrective action plans must be done by qualified people (AI is a tool for efficiency, not the decision-maker).
+:::
 
 ### C.5 A framework for choosing between a commercial platform and your own system
 
@@ -1577,140 +1598,140 @@ For terms and abbreviations, see the [Glossary](/en/glossary).
 ### D.1 Sanctions and entity lists (all offer bulk download)
 
 > OpenSanctions (brings together 329 sanctions sources, with API)
-  https://www.opensanctions.org/\\\\\\\*
+  https://www.opensanctions.org/
 
--> Free for research; commercial API for bulk screening; recommended for screening against many lists at once\*
+-> Free for research; commercial API for bulk screening; recommended for screening against many lists at once
 
 > OFAC SDN list (XML/CSV bulk download)
-  https://www.treasury.gov/ofac/downloads/sdn.xml\\\\\\\*
+  https://www.treasury.gov/ofac/downloads/sdn.xml
 
--> The most important US sanctions list, updated daily, supports automated bulk parsing\*
+-> The most important US sanctions list, updated daily, supports automated bulk parsing
 
 > US BIS Entity List (Excel download)
-  https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list\\\\\\\*
+  https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list
 
--> US export control entity list, mainly affects technology goods\*
+-> US export control entity list, mainly affects technology goods
 
 > UFLPA Entity List (DHS/CBP)
-  https://www.dhs.gov/uflpa-entity-list\\\\\\\*
+  https://www.dhs.gov/uflpa-entity-list
 
--> Entities linked to forced labour in Xinjiang, new entries added regularly, quarterly automated screening recommended\*
+-> Entities linked to forced labour in Xinjiang, new entries added regularly, quarterly automated screening recommended
 
 > EU Financial Sanctions Database (FSF) and Sanctions Map
-  https://www.sanctionsmap.eu/\\\\\\\*
+  https://www.sanctionsmap.eu/
 
--> Interactive EU sanctions map; the financial sanctions database offers bulk download\*
+-> Interactive EU sanctions map; the financial sanctions database offers bulk download
 
 > UN Security Council Consolidated Sanctions List (XML download)
-  https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list\\\\\\\*
+  https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list
 
--> The global minimum baseline sanctions list, 727 individuals + 273 entities\*
+-> The global minimum baseline sanctions list, 727 individuals + 273 entities
 
 > CBP WROs/Findings (US forced labour withhold release orders)
-  https://www.cbp.gov/trade/forced-labor/withhold-release-orders-and-findings\\\\\\\*
+  https://www.cbp.gov/trade/forced-labor/withhold-release-orders-and-findings
 
--> US Customs detention orders, product-level records of forced labour enforcement\*
+-> US Customs detention orders, product-level records of forced labour enforcement
 
 ### D.2 Country/regional risk indices
 
 > Transparency International CPI (with Excel download)
-  https://www.transparency.org/en/cpi\\\\\\\*
+  https://www.transparency.org/en/cpi
 
--> Corruption Perceptions Index, published yearly, a core data source for geographic risk scoring\*
+-> Corruption Perceptions Index, published yearly, a core data source for geographic risk scoring
 
 > Freedom House Freedom in the World report
-  https://freedomhouse.org/report/freedom-world\\\\\\\*
+  https://freedomhouse.org/report/freedom-world
 
--> Annual ratings of political rights and civil liberties, 195 countries\*
+-> Annual ratings of political rights and civil liberties, 195 countries
 
 > WJP Rule of Law Index (with data download)
-  https://worldjusticeproject.org/rule-of-law-index/\\\\\\\*
+  https://worldjusticeproject.org/rule-of-law-index/
 
--> Quantified rule-of-law data for 143 countries, covering 8 dimensions including corruption, fundamental rights and regulatory enforcement\*
+-> Quantified rule-of-law data for 143 countries, covering 8 dimensions including corruption, fundamental rights and regulatory enforcement
 
 > Walk Free Global Slavery Index
-  https://www.walkfree.org/global-slavery-index/\\\\\\\*
+  https://www.walkfree.org/global-slavery-index/
 
--> Country estimates of forced labour and modern slavery, 160 countries\*
+-> Country estimates of forced labour and modern slavery, 160 countries
 
 > ITUC Global Rights Index (annual)
-  https://www.ituc-csi.org/global-rights-index\\\\\\\*
+  https://www.ituc-csi.org/global-rights-index
 
--> Annual rating of workers' rights protection, 149 countries\*
+-> Annual rating of workers' rights protection, 149 countries
 
 > US DoL ILAB List of Goods (Excel download)
-  https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods\\\\\\\*
+  https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods
 
--> List of child labour/forced labour covering 204 goods x 82 countries, greatly expanded in 2024\*
+-> List of child labour/forced labour covering 204 goods x 82 countries, greatly expanded in 2024
 
 ### D.3 ESG and labour assessment platforms
 
 > EcoVadis supplier sustainability ratings
-  https://ecovadis.com/\\\\\\\*
+  https://ecovadis.com/
 
--> 150,000+ companies rated, questionnaire + document review, no on-site verification\*
+-> 150,000+ companies rated, questionnaire + document review, no on-site verification
 
 > CDP Supply Chain programme
-  https://www.cdp.net/en/supply-chain\\\\\\\*
+  https://www.cdp.net/en/supply-chain
 
--> Supplier environmental data disclosure, annual disclosure cycle, 45,000+ suppliers taking part\*
+-> Supplier environmental data disclosure, annual disclosure cycle, 45,000+ suppliers taking part
 
 > KnowTheChain forced labour benchmark
-  https://www.business-humanrights.org/en/from-us/knowthechain/\\\\\\\*
+  https://www.business-humanrights.org/en/from-us/knowthechain/
 
--> Due diligence maturity scores and good practice for companies in electronics, apparel and food\*
+-> Due diligence maturity scores and good practice for companies in electronics, apparel and food
 
 > Business \\\\\\\& Human Rights Resource Centre
-  https://www.business-humanrights.org/\\\\\\\*
+  https://www.business-humanrights.org/
 
--> The largest public database of news and cases on business and human rights\*
+-> The largest public database of news and cases on business and human rights
 
 > CHRB — Corporate Human Rights Benchmark (WBA)
-  https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark\\\\\\\*
+  https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark
 
--> Benchmark of human rights performance of 100 companies, including supply chain due diligence indicators\*
+-> Benchmark of human rights performance of 100 companies, including supply chain due diligence indicators
 
 ### D.4 Automation, AI and trade data tools
 
 > OpenSanctions API (sanctions screening API)
-  https://www.opensanctions.org/api/\\\\\\\*
+  https://www.opensanctions.org/api/
 
--> One API for 329 sanctions sources, free (non-commercial) and commercial versions available\*
+-> One API for 329 sanctions sources, free (non-commercial) and commercial versions available
 
 > ACLED API (real-time conflict data API)
-  https://acleddata.com/data/\\\\\\\*
+  https://acleddata.com/data/
 
--> Query real-time conflict data by coordinates/country/time range, free registration\*
+-> Query real-time conflict data by coordinates/country/time range, free registration
 
 > Sourcemap — supply chain mapping and monitoring
-  https://www.sourcemap.com/\\\\\\\*
+  https://www.sourcemap.com/
 
--> Supply chain mapping + satellite monitoring + AI fraud detection\*
+-> Supply chain mapping + satellite monitoring + AI fraud detection
 
 > Assent Compliance — minerals compliance automation
-  https://www.assent.com/\\\\\\\*
+  https://www.assent.com/
 
--> Platform dedicated to minerals compliance, automates CMRT collection and smelter screening\*
+-> Platform dedicated to minerals compliance, automates CMRT collection and smelter screening
 
 > IntegrityNext — multi-tier supply chain compliance
-  https://www.integritynext.com/\\\\\\\*
+  https://www.integritynext.com/
 
--> Used by 500+ procurement teams, covers REACH/EUDR/conflict minerals/carbon emissions\*
+-> Used by 500+ procurement teams, covers REACH/EUDR/conflict minerals/carbon emissions
 
 > Sphera SCRM — supply chain risk management
-  https://sphera.com/solutions/supply-chain-risk-management/\\\\\\\*
+  https://sphera.com/solutions/supply-chain-risk-management/
 
--> Real-time risk monitoring + AI alerts, suited to large supply chains\*
+-> Real-time risk monitoring + AI alerts, suited to large supply chains
 
 > Import Genius — trade data analysis
-  https://www.importgenius.com/\\\\\\\*
+  https://www.importgenius.com/
 
--> 8M+ company trade records, to verify supplier credibility and supply chain relationships\*
+-> 8M+ company trade records, to verify supplier credibility and supply chain relationships
 
 > Panjiva (S\\\\\\\&P Global) — supply chain intelligence
-  https://panjiva.com/\\\\\\\*
+  https://panjiva.com/
 
--> Trade records for 9M+ companies from 30 data sources, supply chain visibility analysis\*
+-> Trade records for 9M+ companies from 30 data sources, supply chain visibility analysis
 
 ### D.5 Main international guidance documents (listed only, widely available)
 
