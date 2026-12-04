@@ -116,6 +116,13 @@ export default withMermaid(defineConfig({
             ],
           },
           {
+            text: 'Benchmarks',
+            collapsed: true,
+            items: [
+              { text: '📊 Battery industry', link: '/en/benchmarks/battery' },
+            ],
+          },
+          {
             text: 'Reference',
             collapsed: true,
             items: [
@@ -235,6 +242,13 @@ export default withMermaid(defineConfig({
               { text: '📄 负责任退出核对清单', link: '/zh/exit-checklist' },
               { text: '📄 负责任退出政策范本', link: '/zh/exit-policies' },
               { text: '📘 负责任签约', link: '/zh/contract-guide' },
+            ],
+          },
+          {
+            text: '行业对标',
+            collapsed: true,
+            items: [
+              { text: '📊 电池行业', link: '/zh/benchmarks/battery' },
             ],
           },
           {
