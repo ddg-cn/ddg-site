@@ -15,6 +15,8 @@ const T = zh ? {
   source: 'Source', noData: '—', metric: 'Metric',
   m: { 'Audits': 'Audits / assessments', 'Members': 'Members', 'Operating countries': 'Countries', 'Producers - all': 'Facilities / sites', 'Workers Covered (mil.)': 'Workers covered (m)', 'Brands accepting data': 'Brands accepting data' },
 }
+// Hidden programs: Higg FEM is environmental, kept in the data for a future environmental page
+const HIDDEN = new Set(['Higg FEM'])
 const METRICS = ['Audits', 'Members', 'Operating countries', 'Producers - all', 'Workers Covered (mil.)', 'Brands accepting data']
 
 const data = ref(null)
@@ -24,7 +26,9 @@ onMounted(async () => {
   try {
     const r = await fetch(withBase('/data/peer-programs.json'))
     if (!r.ok) throw new Error(r.status)
-    data.value = await r.json()
+    const d = await r.json()
+    d.rows = d.rows.filter((x) => !HIDDEN.has(x.program))
+    data.value = d
   } catch (e) { err.value = true }
 })
 

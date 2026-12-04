@@ -35,7 +35,13 @@ head:
 |------|------|------|------|
 | [🌐 国家与地区参考](/zh/tools/country-ref.html) | 清廉指数、世界银行治理分数、美国劳工部货物清单和 CBP 暂扣令，并链接 UFLPA 实体清单等 | ② | [English](/en/country-ref.html) |
 | [🗺️ 气候与 ESG 评级一览](/zh/tools/esg-glance.html) | 按地区、行业和规模查看 SBTi 目标；CDP A 名单；EcoVadis 奖牌；IRMA 矿山；RMI 冶炼厂 | ② | [English](/en/esg-glance.html) |
-| [📈 主要社会责任审核项目一览](/zh/tools/peer-programs.html) | SLCP、SMETA、amfori BSCI、RBA、SA8000、Better Work、FLA、Fair Wear、Higg FEM 等项目的审核数量与覆盖范围 | ② | [English](/en/peer-programs.html) |
+| [📈 主要社会责任审核项目一览](/zh/tools/peer-programs.html) | SLCP、SMETA、amfori BSCI、RBA、SA8000、Better Work、FLA、Fair Wear 等项目的审核数量与覆盖范围 | ② | [English](/en/peer-programs.html) |
+
+## 我要做行业对标
+
+| 工具 | 用途 | 步骤 | English |
+|------|------|------|------|
+| [📊 电池行业 ESG 对标](/zh/benchmarks/battery.html) | 上市电池、电池材料和锂企业的排放、能源、用水、废弃物和安全数据，按单位增加值与全球及本国同行评分，可下载工作簿 | ② | [English](/en/benchmarks/battery.html) |
 
 ## 我要审阅可持续发展报告
 

@@ -33,7 +33,13 @@ Pick the job you have in hand. Every tool runs in your browser: the file is read
 |------|--------------|------|------|
 | [🌐 Country Reference](/en/country-ref.html) | Corruption Perceptions Index, World Bank governance scores, US Department of Labor goods list, CBP Withhold Release Orders, with links to the UFLPA Entity List | 2 | [中文](/zh/tools/country-ref.html) |
 | [🗺️ Climate & ESG Ratings at a Glance](/en/esg-glance.html) | SBTi targets by region, sector and size; CDP A List; EcoVadis medals; IRMA mines; RMI smelters | 2 | [中文](/zh/tools/esg-glance.html) |
-| [📈 Social Compliance Programs at a Glance](/en/peer-programs.html) | Audit volumes and reach of SLCP, SMETA, amfori BSCI, RBA, SA8000, Better Work, FLA, Fair Wear, Higg FEM and others | 2 | [中文](/zh/tools/peer-programs.html) |
+| [📈 Social Compliance Programs at a Glance](/en/peer-programs.html) | Audit volumes and reach of SLCP, SMETA, amfori BSCI, RBA, SA8000, Better Work, FLA, Fair Wear and others | 2 | [中文](/zh/tools/peer-programs.html) |
+
+## I am benchmarking companies
+
+| Tool | What it does | Step | 中文 |
+|------|--------------|------|------|
+| [📊 Battery Industry ESG Benchmark](/en/benchmarks/battery.html) | Emissions, energy, water, waste and safety of listed battery, battery-materials and lithium companies, scored per value added against global and national peers, with a downloadable workbook | 2 | [中文](/zh/benchmarks/battery.html) |
 
 ## I am reviewing a sustainability report
 

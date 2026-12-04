@@ -53,6 +53,7 @@ export default withMermaid(defineConfig({
         sidebar: [
           {
             text: 'Start here',
+            collapsed: true,
             items: [
               { text: 'Why, what and how', link: '/en/start' },
               { text: 'Overview: six topics, DD and BCM', link: '/en/ddg' },
@@ -73,6 +74,7 @@ export default withMermaid(defineConfig({
               { text: '🧰 Country Reference', link: '/en/country-ref' },
               { text: '🧰 ESG Ratings at a Glance', link: '/en/esg-glance' },
               { text: '🧰 Social Compliance Programs', link: '/en/peer-programs' },
+              { text: '🧰 Battery Industry ESG Benchmark', link: '/en/benchmarks/battery' },
             ],
           },
           {
@@ -116,13 +118,6 @@ export default withMermaid(defineConfig({
             ],
           },
           {
-            text: 'Benchmarks',
-            collapsed: true,
-            items: [
-              { text: '📊 Battery industry', link: '/en/benchmarks/battery' },
-            ],
-          },
-          {
             text: 'Reference',
             collapsed: true,
             items: [
@@ -161,6 +156,7 @@ export default withMermaid(defineConfig({
         sidebar: [
           {
             text: '从这里开始',
+            collapsed: true,
             items: [
               { text: '为什么、做什么、怎么做', link: '/zh/start' },
               { text: '全景图谱：六大议题与BCM', link: '/zh/ddg' },
@@ -186,6 +182,7 @@ export default withMermaid(defineConfig({
               { text: '🧰 国家与地区参考', link: '/zh/tools/country-ref' },
               { text: '🧰 气候与ESG评级一览', link: '/zh/tools/esg-glance' },
               { text: '🧰 社会责任审核项目一览', link: '/zh/tools/peer-programs' },
+              { text: '🧰 电池行业 ESG 对标', link: '/zh/benchmarks/battery' },
             ],
           },
           {
@@ -242,13 +239,6 @@ export default withMermaid(defineConfig({
               { text: '📄 负责任退出核对清单', link: '/zh/exit-checklist' },
               { text: '📄 负责任退出政策范本', link: '/zh/exit-policies' },
               { text: '📘 负责任签约', link: '/zh/contract-guide' },
-            ],
-          },
-          {
-            text: '行业对标',
-            collapsed: true,
-            items: [
-              { text: '📊 电池行业', link: '/zh/benchmarks/battery' },
             ],
           },
           {
