@@ -376,13 +376,12 @@ Good practice: an effective RACI matrix assigns responsibility for "specific, ac
 
 ### 5.1 Data weighting tiers: which information triggers action
 
-• Tier 1 Direct-hit data (Action-Triggering): A supplier, trader or smelter appears directly on a sanctions list (OFAC SDN, UFLPA Entity List, EU sanctions, UN sanctions) or on a CBP WRO list. Once there is a hit, you must suspend the related business at once and start a legal assessment. Do not wait for the risk score.
-
-• Tier 2 Strong risk signals: The smelter fails the check against the RMI conformant smelter list; the IPIS database shows armed group activity at the mine site the supplier names; a hit on the BIS Entity List; the DoL ILAB goods list directly lists this mineral × source country combination.
-
-• Tier 3 Background risk scores: The source country's combined rating on TI-CPI, the HIIK conflict index and the FSI Fragile States Index; the ITUC Global Rights Index; the Freedom House rating; the Walk Free Global Slavery Index. These are background signals. Judge them together with Tier 1 and Tier 2 signals. They cannot trigger action on their own.
-
-• Tier 4 Reference data: Global Slavery Index sector reports, KnowTheChain sector benchmarks, NGO investigation reports. They show sector trends and credible cases. Do not use them as a direct input to the risk score of an individual supplier.
+| Tier | Data | How to use it |
+|-|-|-|
+| **1 Direct hit** (action-triggering) | A supplier, trader or smelter appears directly on a sanctions list (OFAC SDN, UFLPA Entity List, EU sanctions, UN sanctions) or on a CBP WRO list | Suspend the related business at once and start a legal assessment. Do not wait for the risk score. |
+| **2 Strong risk signals** | The smelter fails the check against the RMI conformant smelter list; the IPIS database shows armed group activity at the mine site the supplier names; a hit on the BIS Entity List; the DoL ILAB goods list directly lists this mineral × source country combination | Strong signals about this supplier |
+| **3 Background risk scores** | The source country's combined rating on TI-CPI, the HIIK conflict index and the FSI Fragile States Index; the ITUC Global Rights Index; the Freedom House rating; the Walk Free Global Slavery Index | Background signals. Judge them together with Tier 1 and Tier 2 signals. They cannot trigger action on their own. |
+| **4 Reference data** | Global Slavery Index sector reports, KnowTheChain sector benchmarks, NGO investigation reports | They show sector trends and credible cases. Do not use them as a direct input to the risk score of an individual supplier. |
 
 ### 5.2 Sanctions and entity lists: a guide to accurate screening
 
@@ -400,39 +399,36 @@ As of March 2025, the UFLPA Entity List included 144+ entities, and it keeps gro
 
 ### 5.3 Overall design of the scoring framework (100-point scale; a higher score means higher risk)
 
-• Geographic risk (Country/Region Risk): weight 25%, maximum 20 points
+| Dimension | Weight | Maximum points |
+|-|-|-|
+| Geographic risk (Country/Region Risk) | 25% | 20 |
+| Mineral inherent risk (Mineral Inherent Risk) | 25% | 20 |
+| Supply chain tier risk (Tier Opacity Risk) | 20% | 16 |
+| Supplier compliance status (Compliance Status) | 20% | 16 |
+| Sanctions and regulatory exposure (Regulatory Exposure) | 10% | 8 |
 
-• Mineral inherent risk (Mineral Inherent Risk): weight 25%, maximum 20 points
-
-• Supply chain tier risk (Tier Opacity Risk): weight 20%, maximum 16 points
-
-• Supplier compliance status (Compliance Status): weight 20%, maximum 16 points
-
-• Sanctions and regulatory exposure (Regulatory Exposure): weight 10%, maximum 8 points. A hit on a sanctions list triggers immediate action directly and does not go through normal scoring
+A hit on a sanctions list triggers immediate action directly and does not go through normal scoring.
 
 Overall risk rating bands (reverse scoring: a higher score means higher risk, so for compliance status, better compliance gives a lower score):
 
-• Very high risk (80-100): act now, suspend purchasing, enhanced due diligence
-
-• High risk (60-79): complete an on-site verification or equivalent assessment within 90 days; set up a corrective plan
-
-• Medium risk (40-59): annual independent assessment, SAQ updated every year, verify existing audit reports
-
-• Low risk (20-39): SAQ + valid third-party audit report; reassess every 2 years
-
-• Very low risk (0-19): simplified SAQ; reassess every 3 years
+| Rating | Score | What to do |
+|-|-|-|
+| Very high risk | 80-100 | Act now, suspend purchasing, enhanced due diligence |
+| High risk | 60-79 | Complete an on-site verification or equivalent assessment within 90 days; set up a corrective plan |
+| Medium risk | 40-59 | Annual independent assessment, SAQ updated every year, verify existing audit reports |
+| Low risk | 20-39 | SAQ + valid third-party audit report; reassess every 2 years |
+| Very low risk | 0-19 | Simplified SAQ; reassess every 3 years |
 
 ### 5.4 Dimension 1: Geographic risk score (0-20 points)
 
 Data sources combined: TI-CPI + HIIK Conflict Barometer + Freedom House + WJP Rule of Law Index + FSI Fragile States Index:
 
-• TI-CPI <30 (very high corruption): +8 points; 30-49: +5 points; 50-69: +3 points; >=70: +0 points
-
-• HIIK conflict intensity 4-5 (war / limited war): +6 points; intensity 3 (violent crisis): +4 points; intensity 2: +2 points; intensity 0-1: +0 points
-
-• Freedom House "Not Free": +4 points; "Partly Free": +2 points; "Free": +0 points
-
-• FSI >90: +2 points; 70-90: +1 point; <70: +0 points
+| Source | Highest | High | Medium | Low |
+|-|-|-|-|-|
+| TI-CPI | <30 (very high corruption): +8 | 30-49: +5 | 50-69: +3 | >=70: +0 |
+| HIIK conflict intensity | 4-5 (war / limited war): +6 | 3 (violent crisis): +4 | 2: +2 | 0-1: +0 |
+| Freedom House | "Not Free": +4 | "Partly Free": +2 | | "Free": +0 |
+| FSI | >90: +2 | 70-90: +1 | | <70: +0 |
 
 ::: tip Example comparison
 DRC: TI-CPI about 20 (+8) + HIIK intensity 5 (+6) + Not Free (+4) + FSI >100 (+2) = 20/20. Chile: TI-CPI about 67 (+3) + HIIK intensity 1 (+0) + Free (+0) + FSI about 45 (+0) = 3/20. For the same cobalt supplier, a different source location means a 17-point difference in geographic risk.
@@ -440,55 +436,45 @@ DRC: TI-CPI about 20 (+8) + HIIK intensity 5 (+6) + Not Free (+4) + FSI >100 (+2
 
 ### 5.5 Dimension 2: Mineral inherent risk (0-20 points)
 
-• Highest risk (+20): cobalt (from the DRC, large-scale ASM + child labour); 3TG sourced from CAHRAs
-
-• High risk (+15): mica (ASM in India/Madagascar, child labour); diamonds (the limits of the Kimberley Process are well known); gold (ASM is widespread, high money-laundering risk)
-
-• Medium-high risk (+10): nickel (environmental and labour risks in Indonesia/the Philippines); bauxite (land rights in Guinea/Ghana); tungsten (China produces 85%+ of global output; supply is concentrated)
-
-• Medium risk (+6): copper (record of community conflict in Chile/Peru); steel (complex global supply chain); lithium (growing Indigenous land rights issues)
-
-• Baseline risk (+3): aluminium (covered by ASI); tin/tantalum/tungsten (non-CAHRA sources); platinum group metals (mainly produced in South Africa; labour conditions have improved greatly)
+| Risk level | Points | Minerals |
+|-|-|-|
+| Highest risk | +20 | Cobalt (from the DRC, large-scale ASM + child labour); 3TG sourced from CAHRAs |
+| High risk | +15 | Mica (ASM in India/Madagascar, child labour); diamonds (the limits of the Kimberley Process are well known); gold (ASM is widespread, high money-laundering risk) |
+| Medium-high risk | +10 | Nickel (environmental and labour risks in Indonesia/the Philippines); bauxite (land rights in Guinea/Ghana); tungsten (China produces 85%+ of global output; supply is concentrated) |
+| Medium risk | +6 | Copper (record of community conflict in Chile/Peru); steel (complex global supply chain); lithium (growing Indigenous land rights issues) |
+| Baseline risk | +3 | Aluminium (covered by ASI); tin/tantalum/tungsten (non-CAHRA sources); platinum group metals (mainly produced in South Africa; labour conditions have improved greatly) |
 
 ### 5.6 Dimension 3: Supply chain tier risk (0-16 points)
 
-• Bought directly from the mine (rare): +2 points
-
-• Bought directly from the smelter/refiner: +4 points (highest transparency)
-
-• Bought through 1 trader: +8 points
-
-• Bought through 2+ traders (several layers of intermediaries): +12 points
-
-• Source unknown / cannot be traced to a smelter: +16 points (classed directly as high risk; triggers action)
-
-• Reduction: if the supplier provides verified, complete batch-level traceability records, you can deduct up to 4 points
+| How the mineral is bought | Points |
+|-|-|
+| Directly from the mine (rare) | +2 |
+| Directly from the smelter/refiner (highest transparency) | +4 |
+| Through 1 trader | +8 |
+| Through 2+ traders (several layers of intermediaries) | +12 |
+| Source unknown / cannot be traced to a smelter (classed directly as high risk; triggers action) | +16 |
+| Reduction: the supplier provides verified, complete batch-level traceability records | up to -4 |
 
 ### 5.7 Dimension 4: Supplier compliance status (0-16 points, reverse scoring)
 
-• Holds a valid RMAP conformant smelter status (3TG/cobalt): score for this dimension = 4 points (12 points deducted from the maximum of 16)
-
-• Holds another equivalent certification (IRMA, ASI, RJC CoC, etc.): deduct 10 points, score = 6 points
-
-• Holds a valid social compliance audit report with no major risk issues in the report (SA8000, SMETA 4-Pillar, RBA VAP, SLCP, etc., within 12 months): deduct 6 points
-
-• SAQ fully completed and passed internal checks: deduct 4 points
-
-• No compliance record at all: +0 deduction (full 16 points)
-
-• Previous major non-compliances recorded and not closed: add 4 more points
-
-• Previously found to have falsified data: triggers "very high risk" directly; does not go through normal scoring
+| Compliance status | Effect on the score (maximum 16) |
+|-|-|
+| Holds a valid RMAP conformant smelter status (3TG/cobalt) | Deduct 12 points: score = 4 |
+| Holds another equivalent certification (IRMA, ASI, RJC CoC, etc.) | Deduct 10 points: score = 6 |
+| Holds a valid social compliance audit report with no major risk issues in the report (SA8000, SMETA 4-Pillar, RBA VAP, SLCP, etc., within 12 months) | Deduct 6 points |
+| SAQ fully completed and passed internal checks | Deduct 4 points |
+| No compliance record at all | No deduction (full 16 points) |
+| Previous major non-compliances recorded and not closed | Add 4 more points |
+| Previously found to have falsified data | Triggers "very high risk" directly; does not go through normal scoring |
 
 ### 5.8 Dimension 5: Sanctions and regulatory exposure (0-8 points)
 
-• Source country falls within a specific sector scope under US/EU/UN sanctions: +6 points
-
-• Supplier is in a UFLPA high-priority sector and inside a supply chain located in the specified region: +8 points
-
-• Supplier has a known record of business with a sanctioned entity (although not sanctioned itself): +4 points
-
-• Mineral x source country combination is on the DoL ILAB goods list: +3 points
+| Exposure | Points |
+|-|-|
+| Source country falls within a specific sector scope under US/EU/UN sanctions | +6 |
+| Supplier is in a UFLPA high-priority sector and inside a supply chain located in the specified region | +8 |
+| Supplier has a known record of business with a sanctioned entity (although not sanctioned itself) | +4 |
+| Mineral x source country combination is on the DoL ILAB goods list | +3 |
 
 ::: warning Principle for handling sanctions hits
 If the supplier itself, its UBO, or its main trader is a direct hit on OFAC SDN, the UFLPA Entity List, EU sanctions or UN sanctions lists, it does not enter the normal scoring process. Start the "immediate suspension and legal assessment" procedure directly.
@@ -1014,17 +1000,20 @@ This appendix holds the in-depth material on mineral supply chains from the orig
 
 ### A.1 Typical Structure of a Mineral Supply Chain and Where Information Is Lost
 
-• Tier 1: Mine — large-scale industrial mine (LSM) or artisanal and small-scale mining (ASM)
-
-• ⚠ Tier 2: Primary processing / export warehouse / ore trading house (comptoir)  ← first key point where information is lost
-
-• ⚠ Tier 3: Intermediate traders  ← sources are mixed and lots are combined, so information is diluted further
-
-• Tier 4: Smelter / refiner — what the OECD calls the "pinch point"
-
-• Tier 5: Material processor
-
-• Tier 6: Component manufacturer → product manufacturer → brand → consumer
+```mermaid
+flowchart TB
+  T1["Tier 1: Mine. Large-scale industrial mine (LSM) or artisanal and small-scale mining (ASM)"]
+  T2["⚠ Tier 2: Primary processing / export warehouse / ore trading house (comptoir). First key point where information is lost"]
+  T3["⚠ Tier 3: Intermediate traders. Sources are mixed and lots are combined, so information is diluted further"]
+  T4["Tier 4: Smelter / refiner, what the OECD calls the pinch point"]
+  T5["Tier 5: Material processor"]
+  T6["Tier 6: Component manufacturer → product manufacturer → brand → consumer"]
+  T1 --> T2 --> T3 --> T4 --> T5 --> T6
+  classDef loss fill:#fdf0e6,stroke:#d9822b
+  classDef pinch fill:#e8f1fb,stroke:#2f6fb5
+  class T2,T3 loss
+  class T4 pinch
+```
 
 ::: info Core tension
 The OECD DDG requires traceability up to the smelter, and the RMI's RMAP audits only smelters. Even when a smelter passes RMAP, this does not mean its raw material sources are free of problems. It only means the smelter applied the OECD process in its own sourcing. Before ASM minerals reach a formal smelter, they often pass through 2-4 traders. At each layer, ore can be mixed (commingling), which makes traceability very hard in practice.
@@ -1064,17 +1053,23 @@ Artisanal minerals are labelled as coming from an industrial mine that holds a f
 
 ### A.3 Practical Steps for Supply Chain Mapping
 
-• Step 1: List the minerals you buy. Confirm OECD priority minerals (3TG, cobalt), EU Batteries Regulation minerals (lithium, nickel, cobalt, natural graphite) and minerals of extended concern (mica, bauxite, tungsten, PGMs).
+```mermaid
+flowchart TB
+  S1["1 List the minerals you buy"] --> S2["2 Identify direct suppliers and collect basic information"]
+  S2 --> S3["3 Collect mineral traceability declarations"]
+  S3 --> S4["4 Compare smelters with the RMI conformant list"]
+  S4 --> D{"High-risk mineral?"}
+  D -->|Yes| S5["5 Extend to the trader level"]
+  D -->|No| S6["6 Build the supply chain map"]
+  S5 --> S6
+```
 
-• Step 2: Identify the direct suppliers involved with these minerals and collect basic information (business licence, registered address, main customers, annual purchase volume, description of their relationship with traders/mines).
-
-• Step 3: Ask direct suppliers to complete a mineral traceability declaration form. It should give a list of source smelters (with RMI IDs), the trader relationship chain (at least up to the first trader), and further explanation for smelters not covered by RMAP.
-
-• Step 4: Compare the smelter names provided by suppliers with the RMI list of conformant smelters. For smelters not on the list, ask the supplier to explain their compliance status. Depending on the risk, decide whether to commission verification or require a change of source.
-
-• Step 5: For high-risk minerals (conflict minerals, high ASM share), extend to the trader level. Ask for records of mine site visits, or commission IPIS or an equivalent organisation to carry out a site check.
-
-• Step 6: Bring all of this information together in a supply chain map (spreadsheet or a visual tool such as Sourcemap). Mark the risk status and open verification items for each node.
+1. **List the minerals you buy.** Confirm OECD priority minerals (3TG, cobalt), EU Batteries Regulation minerals (lithium, nickel, cobalt, natural graphite) and minerals of extended concern (mica, bauxite, tungsten, PGMs).
+2. **Identify the direct suppliers** involved with these minerals and collect basic information (business licence, registered address, main customers, annual purchase volume, description of their relationship with traders/mines).
+3. **Ask direct suppliers to complete a mineral traceability declaration form.** It should give a list of source smelters (with RMI IDs), the trader relationship chain (at least up to the first trader), and further explanation for smelters not covered by RMAP.
+4. **Compare the smelter names** provided by suppliers with the RMI list of conformant smelters. For smelters not on the list, ask the supplier to explain their compliance status. Depending on the risk, decide whether to commission verification or require a change of source.
+5. **For high-risk minerals** (conflict minerals, high ASM share), extend to the trader level. Ask for records of mine site visits, or commission IPIS or an equivalent organisation to carry out a site check.
+6. **Bring all of this information together in a supply chain map** (spreadsheet or a visual tool such as Sourcemap). Mark the risk status and open verification items for each node.
 
 ::: tip ASM practice tip
 For ASM-sourced minerals, do not aim for the same traceability precision as for industrial mines. This is not possible in practice. The OECD DDG position is "proportionality": what matters is being able to show you took reasonable steps in line with the risk. Acceptable alternative routes include: suppliers using the CRAFT Code self-assessment; joining certification programmes such as Fairmined or the Fair Cobalt Alliance; or commissioning a recognised body to do an independent site visit and assessment.

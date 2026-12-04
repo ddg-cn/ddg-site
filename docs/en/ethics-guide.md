@@ -103,7 +103,7 @@ The figures in the table are common internal reference values, not legal standar
 - **For suppliers and factories:** paying bribes or kickbacks is also illegal in China (see Chapter 2) and can lead to fines and confiscation of illegal gains, and individuals can face criminal liability; once a customer finds out, it usually ends the relationship straight away.
 - **For both sides:** once a problem comes to light, the cost of investigation, corrective action and reputational damage is usually far higher than the cost of due diligence up front.
 
-For the overall due diligence framework, see [/en/dd-guide](/en/dd-guide).
+For the overall due diligence framework, see the [Due Diligence Practical Guide](/en/dd-guide).
 
 ---
 
@@ -199,7 +199,7 @@ The Anti-Unfair Competition Law prohibits bribery through entrusted entities or 
 - Finance: who approves commission payments? Have any been paid to third-party or overseas accounts?
 - Compliance or legal: when was the last re-review of the agents?
 
-For a question list, see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions).
+For a question list, see the [interview question bank (Chinese)](/zh/templates/interview-questions).
 
 ### 3.4 Third-party onboarding and monitoring methods
 
@@ -246,7 +246,7 @@ Finding grades for reference:
 - Are commissions paid only to the account in the contracting party's place of registration, with matching evidence of services?
 - Are high-risk third parties re-reviewed at least once a year?
 
-For policy and clause templates, see [/zh/templates/policies (Chinese)](/zh/templates/policies) and [/zh/templates/supplier-code (Chinese)](/zh/templates/supplier-code).
+For policy and clause templates, see the [policy templates (Chinese)](/zh/templates/policies) and [Supplier Code of Conduct template (Chinese)](/zh/templates/supplier-code).
 
 
 ## 4. Gifts, hospitality and kickbacks
@@ -546,7 +546,7 @@ Financial resilience is not a separate legal duty. It is a buyer requirement for
 | Human rights and environmental due diligence frameworks (e.g. OECD Due Diligence Guidance) | Watch how purchasing practices affect suppliers: price pressure and longer payment terms add to supplier financial difficulty, which can lead to unpaid wages, excessive overtime and similar problems |
 | Buyer finance and credit management | Decisions on prepayments, tooling investment and payment terms should be based on the supplier's financial position |
 
-Note the second row: supplier financial problems often show up first as labour problems (unpaid wages, social insurance arrears). Financial assessment and social compliance audits should inform each other; see [/en/csr-guide](/en/csr-guide).
+Note the second row: supplier financial problems often show up first as labour problems (unpaid wages, social insurance arrears). Financial assessment and social compliance audits should inform each other; see the [Social Compliance Audit Guide](/en/csr-guide).
 
 ### 7.2 What Chinese law says
 
@@ -724,7 +724,7 @@ Buyers generally expect: financial due diligence on suppliers is tiered by risk;
 
 ### 8.4 Financial health questionnaire (for Levels 1 and 2)
 
-The supplier's finance manager fills it in and signs it, with supporting documents attached. It can be sent out together with the [/zh/templates/saq (Chinese)](/zh/templates/saq).
+The supplier's finance manager fills it in and signs it, with supporting documents attached. It can be sent out together with the [supplier self-assessment questionnaire (SAQ) (Chinese)](/zh/templates/saq).
 
 | Module | Questions | Supporting documents |
 |-|-|-|
@@ -751,7 +751,7 @@ The supplier's finance manager fills it in and signs it, with supporting documen
 - Work on two tracks: work with the supplier on ways to improve (for example, a price discount in exchange for earlier payment), and at the same time qualify a second supplier and reduce reliance step by step.
 - Prepayment control: for high-risk suppliers, switch to payment by delivery milestones, or require a bank guarantee.
 - Tooling and special materials: confirm ownership terms; if needed, take them back early or label them clearly.
-- When exiting, refer to [/en/exit-guide](/en/exit-guide) to avoid irresponsible impacts on workers.
+- When exiting, refer to [Responsible Exit Guide](/en/exit-guide) to avoid irresponsible impacts on workers.
 
 ### 8.6 How to rate findings
 
@@ -779,7 +779,7 @@ The following covers common problems in the buyer's own due diligence system.
 | Relies only on supplier self-completed questionnaires | Not enough resources; no verification step | Add public credit information searches from Level 1; require supporting documents from Level 2 | Search screenshots, verification records |
 | No follow-up after warnings appear | No escalation rules or owners | Set up the escalation matrix in 8.5 with response deadlines | Warning log with handling time and conclusion |
 | Large prepayments without security | Purchasing looks only at price and lead time | Link prepayment ratio to risk level; require a guarantee or staged payments for high risk | Contract clauses; payment records |
-| Contracts have no clauses on financial information or notice of material changes | Outdated contract template | Update the purchase contract template (see [/zh/templates/policies (Chinese)](/zh/templates/policies)) | Newly signed contracts include the clauses |
+| Contracts have no clauses on financial information or notice of material changes | Outdated contract template | Update the purchase contract template (see the [policy templates (Chinese)](/zh/templates/policies)) | Newly signed contracts include the clauses |
 
 ### 8.9 Supplier self-check
 

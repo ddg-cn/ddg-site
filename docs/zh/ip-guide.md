@@ -108,7 +108,7 @@ import { IP_PHASES, IP_ROLES, ipItems } from '../components/ip/checklist.js'
 
 - **品牌方**：图纸和模具散落在多家工厂，无法证明归属；没有海关备案，侵权货物出境无人拦截；线上假冒链接持续增加；发生安全事故时难以区分真假，承担不应承担的责任。
 - **工厂**：接下带他人商标或专利设计的订单（包括"客户自带标"），一旦被查，工厂作为生产者通常首当其冲；员工离职带走客户资料，被原客户追究违约或侵犯商业秘密。
-- **双方**：没有书面约定的模具、设计、改进成果归属，合作结束时容易产生争议，影响退出与转产（见 [/zh/exit-guide](/zh/exit-guide)）。
+- **双方**：没有书面约定的模具、设计、改进成果归属，合作结束时容易产生争议，影响退出与转产（见 [负责任退出指南](/zh/exit-guide)）。
 
 ## 2. 法律与规则
 
@@ -163,7 +163,7 @@ import { IP_PHASES, IP_ROLES, ipItems } from '../components/ip/checklist.js'
 接到带商标的订单，先要求客户提供商标注册证和授权链文件，存档备查。"不知道是假的"在民事上只能在销售环节、且能证明合法来源时减轻责任；对生产者通常不成立。
 :::
 
-更多审核做法见本指南后续章节；术语可查 [/zh/glossary](/zh/glossary)。
+更多审核做法见本指南后续章节；术语可查 [术语表](/zh/glossary)。
 
 
 ## 3. 商标、授权与灰色市场
@@ -364,7 +364,7 @@ import { IP_PHASES, IP_ROLES, ipItems } from '../components/ip/checklist.js'
 | 共享系统 | 供应商在同一系统中存放多个竞争客户的资料 | 按客户隔离项目空间；权限定期复核 |
 | 分包、转包 | 分包厂拿到不该接触的图纸 | 合同禁止未经批准分包；只给分包厂所需的最少资料 |
 | 逆向工程 | 通过拆解产品反推参数 | 关键工艺不体现在产品上；分段委托，不让一家掌握全部 |
-| 网络入侵 | 供应商系统被攻击，资料外泄 | 加密传输；受控平台；访问日志（网络安全要求见 [/zh/security-guide](/zh/security-guide)） |
+| 网络入侵 | 供应商系统被攻击，资料外泄 | 加密传输；受控平台；访问日志（网络安全要求见 [供应链安全、网络与数据合规审核指南](/zh/security-guide)） |
 | 访客和审核 | 参观时拍照、记录 | 访客事先签保密承诺；全程陪同；禁拍区域标识 |
 
 ::: tip 日志是证据
@@ -513,7 +513,7 @@ import { IP_PHASES, IP_ROLES, ipItems } from '../components/ip/checklist.js'
 - [ ] 模具所有权有双方签字的清单。
 - [ ] ODM 项目明确了通用平台和客户定制部分的边界，以及是否独家。
 - [ ] 没有就客户产品自行申请专利、商标或外观设计。
-- [ ] 合同模板可参考 [/zh/templates/policies](/zh/templates/policies) 和 [/zh/templates/supplier-code](/zh/templates/supplier-code)。
+- [ ] 合同模板可参考 [政策模板](/zh/templates/policies) 和 [供应商行为准则模板](/zh/templates/supplier-code)。
 
 
 ## 6. 防伪技术与追溯

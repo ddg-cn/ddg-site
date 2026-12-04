@@ -883,7 +883,7 @@ Common ground: know where raw materials come from; use certified or traceable so
 | TNFD (LEAP approach) | Companies assess and disclose their dependencies and impacts on nature |
 | Convention on Biological Diversity and the Kunming-Montreal Framework | National-level targets, passed on indirectly through corporate disclosure |
 
-For detailed EUDR due diligence practice, see [/zh/eubr-dd-guide (Chinese)](/zh/eubr-dd-guide).
+For detailed EUDR due diligence practice, see the [EU Batteries Regulation guide (Chinese)](/zh/eubr-dd-guide).
 
 ### 9.2 What Chinese law says
 - Environmental Impact Assessment Law (《环境影响评价法》): construction projects must carry out an EIA that assesses impacts on the ecological environment.
@@ -977,7 +977,7 @@ Common ground: reduce production waste and packaging; make materials identifiabl
 | Packaging specifications and bill of materials | Material, number of layers, recyclable or not, material marked or not | Buyer packaging requirements, PPWR requirements |
 | Recycled-material certificates (GRS/RCS etc.) and transaction certificates | Validity, scope, claimed percentage | Mass balance of purchase volume against product sales volume |
 | EPR registration proof (if the factory itself is an EU importer or producer) | Registration number, reporting records | Export destination countries |
-| PCF/LCA reports | Method, boundary, data sources | Energy and production data, see [/en/carbon-qc](/en/carbon-qc) |
+| PCF/LCA reports | Method, boundary, data sources | Energy and production data, see the [Carbon Footprint Form Check](/en/carbon-qc) |
 | DPP data preparation (if the customer has asked) | Material composition, origin, traceability data | Bill of materials, supplier data |
 
 **On site**
@@ -1105,7 +1105,7 @@ Factories usually prepare specially for certification or customer audits, and th
 - **Look at the "untidy" places**: corners of the site, basements, behind warehouses, and drains outside the boundary wall are where violations happen most often.
 - **Look at time series**: whether data at the same monitoring point is unusually stable across seasons (may suggest falsified data); whether energy use and discharge during holiday shutdowns make sense.
 
-For more interview questions see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions); for the audit checklist see [/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist).
+For more interview questions see the [interview question bank (Chinese)](/zh/templates/interview-questions); for the audit checklist see the [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist).
 
 ### 11.4 Red flags
 - No discharge permit or registration, or the permit has expired, or the listed facilities clearly differ from reality.
@@ -1323,7 +1323,7 @@ Tips:
 - Interview operators alone, with no managers present.
 - Use workers' own words, not terms like "discharge permit" or "hazardous waste".
 - When answers differ from documents, do not challenge on the spot; note it and look for other evidence to verify.
-- For more questions see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions).
+- For more questions see the [interview question bank (Chinese)](/zh/templates/interview-questions).
 
 ### 12.7 Closing meeting and report
 
@@ -1368,7 +1368,7 @@ Deadlines differ by buyer and standard; follow the applicable customer requireme
 - Critical items need a site re-visit; photos alone are not enough.
 - Evidence must show the fix is "lasting", for example 3 consecutive months of operating ledgers, not one-off photos of the fix.
 - If the same problem appears again at the next audit, escalate (closer follow-up, suspension of new orders, etc., according to buyer policy).
-- For templates see [/zh/templates/forms (Chinese)](/zh/templates/forms).
+- For templates see the [operating forms (Chinese)](/zh/templates/forms).
 
 ### 12.9 Limits of the audit
 
@@ -1403,7 +1403,7 @@ On farms, mines and aquaculture sites, environmental risk comes from wide areas 
 - Water: water abstraction permit (groundwater, surface water, as local rules require), irrigation metering.
 - Waste: collection of plastic mulch film, straw handling, manure treatment facilities for livestock.
 - Land change: compare plots with historical satellite images (for commodities covered by the EU Deforestation Regulation, check for deforestation after 31 December 2020). Tools: Global Forest Watch, Google Earth historical imagery.
-- For carbon emission estimates use [/en/farm-carbon](/en/farm-carbon); for the EU Deforestation Regulation see [/zh/eubr-dd-guide (Chinese)](/zh/eubr-dd-guide).
+- For carbon emission estimates use [Farm Produce Carbon Calculator](/en/farm-carbon); for the EU Deforestation Regulation see the [EU Batteries Regulation guide (Chinese)](/zh/eubr-dd-guide).
 
 ### 13.2 Mines
 
@@ -1470,7 +1470,7 @@ This section lists only changes that are already changing what factories "must d
 - Install sub-meters on main energy-using equipment, record monthly, and be able to allocate energy use to products or orders.
 - Buyers often ask about renewable electricity: keep green power purchase and green certificate records, and the amounts must match electricity use.
 - When asked for a PCF, first confirm which method the buyer wants (ISO 14067, a sector PCR or the PACT data exchange format). Do not apply emission factors of unknown origin on your own.
-- Self-check tool: [/en/carbon-qc](/en/carbon-qc).
+- Self-check tool: [Carbon Footprint Form Check](/en/carbon-qc).
 
 ### 14.3 Nature-related requirements: siting and biodiversity
 
@@ -1504,7 +1504,7 @@ Buyer requirements differ a lot in detail and change every year, but these direc
 - Electronics and automotive: share of renewable electricity, product carbon footprint, supply chain due diligence on batteries and critical minerals (cobalt, lithium, nickel, graphite).
 - Food and agricultural products: traceability to the plot, deforestation and pesticide use records.
 
-For a specific customer, follow its latest supplier code of conduct and manual. See [/zh/templates/supplier-code (Chinese)](/zh/templates/supplier-code), [/zh/international/env (Chinese)](/zh/international/env).
+For a specific customer, follow its latest supplier code of conduct and manual. See the [Supplier Code of Conduct template (Chinese)](/zh/templates/supplier-code), [international environmental practice reference (Chinese)](/zh/international/env).
 
 ---
 
@@ -1610,7 +1610,7 @@ This table brings together the red flags from the whole guide. One flag does not
 | Sudden large change in energy or water use per unit of product with no explanation | Metering problem, line change or falsified data | Ask why; check metering and production records |
 | Large cold stores and air conditioning, but no refrigerant leak checks or top-up records | Refrigerant leaks not counted | Check maintenance contracts and charging records |
 
-For the audit checklist see [/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist).
+For the audit checklist see the [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist).
 
 ---
 

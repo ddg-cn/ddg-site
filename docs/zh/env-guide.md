@@ -883,7 +883,7 @@ PFAS（全氟和多氟烷基物质）是含数千种物质的化学品类别，�
 | TNFD（LEAP 方法） | 企业评估和披露对自然的依赖与影响 |
 | 《生物多样性公约》及昆明-蒙特利尔框架 | 国家层面目标，通过企业披露间接传导 |
 
-EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
+EUDR 详细的尽职调查做法见 [欧盟电池法实操指南](/zh/eubr-dd-guide)。
 
 ### 9.2 中国法律怎么规定
 - 《环境影响评价法》：建设项目须开展环评，评价对生态环境的影响。
@@ -977,7 +977,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 | 包装规格和材料清单 | 材质、层数、是否可回收、是否标注材料 | 买家包装要求、PPWR 要求 |
 | 再生材料证书（GRS/RCS 等）和交易证书 | 有效期、范围、声明比例 | 采购量与产品销售量的物料平衡 |
 | EPR 注册证明（如工厂自身为欧盟进口商或生产者） | 注册号、申报记录 | 出口目的国 |
-| PCF/LCA 报告 | 方法、边界、数据来源 | 能耗与产量数据，详见 [/zh/tools/carbon-qc](/zh/tools/carbon-qc) |
+| PCF/LCA 报告 | 方法、边界、数据来源 | 能耗与产量数据，详见 [碳足迹表格检查](/zh/tools/carbon-qc) |
 | DPP 数据准备（如客户已要求） | 材料成分、来源、可追溯数据 | 物料清单、供应商数据 |
 
 **现场**
@@ -1105,7 +1105,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - **看"不整洁"的地方**：厂区角落、地下室、仓库背后、围墙外排水沟，往往是违规高发处。
 - **看时间序列**：同一监测点不同季节的数据是否异常稳定（可能提示数据造假）；节假日停产期间的能耗和排水是否合理。
 
-更多访谈问题见 [/zh/templates/interview-questions](/zh/templates/interview-questions)，审核清单见 [/zh/templates/audit-checklist](/zh/templates/audit-checklist)。
+更多访谈问题见 [访谈问题库](/zh/templates/interview-questions)，审核清单见 [审核前文件请求清单](/zh/templates/audit-checklist)。
 
 ### 11.4 危险信号
 - 无排污许可证或登记，或许可证已过期、所列设施与实际明显不符。
@@ -1323,7 +1323,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - 单独访谈操作工，不要有管理人员在场。
 - 用工人的话，不用"排污许可证""危废"这些术语。
 - 回答和文件不一致时不当场揭穿，记录后再找其他证据核实。
-- 更多问题见 [/zh/templates/interview-questions](/zh/templates/interview-questions)。
+- 更多问题见 [访谈问题库](/zh/templates/interview-questions)。
 
 ### 12.7 末次会议与报告
 
@@ -1368,7 +1368,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - 严重项要现场复查，不能只看照片。
 - 证据要能证明"持续有效"，例如连续 3 个月的运行台账，而不是一次性的整改照片。
 - 同一问题在下次审核再现，应升级处理（加严跟进、暂停新订单等，按买家政策）。
-- 模板见 [/zh/templates/forms](/zh/templates/forms)。
+- 模板见 [操作表单](/zh/templates/forms)。
 
 ### 12.9 审核的局限
 
@@ -1404,7 +1404,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - 水：取水许可（地下水、地表水，按当地规定）、灌溉计量。
 - 废弃物：农膜回收、秸秆处理、养殖粪污处理设施。
 - 土地变化：用卫星历史影像对比地块（涉及欧盟毁林法规的商品，比对 2020 年 12 月 31 日后有无毁林）。工具：Global Forest Watch、Google Earth 历史影像。
-- 碳排放估算可用 [/zh/tools/farm-carbon](/zh/tools/farm-carbon)；欧盟毁林法规见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
+- 碳排放估算可用 [农产品碳足迹计算器](/zh/tools/farm-carbon)；欧盟毁林法规见 [欧盟电池法实操指南](/zh/eubr-dd-guide)。
 
 ### 13.2 矿山
 
@@ -1471,7 +1471,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - 主要用能设备装分表，按月记录，能把能耗分摊到产品或订单。
 - 买家常问可再生电力：保存绿电交易、绿证凭证，数量要与用电量对得上。
 - 被问到 PCF 时，先确认买家要的方法（ISO 14067、行业 PCR 或 PACT 数据交换格式），不要自行套用不明来源的排放因子。
-- 自查工具：[/zh/tools/carbon-qc](/zh/tools/carbon-qc)。
+- 自查工具：[碳足迹表格检查](/zh/tools/carbon-qc)。
 
 ### 14.3 自然相关要求：选址与生物多样性
 
@@ -1505,7 +1505,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 - 电子和汽车：可再生电力比例、产品碳足迹、电池和关键矿产（钴、锂、镍、石墨）的供应链尽职调查。
 - 食品和农产品：可追溯到地块，毁林和农药使用记录。
 
-具体到某个客户，以其最新供应商行为准则和手册为准，参见 [/zh/templates/supplier-code](/zh/templates/supplier-code)、[/zh/international/env](/zh/international/env)。
+具体到某个客户，以其最新供应商行为准则和手册为准，参见 [供应商行为准则模板](/zh/templates/supplier-code)、[环境合规：国际实践参考](/zh/international/env)。
 
 ---
 
@@ -1611,7 +1611,7 @@ EUDR 详细的尽职调查做法见 [/zh/eubr-dd-guide](/zh/eubr-dd-guide)。
 | 单位产品能耗或水耗大幅突变而无说明 | 计量问题、产线变化或数据造假 | 问原因，查计量和生产记录 |
 | 无制冷剂检漏和补充记录，但冷库和空调规模大 | 制冷剂泄漏未计入 | 查维保合同和充注记录 |
 
-审核清单见 [/zh/templates/audit-checklist](/zh/templates/audit-checklist)。
+审核清单见 [审核前文件请求清单](/zh/templates/audit-checklist)。
 
 ---
 

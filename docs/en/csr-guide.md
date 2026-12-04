@@ -495,7 +495,7 @@ What to do: forbid all minors from entering production areas such as workshops a
 
 ### 3.8 Factory self-check
 
-- [ ] There is a written policy prohibiting child labour and protecting young workers, including a remediation procedure; see [/zh/templates/policies (Chinese)](/zh/templates/policies)
+- [ ] There is a written policy prohibiting child labour and protecting young workers, including a remediation procedure; see the [policy templates (Chinese)](/zh/templates/policies)
 - [ ] Original ID cards are checked at hiring with a card reader or online verification, and verification records are kept
 - [ ] All numbers on the roster are checked monthly with the check-digit formula
 - [ ] Start dates match on hiring forms, contracts, attendance and payroll
@@ -887,7 +887,7 @@ Employers should have a system to prevent and deal with sexual harassment. Minim
 
 In audits, harassment by text, messages and chat records can be documented; verbal and physical harassment is mainly found through individual interviews. When an interview touches on harassment, it should be done by an auditor of the same sex, and the interviewee must be protected.
 
-For more on building a grievance mechanism, see [/en/grievance-guide](/en/grievance-guide).
+For more on building a grievance mechanism, see the [Grievance Channels guide](/en/grievance-guide).
 
 ### 6.5 Red flags
 
@@ -1002,7 +1002,7 @@ Separate "compensation for loss" from "fines": compensation must match a real ec
 
 **Balance of rewards and penalties.** In factories that only punish and never reward, or that "punish fast and reward slowly", workers complain more in interviews. Factories that rely mainly on education and positive incentives, with discipline as a backup, have a more stable workforce.
 
-**Appeals.** Workers must have a chance to appeal against disciplinary action. An effective grievance mechanism includes: a written procedure; anonymous channels (a suggestion box in a discreet but convenient place, a hotline, an email address); a reply and handling deadline for every grievance; a suitable person in charge; tracking by category to find recurring problems. For how to build a grievance mechanism, see [/en/grievance-guide](/en/grievance-guide).
+**Appeals.** Workers must have a chance to appeal against disciplinary action. An effective grievance mechanism includes: a written procedure; anonymous channels (a suggestion box in a discreet but convenient place, a hotline, an email address); a reply and handling deadline for every grievance; a suitable person in charge; tracking by category to find recurring problems. For how to build a grievance mechanism, see the [Grievance Channels guide](/en/grievance-guide).
 
 ### 7.5 Red flags
 
@@ -1145,7 +1145,7 @@ The article numbers below follow the current versions: Work Safety Law (《安�
 
 **Suggested walk-through route**: Factory perimeter and fire engine access → warehouses (chemical store, finished goods) → each workshop (in process order) → power distribution room, air compressor room, boiler room → hazardous waste storage → canteen → dormitories (including roof) → clinic / first aid point. For factories that run night shifts or weekends, find out the situation with exits and staff during those shifts.
 
-**Interview points** (see [/zh/templates/interview-questions](/zh/templates/interview-questions) (Chinese) for details)
+**Interview points** (see the [interview question bank (Chinese)](/zh/templates/interview-questions) for details)
 
 - Did you receive safety training when you joined? How long was it? What did it cover? Was there a test?
 - What are the dangers in your job? What protective equipment should you wear? Where do you get a replacement when it breaks? Do you have to pay?
@@ -1155,6 +1155,7 @@ The article numbers below follow the current versions: Work Safety Law (《安�
 - Have you been injured? How was it handled? Were you still paid? Was it reported as a work injury?
 - Can you stop work if there is danger? Will money be deducted?
 - Can you charge e-bike batteries in the dormitory? Are the doors locked at night?
+- Is it bright enough to see your work? Are lights switched off to save electricity, for example on the night shift?
 
 ### 8.4 Safety management system and training
 
@@ -1403,7 +1404,7 @@ Factories often mix up "special equipment" and "special operations". They are re
 
 - Waste solvents, waste oil, rags and gloves contaminated with chemicals, empty drums, waste fluorescent tubes, waste batteries and similar items are hazardous waste; follow the current National Catalogue of Hazardous Wastes (《国家危险废物名录》).
 - Requirements: a dedicated temporary storage room (protected from rain, seepage and run-off, with bunds and hazardous waste signs), separate storage by type, not mixed with general waste; hand over to a unit holding a hazardous waste business licence for disposal; transfer using electronic transfer manifests under the Measures for the Administration of Hazardous Waste Transfer (《危险废物转移管理办法》); keep a hazardous waste management log and management plan.
-- For more environmental requirements see [/en/env-guide](/en/env-guide).
+- For more environmental requirements see the [Environmental Compliance Audit Guide](/en/env-guide).
 
 ### 8.9 Occupational disease hazards and health checks
 
@@ -1431,6 +1432,16 @@ Factories often mix up "special equipment" and "special operations". They are re
 - Other: lasers, ultraviolet, welding arc light, radiation (X-ray inspection equipment needs a radiation safety licence).
 
 The order of priority for reducing hazards is changing the process, changing equipment, adding ventilation and isolation; PPE is only a supplement. Noise can be reduced by routine maintenance, lubricating moving parts, fitting silencers and sound enclosures, and shortening exposure time.
+
+#### Workplace lighting
+
+Lighting is often missed because no law requires a lighting test, but poor light causes eye strain, headaches, quality defects and accidents (trips, hands caught in machines). Check it on every walk-through.
+
+- **Reference values**: GB 50034 Standard for Lighting Design of Buildings (《建筑照明设计标准》) sets illuminance for industrial work by task, measured on the work surface: roughly 200-300 lx for rough and general work, and 500 lx or more for fine work such as precision assembly, sewing and quality inspection (check the value for each process in the standard's tables; to verify). Customer codes ask for adequate lighting as part of a safe and healthy workplace.
+- **Where to look**: fine-work stations (sewing, inspection and QC tables, assembly, cutting, printing), machine operating points, warehouse aisles and racking, stairs, corridors, toilets and dormitories; night shifts and corners far from windows.
+- **How to check**: measure on the work surface where the worker looks, with a lux meter (a phone app only gives a rough idea). Look for broken or flickering tubes, glare, shadows cast by machines or stacked goods, windows blocked by materials, and lights switched off to save electricity. Ask workers whether they can see their work clearly.
+- **Records**: a lighting test report is not a legal requirement. The factory can measure with its own lux meter, keep a simple record by area, and measure again after changing the layout or the lights.
+- **Fixes**: task lights at fine-work stations, replacing broken tubes and cleaning fittings, and moving stacked goods away from windows and lights.
 
 #### Occupational health checks
 
@@ -1570,6 +1581,7 @@ Some problems on site are hard for the factory to solve, such as the men's toile
 - The factory signs "workers bear their own work injuries" agreements or similar with workers.
 - Workers cannot say where to run in a fire; night shift workers say "we have never had a drill".
 - Rows of e-bike batteries charging in dormitories, with extension boards plugged into each other.
+- Workers at sewing, inspection or assembly stations lean close to their work or bring their own lamps; broken tubes are not replaced; lights are switched off to save electricity.
 
 ### 8.14 Common findings and corrective actions
 
@@ -1590,8 +1602,9 @@ Some problems on site are hard for the factory to solve, such as the men's toile
 | Work injuries not reported, handled privately | Fear of higher premiums and buyer ratings; workers do not know their rights | Set up a work injury handling procedure; insure all workers; train managers and workers; set up accident investigation and statistics | Work injury recognition documents; accident investigation reports; social insurance enrolment list |
 | Illegal wiring in dormitories, e-bikes charged indoors | No central charging facility; loose management | Build central charging points; rewire dormitories with residual current protection; dormitory inspection rules and awareness-raising | Photos of charging points; dormitory inspection records |
 | Canteen staff health certificates expired, drinking water not tested | No follow-up after outsourcing; no expiry reminders | Write licence and health certificate requirements into the catering contract; check every quarter; have water quality tested and tanks cleaned | Valid health certificates; water quality reports; cleaning records |
+| Poor lighting at workstations, broken tubes not replaced | No one checks lighting; saving electricity; layout changed without moving the lights | Measure illuminance by area; add task lights at fine-work stations; replace and clean lights; add lighting to the monthly safety inspection | Lux readings by area before and after; inspection sheets; worker feedback in interviews |
 
-For follow-up of corrective actions and evidence requirements, see also [/zh/templates/audit-checklist](/zh/templates/audit-checklist) (Chinese) and [/en/report-qc](/en/report-qc).
+For follow-up of corrective actions and evidence requirements, see also [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist) and [Report QC](/en/report-qc).
 
 ### 8.15 Factory self-check
 
@@ -1605,8 +1618,9 @@ For follow-up of corrective actions and evidence requirements, see also [/zh/tem
 8. PPE is issued free according to job hazards, with issue records, and workers use it correctly; pregnant and breastfeeding workers and young workers are not in prohibited jobs.
 9. New workers complete safety training with records before starting work; the health and safety team inspects monthly and closes out hazards; emergency plans are drilled as required.
 10. First aid kits and first aiders are in place for every area and shift; all work injuries are recorded, investigated and submitted for work injury recognition; licences and tests for dormitories, canteens and drinking water are valid.
+11. Lighting at workstations has been measured with a lux meter and is enough for the task (more for fine work such as sewing, assembly and inspection); broken lights are replaced, and lights are not switched off to save electricity.
 
-Use together with the check forms in [/zh/templates/forms](/zh/templates/forms) (Chinese) and the health and safety policy templates in [/zh/templates/policies](/zh/templates/policies) (Chinese).
+Use together with the check forms in [operating forms (Chinese)](/zh/templates/forms) and the health and safety policy templates in [policy templates (Chinese)](/zh/templates/policies).
 
 ---
 
@@ -1768,7 +1782,7 @@ The report should state how many people the inconsistencies affect, what share o
 
 #### Worker interviews
 
-For interview questions see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions). For working hours, focus on:
+For interview questions see the [interview question bank (Chinese)](/zh/templates/interview-questions). For working hours, focus on:
 
 - What time they normally start and finish, how late they work overtime in the evening, how many days off they get a month, and how many days in a row they worked most recently.
 - Whether they can refuse overtime, and what happens if they do (wage deductions, bonus deductions, no piece-rate work given, being scolded).
@@ -1792,7 +1806,7 @@ For interview questions see [/zh/templates/interview-questions (Chinese)](/zh/te
 | Sunday relabelled as "training" or "voluntary study" | Sunday attendance not counted | Production, shipping and canteen records |
 | "Keep working after clocking out" | Attendance is neat, but output exceeds capacity in normal hours | Work back from daily production reports and piece counts to the hours needed |
 | Artificially "perfect" attendance | Clock-in times on the hour, the same every day, the same for everyone | Analyse the distribution of clock-in times; real clock-ins always vary randomly by minutes |
-| Subcontracting or diverting to "sister factories" | Hours at this factory are compliant; peak-season orders go to unaudited factories | Compare capacity with shipment volumes; check subcontracting records (see [/en/dd-guide](/en/dd-guide)) |
+| Subcontracting or diverting to "sister factories" | Hours at this factory are compliant; peak-season orders go to unaudited factories | Compare capacity with shipment volumes; check subcontracting records (see the [Due Diligence Practical Guide](/en/dd-guide)) |
 | Workers coached to give the same answers | Interview answers are identical | Select people at random on site, interview them alone, interview off site, or use anonymous channels |
 
 ### 9.7 Red flags
@@ -1887,7 +1901,7 @@ What the standards agree on: wages must at least reach the legal minimum wage or
 | Piece rate (group) | Group output value × individual coefficient | Whether coefficients are in writing, published and negotiated |
 | Mixed time and piece rate | Mainly piece rate, with waiting for materials, cleaning, counting etc. paid by time | Whether non-piece time is paid by time; it must not be zero |
 
-Group piece-rate example: A, B and C each make 300 pen refills, caps and barrels respectively, and together assemble 100 pens. With individual piece rates, each is paid at the rate for their own process. With group piece rates, first calculate the group total, then divide it using difficulty coefficients published in advance (such as 0.33, 0.43, 0.24). Coefficients are hard to set fairly, so this only suits processes that individuals cannot complete alone.
+Group piece-rate example: A, B and C each make 100 pen refills, caps and barrels respectively, and together assemble 100 pens. With individual piece rates, each is paid at the rate for their own process. With group piece rates, first calculate the group total, then divide it using difficulty coefficients published in advance (such as 0.33, 0.43, 0.24). Coefficients are hard to set fairly, so this only suits processes that individuals cannot complete alone.
 
 ### 10.3 Wage calculation methods
 
@@ -2137,7 +2151,7 @@ Conclusions and follow-up:
 - A management system means writing down "who is responsible, what procedure to follow, what records to keep, and how to fix problems", and actually doing it. People change; procedures should let new staff achieve the same results.
 - Auditors do not only check whether policy documents exist. They check whether policy and practice match: the factory rules say something, but do workers know it? The grievance box is on the wall, but does anyone use it, and does anyone reply?
 - Most common findings: factory rules with fine clauses; factory rules not adopted through a democratic process or not published; labour contracts missing required clauses; subcontracting not disclosed; grievance channels that exist only on paper; risk assessments that are only forms with no action.
-- Clients increasingly care about "whether the system can find and correct problems itself", rather than the result of a single audit day. This is also the core idea of due diligence (see [/en/dd-guide](/en/dd-guide)).
+- Clients increasingly care about "whether the system can find and correct problems itself", rather than the result of a single audit day. This is also the core idea of due diligence (see the [Due Diligence Practical Guide](/en/dd-guide)).
 
 ### 11.1 What the requirements are
 
@@ -2179,7 +2193,7 @@ Chinese law itself requires "set up systems and keep records" on many topics. Fo
 
 - A short social compliance policy (covering child labour, forced labour, health and safety, freedom of association, discrimination, discipline, working hours, wages, environment and business ethics), signed by the general manager.
 - Posted on notice boards in language workers can understand, and explained in induction training.
-- For related specific policies (anti-harassment, recruitment, young workers, grievance, subcontracting management, etc.), see [/zh/templates/policies (Chinese)](/zh/templates/policies), and self-check with [/en/policy-qc](/en/policy-qc).
+- For related specific policies (anti-harassment, recruitment, young workers, grievance, subcontracting management, etc.), see the [policy templates (Chinese)](/zh/templates/policies), and self-check with [Policy Consistency Check](/en/policy-qc).
 
 #### Responsibilities
 
@@ -2214,10 +2228,10 @@ As for mindset, do not use "whatever the law does not forbid is allowed" to look
 #### Managing suppliers, subcontractors and agencies
 
 - Keep a list of suppliers and subcontractors, including the subcontracted processes, addresses and contacts.
-- Communicate the code of conduct to suppliers (see [/zh/templates/supplier-code (Chinese)](/zh/templates/supplier-code)), have them sign it, and collect information with a self-assessment questionnaire ([/zh/templates/saq (Chinese)](/zh/templates/saq)).
+- Communicate the code of conduct to suppliers (see the [Supplier Code of Conduct template (Chinese)](/zh/templates/supplier-code)), have them sign it, and collect information with a self-assessment questionnaire ([supplier self-assessment questionnaire (SAQ) (Chinese)](/zh/templates/saq)).
 - Assess before subcontracting, and arrange site checks based on risk. Clients usually prohibit unauthorised subcontracting of finished products. Most clients require disclosure of subcontracted components, and some extend audits to them (for example, carton and printing suppliers). Many clients treat any component printed with the client's trademark as subcontracting.
 - Labour dispatch companies and recruitment agencies: check licences and contracts, and confirm that they do not charge workers fees.
-- EU and German supply chain due diligence laws require brands to manage supply chain risks, and the pressure passes on to how factories manage their own upstream suppliers. See [/en/dd-guide](/en/dd-guide) for details.
+- EU and German supply chain due diligence laws require brands to manage supply chain risks, and the pressure passes on to how factories manage their own upstream suppliers. See the [Due Diligence Practical Guide](/en/dd-guide) for details.
 
 #### Grievance mechanism
 
@@ -2229,7 +2243,7 @@ A grievance channel is a separate requirement in modern standards, and is also r
 - **Answered**: registered, investigated, answered within a set time, with public responses to anonymous complaints on the notice board.
 - **Recorded**: grievance register, outcomes, trend analysis.
 
-Auditors will ask workers whether they know these channels and dare to use them, check the register, and may even test the hotline on site. Zero complaints for a whole year is usually not good news; it often means nobody trusts the channel. For detailed practice see [/en/grievance-guide](/en/grievance-guide).
+Auditors will ask workers whether they know these channels and dare to use them, check the register, and may even test the hotline on site. Zero complaints for a whole year is usually not good news; it often means nobody trusts the channel. For detailed practice see the [Grievance Channels guide](/en/grievance-guide).
 
 #### Documents and records
 
@@ -2237,7 +2251,7 @@ Social compliance audits rely on records. Key records include: employee roster, 
 
 Personnel files usually include: name, sex, date of birth, place of origin, ID number, emergency contact and phone number, position, work history, education, photo and copy of ID card (only for verifying age and identity; the original must be returned on the spot).
 
-Records must be genuine and must match each other. Mismatches between attendance, wages, production reports and shipping records are more serious than one missing document. For common forms see [/zh/templates/forms (Chinese)](/zh/templates/forms).
+Records must be genuine and must match each other. Mismatches between attendance, wages, production reports and shipping records are more serious than one missing document. For common forms see the [operating forms (Chinese)](/zh/templates/forms).
 
 #### Training
 
@@ -2248,7 +2262,7 @@ Records must be genuine and must match each other. Mismatches between attendance
 
 #### Internal audit and continuous improvement
 
-- Regular internal audits (at least once a year is recommended, covering all topics), using a checklist similar to external audits ([/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist)).
+- Regular internal audits (at least once a year is recommended, covering all topics), using a checklist similar to external audits ([pre-audit document checklist (Chinese)](/zh/templates/audit-checklist)).
 - Management review: top management reviews risk assessments, internal audit results, external audit findings, grievance trends, progress on corrective actions and key indicators (overtime hours, turnover rate, work injury rate), and decides on next resources.
 - Find the root cause of each problem rather than only fixing the surface. For example, for excessive overtime the root cause may be production scheduling, accepting orders beyond capacity, or piece rates that are too low.
 
@@ -2362,7 +2376,7 @@ Many schemes use semi-announced audits by default (for example, amfori BSCI). Fo
 - **First party**: the factory's own internal audit.
 - **Second party**: audit by the client's own auditors or people it appoints.
 - **Third party**: an independent audit firm audits against a standard or scheme (SMETA, amfori BSCI, RBA VAP, SA8000 certification, WRAP, etc.). The report can be shared with several clients.
-- **SLCP**: the factory first does a self-assessment, then a third-party verifier verifies it. The data is shared with several clients through the platform. There is no score or rating. For a self-check of verification quality, see [/en/slcp-qc](/en/slcp-qc).
+- **SLCP**: the factory first does a self-assessment, then a third-party verifier verifies it. The data is shared with several clients through the platform. There is no score or rating. For a self-check of verification quality, see the [SLCP Tool Online QC](/en/slcp-qc).
 
 ### 12.2 Before the audit
 
@@ -2372,7 +2386,7 @@ Many schemes use semi-announced audits by default (for example, amfori BSCI). Fo
 2. **Learn about the factory**: size, products, processes, shifts, whether there are dormitories and a canteen, the last audit report and corrective action status, and any special client concerns.
 3. **Research the applicable rules**: local minimum wage, approval requirements for the comprehensive working-hour system, the main hazards in this industry, key clauses in the client's standard and "zero tolerance" items.
 4. **Plan the time**: set auditor-days and split the work based on the client's standard, factory size and process complexity. If serious issues come up during the audit, adjust and spend the time where the problems are.
-5. **Prepare checklists**: document list, site tour checklist, interview questions ([/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist), [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions)).
+5. **Prepare checklists**: document list, site tour checklist, interview questions ([pre-audit document checklist (Chinese)](/zh/templates/audit-checklist), [interview question bank (Chinese)](/zh/templates/interview-questions)).
 6. **Prepare for interviews**: interpreters for the dialects or languages needed, and a private room for interviews.
 
 #### Confirming the auditee
@@ -2459,7 +2473,7 @@ On the site tour, the auditor visits all areas with factory staff: workshops, wa
 
 **What to look at**
 
-- Health and safety: aisles, exits, fire equipment, electrics, machine guarding, chemical storage and labels, SDS, personal protective equipment, noise and dust, lighting, ventilation, drinking water, toilets.
+- Health and safety: aisles, exits, fire equipment, electrics, machine guarding, chemical storage and labels, SDS, personal protective equipment, noise and dust, lighting at workstations (see [Workplace lighting](#workplace-lighting)), ventilation, drinking water, toilets.
 - People: any workers who look very young; whether people in a given job match the roster; any workers hiding or suddenly leaving.
 - Signs of working hours: production schedules on the wall, overtime lists, late-night meals, people sleeping in dormitories during the day.
 - Freedom: dormitory access control, factory gate control, leave-post passes, CCTV coverage, custody of ID documents.
@@ -2497,11 +2511,11 @@ First review the worker's personnel file, contract, wage and attendance records,
 - Keep the atmosphere relaxed. Never threaten a worker who does not want to answer (for example, "Not cooperating, eh? I'll call your supervisor in a minute").
 - Before ending, tell workers whom they can contact if they face retaliation afterwards. After the audit, follow up to check whether interviewed workers faced retaliation.
 
-The Foxconn and Apple supply chain cases show that interviews held within sight of managers rarely get the truth, and that workers "volunteer" for overtime often because their basic wage is not enough to live on. See [/zh/cases/csr/foxconn-apple (Chinese)](/zh/cases/csr/foxconn-apple).
+The Foxconn and Apple supply chain cases show that interviews held within sight of managers rarely get the truth, and that workers "volunteer" for overtime often because their basic wage is not enough to live on. See the [Foxconn / Apple case (Chinese)](/zh/cases/csr/foxconn-apple).
 
 #### Common questions
 
-The questions are listed by topic. Ask them politely and follow up flexibly based on the answers; do not read the whole list from top to bottom. For the full template, see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions).
+The questions are listed by topic. Ask them politely and follow up flexibly based on the answers; do not read the whole list from top to bottom. For the full template, see the [interview question bank (Chinese)](/zh/templates/interview-questions).
 
 **Recruitment and child labour**
 - When did you join the factory? How long have you worked here?
@@ -2651,7 +2665,7 @@ The factory may refuse to provide documents that are trade secrets (cost analyse
 
 #### Document list
 
-The document list is usually sent to the factory with the audit notice. In an unannounced audit, it is handed over at the opening meeting, and the factory is asked to confirm on the spot what it can provide. For the full list, see [/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist). The main items are:
+The document list is usually sent to the factory with the audit notice. In an unannounced audit, it is handed over at the opening meeting, and the factory is asked to confirm on the spot what it can provide. For the full list, see the [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist). The main items are:
 
 | Category | Documents | What to check |
 |---|---|---|
@@ -2664,10 +2678,10 @@ The document list is usually sent to the factory with the audit notice. In an un
 | Production | Daily production reports, job tickets, schedules, material in/out records, semi-finished and finished goods reports, shipment records, quality records (IQC/IPQC/FQC/OQC), product test records, equipment and tool records (needle changes, kiln temperature, maintenance) | Cross-check with time records |
 | Subcontracting | Subcontracting records, subcontractor contact details | Subcontracted processes, quantities, whether authorised by the client |
 | Health and safety | Fire acceptance, building structural safety certificate, fire inspection and drill records, special equipment inspection, special operation certificates, occupational hazard monitoring (air, noise), occupational health checks, drinking water tests, SDS, first aider certificates, work injury records, canteen food business licence and food handler health certificates | Validity, coverage, accreditation of the testing body |
-| Environment | EIA approval, pollutant discharge permit or registration, hazardous waste transfer manifests | See [/en/env-guide](/en/env-guide) |
+| Environment | EIA approval, pollutant discharge permit or registration, hazardous waste transfer manifests | See the [Environmental Compliance Audit Guide](/en/env-guide) |
 | Policies | Employee handbook / factory rules, policies, training records, trade union or worker representative meeting minutes, grievance records | Lawful content, evidence of consultation and posting |
 
-Note: a lighting test report is not a legal requirement; the factory can buy a lux meter and test itself. Retention periods follow the client's requirements. Usually the last 12 months are reviewed, or a few months within that period are sampled, including leavers.
+Note: a lighting test report is not a legal requirement; the factory can buy a lux meter and test itself (see [Workplace lighting](#workplace-lighting)). Retention periods follow the client's requirements. Usually the last 12 months are reviewed, or a few months within that period are sampled, including leavers.
 
 #### Cross-checking
 
@@ -2712,7 +2726,7 @@ Key points:
 - Write only facts backed by evidence, and state the sampling scope and size.
 - Do not turn guesses into conclusions. Where there are doubts that cannot be proved, write them as "observations" or explain them in the background section.
 - Recommendations should fit the factory's current situation and be practical, not just a list of laws.
-- After writing the report, use [/en/report-qc](/en/report-qc) for a quality check.
+- After writing the report, use [Report QC](/en/report-qc) for a quality check.
 
 #### Rating
 
@@ -2773,7 +2787,7 @@ Corrective action is judged by results, not just by new documents. For excessive
 
 An audit looks at a cross-section of a factory over a day or two. Some things cannot be seen, or cannot be seen accurately. Auditors, factories and clients should all understand these limits.
 
-- **Building structural safety**: social compliance auditors are not structural engineers. They cannot spot overloaded floors, illegal extra storeys or foundation problems. Before the Rana Plaza building in Bangladesh collapsed in 2013, factories inside it had passed social compliance audits. An audit can check whether there is a building structural safety certificate and fire acceptance, and whether the use has been changed or extensions built without approval. A real structural assessment needs a specialist firm. See [/zh/cases/csr/rana-plaza (Chinese)](/zh/cases/csr/rana-plaza).
+- **Building structural safety**: social compliance auditors are not structural engineers. They cannot spot overloaded floors, illegal extra storeys or foundation problems. Before the Rana Plaza building in Bangladesh collapsed in 2013, factories inside it had passed social compliance audits. An audit can check whether there is a building structural safety certificate and fire acceptance, and whether the use has been changed or extensions built without approval. A real structural assessment needs a specialist firm. See the [Rana Plaza case (Chinese)](/zh/cases/csr/rana-plaza).
 - **Coached workers**: workers memorise standard answers, and everyone's answers are almost the same. Auditors can only detect this by asking from different angles, off-site interviews and cross-checking, and will not always catch it.
 - **Two sets of books**: the factory keeps one set of time and payroll records for auditors and another, real set. Cross-checking catches a lot, but carefully made false records may not be found in a one-day audit.
 - **"Performance" during the audit**: during an announced or semi-announced audit, overtime stops, dormitories are emptied, young workers are sent home, and social insurance is paid up temporarily.
@@ -2790,11 +2804,11 @@ So audit results should be used together with other information: worker grievanc
 
 - Many clients accept another client's or a third-party scheme's report in place of their own audit. The usual conditions: the report is still valid (for example, within 12 months), there are no serious issues, and the audit firm and scheme are recognised.
 - Watch report ownership and sharing rights: client A being willing to accept client B's report does not mean B agrees to share it. The factory or client A should get B's permission. When sharing through Sedex or the amfori platform, the factory gives authorisation.
-- SLCP is a shared industry assessment framework: the factory does one self-assessment and verification and shares the data with several clients, with the aim of replacing duplicate audits. For how schemes map to and recognise each other, see [/en/peer-programs](/en/peer-programs).
+- SLCP is a shared industry assessment framework: the factory does one self-assessment and verification and shares the data with several clients, with the aim of replacing duplicate audits. For how schemes map to and recognise each other, see the [Social Compliance Programs at a Glance](/en/peer-programs).
 
 **Standards are public, so factories can self-check in advance**
 
-Most major schemes publish their standards, checklists and guidance. Factories should ask clients for the document list and key clauses, and self-check in advance using the self-assessment questionnaire ([/zh/templates/saq (Chinese)](/zh/templates/saq)) and audit checklist, rather than waiting for the auditor to tell them.
+Most major schemes publish their standards, checklists and guidance. Factories should ask clients for the document list and key clauses, and self-check in advance using the self-assessment questionnaire ([supplier self-assessment questionnaire (SAQ) (Chinese)](/zh/templates/saq)) and audit checklist, rather than waiting for the auditor to tell them.
 
 **Capacity building**
 
@@ -2809,11 +2823,11 @@ Taking part in such programmes often does more to cut overtime and turnover than
 
 **Due diligence and responsible purchasing**
 
-EU and German supply chain due diligence laws shift the focus from "auditing factories" to "brands being responsible for risks across the whole supply chain", including looking at whether their own purchasing prices and lead times cause violations. For factories, this means clients will ask for more upstream information (second-tier suppliers, raw material origin) and more continuous data, not just an annual audit report. See [/en/dd-guide](/en/dd-guide).
+EU and German supply chain due diligence laws shift the focus from "auditing factories" to "brands being responsible for risks across the whole supply chain", including looking at whether their own purchasing prices and lead times cause violations. For factories, this means clients will ask for more upstream information (second-tier suppliers, raw material origin) and more continuous data, not just an annual audit report. See the [Due Diligence Practical Guide](/en/dd-guide).
 
 **Cost**
 
-For how to estimate the costs of audits, corrective action and certification, and who pays, see [/en/cost-guide](/en/cost-guide).
+For how to estimate the costs of audits, corrective action and certification, and who pays, see the [Due Diligence Cost Guide](/en/cost-guide).
 
 ---
 
@@ -3093,7 +3107,7 @@ The US has ended the de minimis duty-free entry for low-value parcels. Platform 
 |-|-|-|
 | Amazon direct supply | Highest | Complete an audit the platform recognises (SMETA 4-Pillar is usually accepted as equivalent) and choose an audit firm the platform recognises |
 | Shein core supplier | High | Complete SMETA 4-Pillar and share it on Sedex; support cotton traceability |
-| Zalando / ASOS | High | SMETA 4-Pillar or SLCP (Zalando), shared through Sedex; follow EU legislative developments |
+| Zalando / ASOS | High | SMETA 4-Pillar shared through Sedex, or SLCP (Zalando) shared through an Accredited Host; follow EU legislative developments |
 | Amazon third-party seller (high-risk categories) | Medium-high | Complete SMETA or an equivalent audit, and keep the report for checks |
 | Temu fully managed | Medium | Few requirements for now, but build basic compliance files (contracts, time records, wages, social insurance, fire safety) |
 
@@ -3279,7 +3293,7 @@ Government authority websites:
 | amfori BSCI | Formerly BSCI | https://www.amfori.org/en/solutions/amfori-bsci |
 | RBA Code of Conduct | Formerly EICC | https://www.responsiblebusiness.org/standards/ |
 | Sedex / SMETA | Audit methodology and data-sharing platform | https://www.sedex.com/solutions/smeta-audit/ |
-| SLCP | Social & Labor Convergence Program | https://slcp.ngo/ (to verify) |
+| SLCP | Social & Labor Convergence Program | https://slconvergence.org/ |
 | ICS | Social audit scheme of French retailers | https://ics-asso.org/ (to verify) |
 | Consumer Goods Forum SSCI | Formerly GSCP; benchmark recognition of audit schemes | https://www.theconsumergoodsforum.com/social-sustainability/ |
 | BRCGS | Formerly BRC; food and consumer products standards | https://www.brcgs.com |

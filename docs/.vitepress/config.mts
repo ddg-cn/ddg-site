@@ -6,6 +6,30 @@ export default withMermaid(defineConfig({
   description: 'Responsible Supply Chain Management — Practical Guidance on Supply Chain Due Diligence',
   ignoreDeadLinks: true,
 
+  // Self-check lists: "- [ ] item" becomes a tick box the reader can use (not saved)
+  head: [['style', {}, `
+    li.task-item { list-style: none; }
+    li.task-item input.task-cb { margin: 0 .5em 0 -1.4em; vertical-align: -1px; accent-color: var(--vp-c-brand-1); }
+  `]],
+  markdown: {
+    config(md) {
+      md.core.ruler.after('inline', 'task-lists', state => {
+        const t = state.tokens
+        for (let i = 2; i < t.length; i++) {
+          if (t[i].type !== 'inline' || t[i - 1].type !== 'paragraph_open' || t[i - 2].type !== 'list_item_open') continue
+          const first = t[i].children && t[i].children[0]
+          const m = first && first.type === 'text' && /^\[([ xX])\] /.exec(first.content)
+          if (!m) continue
+          first.content = first.content.slice(4)
+          const box = new state.Token('html_inline', '', 0)
+          box.content = `<input type="checkbox" class="task-cb"${m[1] === ' ' ? '' : ' checked'}>`
+          t[i].children.unshift(box)
+          t[i - 2].attrJoin('class', 'task-item')
+        }
+      })
+    },
+  },
+
   locales: {
     root: {
       label: 'English',

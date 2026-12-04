@@ -108,7 +108,7 @@ Research by international bodies (OECD and EUIPO) has for years estimated trade 
 
 - **Brands**: drawings and moulds are scattered across many factories and ownership cannot be proved; without customs recordal, nobody stops infringing goods at export; copycat listings online keep growing; when a safety incident happens it is hard to tell genuine from fake, and the brand carries liability it should not.
 - **Factories**: they take orders bearing someone else's trademark or patented design (including "customer-supplied labels"), and if caught, the factory as producer is usually first in line; staff leave with customer materials, and the former customer pursues the factory for breach of contract or trade secret infringement.
-- **Both sides**: without written agreement on who owns moulds, designs and improvements, disputes arise easily when the relationship ends, affecting exit and production transfer (see [/en/exit-guide](/en/exit-guide)).
+- **Both sides**: without written agreement on who owns moulds, designs and improvements, disputes arise easily when the relationship ends, affecting exit and production transfer (see the [Responsible Exit Guide](/en/exit-guide)).
 
 ## 2. Laws and rules
 
@@ -163,7 +163,7 @@ What all jurisdictions share: the right holder must first obtain and record its 
 When you receive a branded order, first ask the customer for the trademark registration certificate and chain-of-authorisation documents, and keep them on file. "We didn't know it was fake" can reduce civil liability only at the selling stage and only with proof of a lawful source; it usually does not work for producers.
 :::
 
-For more audit practice see the later chapters of this guide; for terms see [/en/glossary](/en/glossary).
+For more audit practice see the later chapters of this guide; for terms see the [glossary](/en/glossary).
 
 
 ## 3. Trademarks, licensing and grey market
@@ -364,7 +364,7 @@ When a factory receives customer materials, it should keep the customer's level,
 | Shared systems | A supplier stores several competing customers' materials in one system | Separate project spaces by customer; regular access reviews |
 | Subcontracting | A subcontractor gets drawings it should not see | Contract bans subcontracting without approval; give subcontractors the minimum materials needed |
 | Reverse engineering | Parameters worked out by taking the product apart | Keep key processes out of the product; split work across suppliers so no one holds everything |
-| Cyber intrusion | Supplier systems are attacked and materials leak | Encrypted transfer; controlled platforms; access logs (for cybersecurity requirements see [/en/security-guide](/en/security-guide)) |
+| Cyber intrusion | Supplier systems are attacked and materials leak | Encrypted transfer; controlled platforms; access logs (for cybersecurity requirements see the [Supply Chain Security, Cyber and Data Compliance Audit Guide](/en/security-guide)) |
 | Visitors and audits | Photos and notes taken during visits | Visitors sign confidentiality undertakings in advance; escort at all times; mark no-photo areas |
 
 ::: tip Logs are evidence
@@ -514,7 +514,7 @@ If liquidated damages are clearly too high, they may be reduced. A more practica
 - [ ] Mould ownership is shown in a list signed by both parties.
 - [ ] ODM projects define the boundary between the common platform and the customer's custom part, and whether it is exclusive.
 - [ ] The factory has not filed patents, trademarks or design patents on customer products on its own.
-- [ ] For contract templates, see [/zh/templates/policies (Chinese)](/zh/templates/policies) and [/zh/templates/supplier-code (Chinese)](/zh/templates/supplier-code).
+- [ ] For contract templates, see the [policy templates (Chinese)](/zh/templates/policies) and [Supplier Code of Conduct template (Chinese)](/zh/templates/supplier-code).
 
 
 ## 6. Anti-counterfeiting technology and traceability

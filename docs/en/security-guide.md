@@ -820,8 +820,8 @@ In the workshop, ask "when a machine breaks down, can the maker take a look remo
 
 | Incident | Entry point | Lesson |
 |-|-|-|
-| NotPetya (2017) | An update of the Ukrainian tax software M.E.Doc was poisoned, then spread inside networks through an SMB vulnerability | Network segmentation, offline backups and timely patching are the last line of defence; Maersk's global systems stopped. Details: [/zh/cases/security/notpetya (Chinese)](/zh/cases/security/notpetya) |
-| Target (2013) | A heating, ventilation and air conditioning (HVAC) contractor was phished, and its login credentials were used to enter the retailer's network | Non-IT suppliers are also entry points; supplier access must be limited in scope and segmented. Details: [/zh/cases/security/target-hvac (Chinese)](/zh/cases/security/target-hvac) |
+| NotPetya (2017) | An update of the Ukrainian tax software M.E.Doc was poisoned, then spread inside networks through an SMB vulnerability | Network segmentation, offline backups and timely patching are the last line of defence; Maersk's global systems stopped. Details: [NotPetya case (Chinese)](/zh/cases/security/notpetya) |
+| Target (2013) | A heating, ventilation and air conditioning (HVAC) contractor was phished, and its login credentials were used to enter the retailer's network | Non-IT suppliers are also entry points; supplier access must be limited in scope and segmented. Details: [Target data breach case (Chinese)](/zh/cases/security/target-hvac) |
 | SolarWinds (2020) | The build environment of network management software was breached; a backdoor was distributed through official, digitally signed updates | A signed update is not necessarily safe; monitor key software for unusual behaviour |
 | Log4Shell (2021) | A widely used open-source logging component had a remote code execution vulnerability | Companies without SBOMs spent weeks checking whether they were affected |
 | XZ Utils (2024) | A contributor using a false identity spent two years gaining the trust of an open-source project, then planted a backdoor | The maintenance and origin of open-source components are also risks |
@@ -867,7 +867,7 @@ In the workshop, ask "when a machine breaks down, can the maker take a look remo
 | Pirated or unknown-source software in use | Cost | Make a software list, uninstall pirated software, download only from official sources | Software list, endpoint scan results |
 | No supplier security assessment | Do not know how | Tier by risk: low risk gets a short questionnaire; medium risk gets questionnaire + certificate check; high risk gets an on-site audit or third-party report | Questionnaire replies, assessment conclusions |
 
-More questionnaire templates: [/zh/templates/saq (Chinese)](/zh/templates/saq) and [/zh/templates/supplier-code (Chinese)](/zh/templates/supplier-code).
+More questionnaire templates: [supplier self-assessment questionnaire (SAQ) (Chinese)](/zh/templates/saq) and [Supplier Code of Conduct template (Chinese)](/zh/templates/supplier-code).
 
 ### 9.6 Factory self-check
 - [ ] There is a list of third parties that can access the factory's systems or data, with risk ratings.
@@ -887,7 +887,7 @@ More questionnaire templates: [/zh/templates/saq (Chinese)](/zh/templates/saq) a
 
 ### 10.1 What is required
 
-Buyers usually want to know: does the factory follow the data laws of its country, is employee personal information protected, and can the factory exchange order and staff data with the buyer safely. ISO 27001 and ISO/IEC 27701 (privacy information management) can serve as management system references. Social compliance audits (see [/en/csr-guide](/en/csr-guide)) also check employee files, CCTV and the use of biometric information.
+Buyers usually want to know: does the factory follow the data laws of its country, is employee personal information protected, and can the factory exchange order and staff data with the buyer safely. ISO 27001 and ISO/IEC 27701 (privacy information management) can serve as management system references. Social compliance audits (see the [Social Compliance Audit Guide](/en/csr-guide)) also check employee files, CCTV and the use of biometric information.
 
 ### 10.2 What Chinese law says
 
@@ -966,7 +966,7 @@ Exempt from filing does not mean no duties. When you provide personal informatio
 - Workers: "When you joined, did anyone tell you the company would collect your fingerprint? Can you clock in if you do not agree?"
 - Sales staff: "Have you ever sent employee lists or ID information to overseas customers? How did you send it?"
 
-For more interview questions see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions).
+For more interview questions see the [interview question bank (Chinese)](/zh/templates/interview-questions).
 
 ### 10.4 Red flags
 - Compulsory face/fingerprint attendance with no alternative or separate consent.
@@ -1082,7 +1082,7 @@ Simply exporting goods to European buyers (companies) and exchanging only busine
 - [ ] There is a process for foreign law enforcement/judicial requests (report to legal first).
 - [ ] There is an ISO 27001 certificate, MLPS assessment report or third-party audit report that buyers can use instead of an on-site audit.
 
-For related templates see [/zh/templates/policies (Chinese)](/zh/templates/policies) and [/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist); for terms see [/en/glossary](/en/glossary).
+For related templates see the [policy templates (Chinese)](/zh/templates/policies) and [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist); for terms see the [glossary](/en/glossary).
 
 ---
 
@@ -1185,7 +1185,7 @@ Other key documents (sampling period usually the past 3–12 months):
 | Data compliance | Employee personal information notices and consent records; data classification inventory; proof of cross-border transfer route (standard contract filing, security assessment or basis for exemption); data processing terms signed with overseas parties; breach emergency plan |
 
 ::: tip
-For the full tick-box checklist see [/zh/templates/audit-checklist (Chinese)](/zh/templates/audit-checklist).
+For the full tick-box checklist see the [pre-audit document checklist (Chinese)](/zh/templates/audit-checklist).
 :::
 
 ### 12.6 Interviews
@@ -1202,7 +1202,7 @@ For the full tick-box checklist see [/zh/templates/audit-checklist (Chinese)](/z
 | Ordinary staff | What do you do with a suspicious email? What did the last training cover? | Can they name the reporting channel |
 | HR | What does the background check cover? Who do you notify on an employee's last day? | Does the leaving process notify IT and security |
 
-For more questions see [/zh/templates/interview-questions (Chinese)](/zh/templates/interview-questions).
+For more questions see the [interview question bank (Chinese)](/zh/templates/interview-questions).
 
 ### 12.7 Report and rating
 
@@ -1251,10 +1251,10 @@ This section lists only changes that will alter what factories actually do in th
 |-|-|-|
 | C-TPAT 2020 MSC fully in force | The 2020 revision added requirements on security vision and responsibility, cybersecurity, agricultural security (pest contamination), risk assessment and training, and separates "must" from "should" | Audit checklists already cover cybersecurity and management responsibility. Self-check against the official Chinese-language MSC; stop using the old six-category checklist |
 | Cybersecurity is now always checked | Validations check password policy, access control, network monitoring and incident response | At minimum: one account per person, accounts disabled on the day a person leaves, multi-factor authentication on core systems, backups with restore tests, a written incident response procedure |
-| Forced labour enforcement (UFLPA) | CBP detains imports linked to Xinjiang supply chains by default; C-TPAT members are not exempt | Buyers will ask for raw material traceability documents. Keep purchase records down to raw material level. See [/en/dd-guide](/en/dd-guide) |
+| Forced labour enforcement (UFLPA) | CBP detains imports linked to Xinjiang supply chains by default; C-TPAT members are not exempt | Buyers will ask for raw material traceability documents. Keep purchase records down to raw material level. See the [Due Diligence Practical Guide](/en/dd-guide) |
 | 3PL pilot (from December 2025) | Third-party logistics companies can apply to join C-TPAT | Buyers will assess forwarders, warehouses and carriers in more detail; the factory must be able to show its business partner assessment records |
 | Digital traceability | CBP best practices mention digital tracking tools | Record seal numbers, container numbers, loading times and photos electronically, so buyers can check them easily |
-| More connected devices in factories | Networked cameras, access control, sensors and remote maintenance devices are all entry points; default passwords are a common way in | Keep a list of connected devices; change default passwords before deployment; separate the production network from the office network; isolate old devices that cannot be updated. See [/zh/cases/security/target-hvac](/zh/cases/security/target-hvac) (Chinese) |
+| More connected devices in factories | Networked cameras, access control, sensors and remote maintenance devices are all entry points; default passwords are a common way in | Keep a list of connected devices; change default passwords before deployment; separate the production network from the office network; isolate old devices that cannot be updated. See the [Target data breach case (Chinese)](/zh/cases/security/target-hvac) |
 | AI-related risks | Staff upload customer data and drawings to foreign AI tools; AI quality inspection systems can be misled; products with AI functions exported to the EU must comply with the EU AI Act | Write rules for AI use (which data must not be entered into external AI); treat uploads to foreign AI services as cross-border data transfer and assess them under those rules; companies exporting products with AI functions should confirm which risk category applies |
 | EU Cyber Resilience Act (CRA) | Sets security requirements for connected products sold in the EU, applied in stages (exact dates to verify) | Factories exporting connected products should prepare a vulnerability handling process and a software bill of materials (SBOM) |
 
@@ -1317,7 +1317,7 @@ Post-quantum cryptography: most manufacturers do not need to act yet. Just follo
 | Several people share one account and password | Actions cannot be traced to a person | Require one account per person; check access review records |
 | No multi-factor authentication on core systems or remote access | One stolen password is enough to get in | Rate as high risk; require it by a deadline |
 | IT says "we have never had a security incident" | Usually means no monitoring, not no incidents | Check logs, antivirus alerts and incident records |
-| Antivirus out of date; systems not patched for a long time | Exposed to ransomware | Check the patch and antivirus consoles; see [/zh/cases/security/notpetya](/zh/cases/security/notpetya) (Chinese) |
+| Antivirus out of date; systems not patched for a long time | Exposed to ransomware | Check the patch and antivirus consoles; see the [NotPetya case (Chinese)](/zh/cases/security/notpetya) |
 | Production and office networks not separated; devices still use factory default passwords | One infection can stop production | Draw the real network topology; require separation and password changes |
 | Backups on the same network as production systems; restore never tested | Recovery may be impossible after ransomware | Require offline or isolated backups and a restore drill |
 | Worker or customer personal information sent to foreign buyers or the parent company, but no one can name the compliance route | Breach of cross-border data transfer rules | Check standard contract filing, security assessment or the exemption relied on |
@@ -1382,7 +1382,7 @@ Filter by your role. Ticks are saved only in this browser.
 - US National Vulnerability Database (NVD): <https://nvd.nist.gov>
 - ISO 28000 / ISO 27001: <https://www.iso.org> (paid; the equivalent national standard GB/T 22080 can be read on the national standards full-text public system)
 
-For terms and abbreviations, see [/en/glossary](/en/glossary).
+For terms and abbreviations, see the [glossary](/en/glossary).
 
 ---
 
