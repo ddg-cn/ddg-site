@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Smart Audit Checklist</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f5fa8">
+<meta name="robots" content="noindex, nofollow">
+<script>/* relative paths need the folder URL to end in / */ if (!/(\/|\.html)$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash)</script>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#1c2733;--mute:#5d6b79;--line:#d8e1ec;--brand:#1f5fa8;--brand-soft:#eaf2fb;--rec:#c62828;--ok:#2e7d4f;--warn:#b26a00}
+:root[data-theme="dark"]{--bg:#0f1722;--card:#16212f;--ink:#e3e9f0;--mute:#9aa8b6;--line:#2a3a4d;--brand:#6ea8ff;--brand-soft:#1d3050;--rec:#ff6b6b;--ok:#5fd08f;--warn:#ffb74d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--card:#16212f;--ink:#e3e9f0;--mute:#9aa8b6;--line:#2a3a4d;--brand:#6ea8ff;--brand-soft:#1d3050;--rec:#ff6b6b;--ok:#5fd08f;--warn:#ffb74d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0;flex:1;min-width:140px}
+select,input,textarea,button{font:inherit;color:inherit}
+select,input[type=text],textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 9px;width:100%}
+textarea{min-height:84px;resize:vertical}
+button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 12px;cursor:pointer}
+button.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+nav{display:flex;gap:4px;padding:8px 16px;overflow-x:auto;background:var(--bg);position:sticky;top:53px;z-index:4}
+nav button{border-radius:999px;white-space:nowrap}
+nav button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+main{max-width:860px;margin:0 auto;padding:8px 16px 120px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1;min-width:120px}
+.mute{color:var(--mute);font-size:13px}
+.status{font-size:13px;color:var(--mute);padding:6px 16px}
+#mic{width:96px;height:96px;border-radius:50%;border:none;background:var(--rec);color:#fff;font-size:15px;font-weight:600;display:block;margin:8px auto;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#mic.on{animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(198,40,40,.5)}100%{box-shadow:0 0 0 22px rgba(198,40,40,0)}}
+.f{border:1px solid var(--line);border-left:5px solid var(--mute);border-radius:10px;padding:10px 12px;margin:10px 0;background:var(--card)}
+.f.Priority{border-left-color:#c62828}.f.Major{border-left-color:#e07b00}.f.Minor{border-left-color:#c9a227}.f.Risk{border-left-color:#5b8def}.f.OFI{border-left-color:#2e9e6b}
+.f.unplaced{border-style:dashed}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:3px 4px 0 0;font-size:13px;cursor:pointer;background:var(--card)}
+.chip.sel{background:var(--brand-soft);border-color:var(--brand);font-weight:600}
+.conf{font-size:11px;color:var(--mute);margin-left:4px}
+.ph{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.ph img{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+details.sec>summary{font-weight:700;font-size:16px;padding:8px 0;cursor:pointer}
+details.crit{margin-left:6px}details.crit>summary{font-weight:600;padding:5px 0;cursor:pointer}
+.item{border-top:1px solid var(--line);padding:8px 4px 8px 14px}
+.item .t{font-weight:600}.badge{background:var(--rec);color:#fff;border-radius:999px;padding:0 7px;font-size:12px;margin-left:6px}
+.warn{color:var(--warn);font-size:13px}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.prog>div{height:100%;background:var(--brand);width:0}
+.hide{display:none!important}
+.labels{display:flex;gap:4px;flex-wrap:wrap;margin:4px 0 6px}
+.labels button{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-soft);border-color:transparent}
+.pv{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;display:flex;gap:8px;align-items:flex-start}
+.pv.off{opacity:.55}.pv.off textarea{text-decoration:line-through}
+.pv>input[type=checkbox]{width:20px;height:20px;margin-top:6px;flex:0 0 auto}
+.pv .body{flex:1;min-width:0}.pv textarea{min-height:44px}
+.tag{display:inline-block;font-size:11px;border-radius:4px;padding:0 6px;margin-right:4px;background:var(--brand-soft);color:var(--ink)}
+.tag.w{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+.chip.out{border-style:dashed}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎙️ <span data-i18n="title">Smart audit checklist</span></h1>
+  <select id="auditSel" style="max-width:240px"></select>
+  <select id="uiLang" style="width:auto"><option value="en">EN</option><option value="zh">中文</option></select>
+</header>
+<nav id="tabs">
+  <button data-tab="rec" class="on" data-i18n="tRec">Record</button>
+  <button data-tab="list" data-i18n="tList">Checklist</button>
+  <button data-tab="review" data-i18n="tReview">To review</button>
+  <button data-tab="report" data-i18n="tReport">Report</button>
+</nav>
+<div class="status" id="status"></div>
+<div class="status hide" id="progWrap"><div class="prog"><div id="prog"></div></div></div>
+
+<main>
+<!-- RECORD -->
+<section id="tab-rec">
+  <div class="card">
+    <div class="row">
+      <label><span class="mute" data-i18n="area">Current area</span><input type="text" id="area" placeholder="e.g. Sewing workshop 2F / 二楼车缝车间"></label>
+      <label style="max-width:150px"><span class="mute" data-i18n="speechLang">Speech language</span>
+        <select id="asrLang"><option value="auto">Auto</option><option value="chinese">中文</option><option value="english">English</option></select></label>
+      <label style="max-width:150px"><span class="mute" data-i18n="model">Speech model</span>
+        <select id="asrSize"><option value="base">Base (fast)</option><option value="small">Small (accurate)</option></select></label>
+    </div>
+    <button id="mic" data-i18n="tap">Tap to talk</button>
+    <p class="mute" style="text-align:center;margin:0" data-i18n="micHint">Speak one or more findings. Tap again to stop.</p>
+  </div>
+  <div class="card">
+    <div class="row">
+      <label><span class="mute" data-i18n="topic">Topic for this text (optional)</span><input type="text" id="topic" list="topicList" placeholder="e.g. Wages / 工资 / A4"></label>
+      <label style="max-width:190px"><span class="mute" data-i18n="source">Source</span>
+        <select id="source"><option value="auto" data-i18n="srcAuto">Detect</option><option value="observation" data-i18n="srcObs">Site observation</option><option value="interview" data-i18n="srcInt">Interview</option><option value="document" data-i18n="srcDoc">Document review</option><option value="online" data-i18n="srcOnl">Online review</option></select></label>
+    </div>
+    <label class="mute" data-i18n="noteLbl" style="display:block;margin-top:8px">Finding text (edit if needed, or type)</label>
+    <div id="quickLabels" class="labels"></div>
+    <textarea id="note" placeholder="二楼车缝车间安全出口被纸箱堵住。Two extinguishers past inspection date.&#10;&#10;You can also paste a whole interview, your notes, or reviews copied from the internet.&#10;Labels at the start of a line tell the tool the topic:  工资：…   #wages …   【消防】…   A3: …"></textarea>
+    <div class="row" style="margin-top:8px">
+      <label class="chip" style="flex:0 0 auto">📷 <span data-i18n="photo">Add photo</span><input type="file" id="photo" accept="image/*" capture="environment" multiple hidden></label>
+      <span id="photoCount" class="mute"></span>
+      <button class="pri" id="placeBtn" style="flex:0 0 auto" data-i18n="place">Place on checklist</button>
+    </div>
+    <div class="ph" id="pendingPh"></div>
+  </div>
+  <div class="card hide" id="preview">
+    <div class="row" style="align-items:flex-end">
+      <div style="flex:3"><b id="pvTitle"></b><div class="mute" id="pvSub"></div></div>
+      <label style="max-width:190px"><span class="mute" data-i18n="source">Source</span>
+        <select id="pvSource"><option value="observation" data-i18n="srcObs">Site observation</option><option value="interview" data-i18n="srcInt">Interview</option><option value="document" data-i18n="srcDoc">Document review</option><option value="online" data-i18n="srcOnl">Online review</option></select></label>
+    </div>
+    <div id="pvRows"></div>
+    <div class="row" style="margin-top:8px;justify-content:flex-end">
+      <button id="pvCancel" style="flex:0 0 auto" data-i18n="cancel">Cancel</button>
+      <button class="pri" id="pvSave" style="flex:0 0 auto"></button>
+    </div>
+  </div>
+  <div id="recent"></div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="tab-list" class="hide">
+  <div class="card row">
+    <input type="text" id="search" placeholder="Search items… / 搜索条款…">
+    <label style="flex:0 0 auto" class="mute"><input type="checkbox" id="onlyF"> <span data-i18n="onlyF">Only items with findings</span></label>
+  </div>
+  <div id="tree"></div>
+</section>
+
+<!-- REVIEW -->
+<section id="tab-review" class="hide">
+  <p class="mute" data-i18n="reviewHint">Findings the tool was not sure about. Pick the right item, or search for it.</p>
+  <div id="reviewList"></div>
+</section>
+
+<!-- REPORT -->
+<section id="tab-report" class="hide">
+  <div class="card">
+    <div class="row"><label><span class="mute" data-i18n="facility">Facility</span><input type="text" id="aFacility"></label>
+      <label><span class="mute" data-i18n="dates">Audit dates</span><input type="text" id="aDates"></label></div>
+    <div class="row"><label><span class="mute" data-i18n="address">Address</span><input type="text" id="aAddress"></label>
+      <label><span class="mute" data-i18n="auditors">Auditor(s)</span><input type="text" id="aAuditors"></label></div>
+    <label><span class="mute" data-i18n="summary">Overall summary (optional)</span><textarea id="aSummary"></textarea></label>
+  </div>
+  <div class="card row">
+    <select id="repLang" style="max-width:140px"><option value="en">English report</option><option value="zh">中文报告</option></select>
+    <button class="pri" id="repBtn" data-i18n="openRep">Open report</button>
+    <button id="csvBtn">CSV</button>
+    <button id="bakBtn" data-i18n="backup">Backup (JSON)</button>
+  </div>
+  <div class="card row">
+    <button id="newAudit" data-i18n="newAudit">New audit</button>
+    <label class="chip" style="flex:0 0 auto"><span data-i18n="restore">Restore backup</span><input type="file" id="restore" accept="application/json" hidden></label>
+    <button id="delAudit" style="color:var(--rec)" data-i18n="delAudit">Delete this audit</button>
+  </div>
+  <p class="mute" data-i18n="privacy">Everything — audio, text and photos — stays in this browser on this device. Models are downloaded once and then run offline. Back up before clearing browser data.</p>
+</section>
+</main>
+
+<datalist id="itemList"></datalist>
+<datalist id="topicList"></datalist>
+<script type="module" src="js/app.js?v=4"></script>
+</body>
+</html>

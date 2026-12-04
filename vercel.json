@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/:p(SmartChecklist|smartchecklist|smart-checklist)",
+      "destination": "/SmartChecklist/",
+      "permanent": false
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -128,6 +133,15 @@
     },
     {
       "source": "/en/tools(.html)?",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/SmartChecklist/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
