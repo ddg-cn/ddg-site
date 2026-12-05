@@ -1,6 +1,8 @@
 """
-SLCP Verifier Tool - Quality Checker
-====================================
+SLCP Facility / Verifier Tool - Quality Checker
+===============================================
+Role "V" (default) checks a filled Verifier Tool; role "F" (fa_quality_checker.py) checks a filled Facility Tool
+or the platform's self-assessment .xlsm (same layout), using the facility answers only.
 
 Reads a filled offline SLCP Verifier Tool (.xlsm, version 1.7 or later) and checks the verifier's inputs:
   Verification Selection (col Y), Corrected Response (col AB), Verification Data (col AH),
@@ -37,7 +39,7 @@ try:
 except ImportError:  # pragma: no cover
     sys.exit("openpyxl is required:  py -m pip install openpyxl")
 
-CHECKER_VERSION = "1.3 (2026-11-12)"
+CHECKER_VERSION = "1.4 (2026-12-02)"
 PUBLIC_BUILD = True    # build_public.py sets True: only tool versions released to the public are accepted
 
 # --------------------------------------------------------------------------------------
@@ -55,7 +57,7 @@ REST_DAYS_WITH_LONG_HOURS = 2  # ... cannot come with this many (or more) weekly
 REST_DAYS_UNLIKELY_ILLEGAL = 2  # rest days ABOVE this make "not in line with legal" unlikely
 INTERNATIONAL_MIN_AGE = 14     # youngest worker below this => under legal minimum age must be Yes
 SUPERVISOR_SHARE_MAX = 0.5     # supervisors above 50 % of workers is implausible
-# Thresholds calibrated on 1,000 anonymised platform VRFs (v1.4-1.7.1, 2026-10): each fires on < 7 % of reports
+# Thresholds are set conservatively, so genuine reports rarely trigger them
 TAKEHOME_MIN_SHARE = 0.8       # take-home pay below 80 % of basic wage (below 100 % is common: deductions)
 LEAD_TIME_MAX_WEEKS = 52       # lead time above a year in weeks - days entered?
 MIN_M2_PER_WORKER = 2          # built area per worker below this - wrong unit?
@@ -106,7 +108,7 @@ RULES = OrderedDict([
     ("DATA-05", ("Data Type", "Date must be a valid YYYY-MM-DD date and not in the future", "Error")),
     ("DATA-06", ("Data Type", "Answer is not one of the question's options", "Error")),
     ("DATA-07", ("Data Type", "Checkbox value must be 'X' or blank", "Error")),
-    ("DATA-08", ("Data Type", "Percentage between 0 and 1 - entered as a fraction?", "Warning")),
+    ("DATA-08", ("Data Type", "Percentage typed as 0-100 into a percentage cell (the tool stores 12 % as 0.12)?", "Warning")),
     ("DATA-09", ("Data Type", "Date question that requires an answer is blank [SLCP #11]", "Error")),
     # 4 Legal flag
     ("LEGAL-01", ("Legal Flag", "Non-Compliance 'X' requires a Legal Reference (not blank / N/A) [SLCP #5]", "Error")),
@@ -158,6 +160,21 @@ RULES = OrderedDict([
     ("SYNC-01", ("Other", "Main Survey Actual is out of sync with the Data Collection Tool sheet", "Warning")),
     ("INFO-01", ("Other", "Rule could not run on this template (question not found)", "Info")),
 ])
+
+
+# Rules that only make sense for a verifier (role "V"). Facility checks (role "F") skip them.
+V_ONLY_PREFIX = ("LANG-", "SEL-", "LEGAL-", "ADV-")
+V_ONLY = {"SPEC-18", "SPEC-21", "REL-02"}
+F_ONLY = set()          # filled by add-on layers
+EXTRA_LAYERS = []       # add-on rule layers (qc_layers.py): functions taking the Checker
+REPORT_HOOKS = []       # add-on report sheets: functions taking (Checker, Workbook)
+ROLE_NAME = {"V": "Verifier", "F": "Facility"}
+
+
+def rule_applies(rule, role):
+    if role == "F":
+        return not (rule.startswith(V_ONLY_PREFIX) or rule in V_ONLY)
+    return rule not in F_ONLY
 
 
 # --------------------------------------------------------------------------------------
@@ -217,6 +234,15 @@ def to_num(v):
     if NUM_RE.match(t):
         return float(t)
     return None
+
+
+def pct100(v):
+    """Percentage on a 0-100 scale. Tool percentage cells store fractions (Excel % format: 0.12 = 12 %, 1 = 100 %);
+    values above 1 are taken as already 0-100."""
+    n = to_num(v)
+    if n is None:
+        return None
+    return n * 100 if 0 <= n <= 1 else n
 
 
 def to_date(v):
@@ -359,8 +385,9 @@ class UnsupportedTool(Exception):
 
 
 class Checker:
-    def __init__(self, path):
+    def __init__(self, path, role="auto"):
         self.path = path
+        self.role = role  # "V", "F" or "auto" (decided from the file in load())
         self.issues = []
         self.skipped = []
         self.load()
@@ -373,6 +400,9 @@ class Checker:
         wb = openpyxl.load_workbook(tmp, read_only=True, data_only=True)
         try:
             self.dct_sheet = self._find_dct(wb)
+            self.role_auto = self.role not in ("F", "V")
+            if self.role_auto:
+                self.role = self._detect_role(wb[self.dct_sheet])
             self._load_msa(wb)
             self._adapt_version()
             self._load_options(wb)
@@ -381,6 +411,8 @@ class Checker:
         finally:
             wb.close()
             shutil.rmtree(tmpdir, ignore_errors=True)
+        if self.role_auto and self.role == "F" and any(not blank(it.sel) or not blank(it.exp) or not blank(it.cor) for it in self.items):
+            self.role = "V"  # verifier inputs present even though the column header is missing
         self.by_key = OrderedDict((it.key, it) for it in self.items)
         self.ms_groups = defaultdict(list)
         for it in self.items:
@@ -393,10 +425,19 @@ class Checker:
         self._rel_cache = {}
 
     @staticmethod
+    def _detect_role(ws):
+        """Verifier Tool = the DCT sheet has a 'Verification Selection' column header (col Y); a Facility Tool has none."""
+        y = col_idx(DCT_COLS["sel"]) - 1
+        for row in ws.iter_rows(min_row=1, max_row=DCT_FIRST_ROW - 1, max_col=y + 1, values_only=True):
+            if len(row) > y and row[y] and "verification selection" in norm(row[y]):
+                return "V"
+        return "F"
+
+    @staticmethod
     def _find_dct(wb):
         names = [n for n in wb.sheetnames if n == DCT_SHEET or n.startswith(DCT_SHEET + " ")]
         if not names:
-            sys.exit(f"Sheet '{DCT_SHEET}' not found - is this an SLCP Verifier Tool (1.7 or later)?")
+            sys.exit(f"Sheet '{DCT_SHEET}' not found - is this an SLCP Facility or Verifier Tool (1.7 or later)?")
         return names[0]
 
     def _adapt_version(self):
@@ -404,7 +445,7 @@ class Checker:
         The rules use 'MS Checklist Option' / 'checkbox' for them, so translate."""
         if any(m["dtype"] == "checkbox" for m in self.msa.values()):
             if PUBLIC_BUILD:
-                raise UnsupportedTool("This tool version is not supported yet - the checker currently supports SLCP Verifier Tool 1.7.x.")
+                raise UnsupportedTool("This tool version is not supported yet - the checker currently supports SLCP Facility and Verifier Tool 1.7.x.")
             return
         self.tool_family = "1.7"
         for m in self.msa.values():
@@ -413,7 +454,7 @@ class Checker:
 
     def _load_msa(self, wb):
         if MSA_SHEET not in wb.sheetnames:
-            sys.exit(f"Sheet '{MSA_SHEET}' not found - is this an SLCP Verifier Tool (1.7 or later)?")
+            sys.exit(f"Sheet '{MSA_SHEET}' not found - is this an SLCP Facility or Verifier Tool (1.7 or later)?")
         ws = wb[MSA_SHEET]
         ws.reset_dimensions()
         rows = ws.iter_rows(values_only=True)
@@ -503,6 +544,9 @@ class Checker:
             return None
         if it.key in self._eff_cache:
             return self._eff_cache[it.key]
+        if self.role == "F":  # facility check: the facility's own answer is the answer
+            self._eff_cache[it.key] = it.fac
+            return it.fac
         sel = self.selnorm(it)
         if sel.startswith("no longer applicable"):
             v = None
@@ -630,22 +674,31 @@ class Checker:
 
     # ---------------- issue helper ----------------
     def add(self, rule, it, msg, severity=None, field=""):
+        if not rule_applies(rule, self.role):
+            return
+        if self.role == "F" and it is not None and (it.key.startswith("vd-") or norm(it.vtype) == "verification only"):
+            return  # verifier-only rows are empty in a facility tool
         self.issues.append(Issue(rule, it, msg, severity, field))
 
     # ==================================================================================
     # Rules
     # ==================================================================================
     def run(self):
-        self.rules_language()
-        self.rules_selection()
+        if self.role == "V":
+            self.rules_language()
+            self.rules_selection()
         self.rules_datatype()
-        self.rules_legal()
+        if self.role == "V":
+            self.rules_legal()
         self.rules_specific()
         self.rules_relevance()
         self.rules_logic()
         self.rules_plausibility()
-        self.rules_advisory()
+        if self.role == "V":
+            self.rules_advisory()
         self.rules_sync()
+        for layer in EXTRA_LAYERS:
+            layer(self)
         return self.issues
 
     # ---------- SLCP platform advisory checks (#29-#33) ----------
@@ -757,7 +810,7 @@ class Checker:
                 if not fac_b:
                     self.add("SEL-05", it, f"Facility Response = '{short(it.fac, 60)}' although the question was not visible to the facility.",
                              field="Facility Response (S)")
-                # an unticked checklist option is a valid verifier answer (38 % of such options in real VRFs)
+                # an unticked checklist option is a valid verifier answer
                 if cor_b and not is_cb and "Corrected Response" in (allowed_cols or {"Corrected Response"}):
                     self.add("SEL-06", it, "No Corrected Response - the verifier normally provides the answer the facility could not.",
                              field="Corrected Response (AB)")
@@ -865,9 +918,9 @@ class Checker:
                         self.add("DATA-03", it, f"'{short(v, 40)}' is not a percentage number.", field=field)
                     elif n < 0 or n > 100:
                         self.add("DATA-03", it, f"{s(v)} is outside 0-100 %.", field=field)
-                    elif 0 < n < 1:
-                        self.add("DATA-08", it, f"{s(v)} - percentages are entered as 0-100 (e.g. 12 for 12 %). Is {s(v)} % intended?",
-                                 field=field)
+                    elif 1 < n <= 100:
+                        self.add("DATA-08", it, f"Stored value {s(v)}: percentage cells hold fractions (0.12 = 12 %, 1 = 100 %), so this "
+                                 f"reads as {n * 100:,.0f} %. Re-type it as {s(v)}% in the cell.", field=field)
                 elif dtp in ("numeric-latitude", "numeric-longitude"):
                     lim = 90 if dtp.endswith("latitude") else 180
                     if n is None:
@@ -1275,7 +1328,7 @@ class Checker:
                 if p is not None and w is not None and p > w:
                     self.add("REL-04", I(part), f"{label}: {s(p)} > {s(w)}.")
         if self.has("vd-veri-34") and self.has("vd-veri-33") and self.has("vd-veri-32"):
-            p, a, b = self.effn("vd-veri-34"), self.effn("vd-veri-33"), self.effn("vd-veri-32")
+            p, a, b = pct100(self.eff("vd-veri-34")), self.effn("vd-veri-33"), self.effn("vd-veri-32")
             if p is not None and a is not None and b:
                 exp_p = a / b * 100
                 if abs(exp_p - p) > 5:
@@ -1478,7 +1531,7 @@ class Checker:
             if su > total and um:
                 self.add("REL-05", self.item(um[0]), f"Union members across unions = {s(su)} > total workers {s(total)} "
                          "(possible only with dual membership).")
-            pct = self.effn("foa-cb-2--3") if self.has("foa-cb-2--3") else None
+            pct = pct100(self.eff("foa-cb-2--3")) if self.has("foa-cb-2--3") else None
             if pct is not None and su and total and self.relevant(self.item("foa-cb-2--3")):
                 calc = su / total * 100
                 if abs(calc - pct) > 15:
@@ -1525,9 +1578,9 @@ class Checker:
                 self.add("REL-04", self.item("wi-gri-9"), f"Grievances by female ({s(fv)}) + male ({s(mv)}) workers > {s(tot)} uses.")
         # pay-method percentages
         pm = [k for k in ("wb-15-1f", "wb-15-2f", "wb-15-3f", "wb-15-4f", "wb-15-5f", "wb-wag-45") if self.has(k) and self.relevant(self.item(k))]
-        vals = [self.effn(k) for k in pm]
+        vals = [pct100(self.eff(k)) for k in pm]
         if pm and all(v is not None for v in vals) and sum(vals) < 99:
-            self.add("REL-05", self.item(pm[0]), f"Payment-method percentages add up to {s(sum(vals))} % (< 100 %).")
+            self.add("REL-05", self.item(pm[0]), f"Payment-method percentages add up to {sum(vals):.0f} % (< 100 %).")
         # take-home pay >= basic wage
         for basic, take in (("wb-wage-41", "wb-wage-47"), ("wb-wage-42", "wb-wage-48")):
             if self.has(basic) and self.has(take):
@@ -1537,7 +1590,7 @@ class Checker:
                              f"average basic wage {s(b)}.")
         # percentages of a language should not exceed 100 combined? (not enforced - people speak several languages)
 
-    # ---------- 6c. plausibility (thresholds calibrated on real VRFs) ----------
+    # ---------- 6c. plausibility ----------
     def val(self, key):
         """Effective numeric answer of a relevant question, else None."""
         it = self.item(key)
@@ -1617,7 +1670,7 @@ def write_report(chk, out_path):
     for x in issues:
         tot[x.severity] += 1
 
-    ws["A1"] = "SLCP Verifier Tool - Quality Check Report"
+    ws["A1"] = f"SLCP {ROLE_NAME[chk.role]} Tool - Quality Check Report"
     ws["A1"].font = Font(bold=True, size=14)
     info = [("Tool file", os.path.basename(chk.path)), ("Checked on", dt.datetime.now().strftime("%Y-%m-%d %H:%M")),
             ("Checker version", CHECKER_VERSION), ("Step selected", f"Step {chk.step}"),
@@ -1637,6 +1690,8 @@ def write_report(chk, out_path):
         c.font, c.fill = hdr_font, hdr_fill
     r = r0 + 1
     for rid, (cat, title, _) in RULES.items():
+        if not rule_applies(rid, chk.role):
+            continue
         ws.cell(r, 1, rid)
         ws.cell(r, 2, cat)
         ws.cell(r, 3, title).alignment = wrap
@@ -1663,6 +1718,8 @@ def write_report(chk, out_path):
             "Question", "Facility Response (S)", "Verification Selection (Y)", "Corrected Response (AB)",
             "Verification Data (AH)", "Non-Compliance (AN)", "Legal Reference (AP)"]
     widths = [5, 9, 9, 15, 18, 13, 14, 8, 20, 70, 50, 28, 26, 26, 34, 8, 26]
+    if chk.role == "F":
+        cols, widths = cols[:12], widths[:12]
     for j, h in enumerate(cols, 1):
         c = wi.cell(1, j, h)
         c.font, c.fill, c.alignment = hdr_font, hdr_fill, Alignment(wrap_text=True, vertical="center")
@@ -1673,7 +1730,7 @@ def write_report(chk, out_path):
     for i, x in enumerate(issues, 2):
         it = x.item
         vals = [i - 1, x.severity, x.rule, RULES[x.rule][0], it.section, it.num, it.key, it.row, x.field, x.msg,
-                short(it.text, 300), short(it.fac, 300), s(it.sel), short(it.cor, 300), short(it.exp, 300), s(it.nc), short(it.lr, 300)]
+                short(it.text, 300), short(it.fac, 300), s(it.sel), short(it.cor, 300), short(it.exp, 300), s(it.nc), short(it.lr, 300)][:len(cols)]
         for j, v in enumerate(vals, 1):
             c = wi.cell(i, j, v)
             c.alignment = wrap
@@ -1689,31 +1746,426 @@ def write_report(chk, out_path):
     for j, h in enumerate(["Rule ID", "Category", "Check", "Default severity"], 1):
         c = wr.cell(1, j, h)
         c.font, c.fill = hdr_font, hdr_fill
-    for i, (rid, (cat, title, sev)) in enumerate(RULES.items(), 2):
+    for i, (rid, (cat, title, sev)) in enumerate([kv for kv in RULES.items() if rule_applies(kv[0], chk.role)], 2):
         for j, v in enumerate((rid, cat, title, sev), 1):
             wr.cell(i, j, v).alignment = wrap
     for col, w in zip("ABCD", (10, 22, 100, 16)):
         wr.column_dimensions[col].width = w
+    for hook in REPORT_HOOKS:
+        hook(chk, wb)
     wb.save(out_path)
 
 
-def main():
-    ap = argparse.ArgumentParser(description="SLCP Verifier Tool quality checker")
-    ap.add_argument("tool", help="filled Verifier Tool .xlsm")
+_QC_LAYERS_SRC = r'''"""Additional checks for the SLCP Facility / Verifier Tool quality checker (public build).
+
+Data issues    CONS-04 more than 24 hours a day; CONS-05 self/joint-assessment data older than two months (Verification Protocol);
+               CONS-06 verification started before the self/joint-assessment was submitted
+Text quality   TEXT-01..07 contradictions, misspellings, unfinished text, placeholders, vague wording, repeated text, generic evidence
+Missing / weak GAP-01..03 key information left blank; WEAK-01 / WEAK-04 short explanations, many "Not applicable" answers
+Overview sheet readiness, completeness and a self-check score
+"""
+
+import csv
+import datetime as dt
+import os
+import re
+from collections import Counter, OrderedDict, defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# rule id -> (category, title, severity, roles, public)
+NEW_RULES = OrderedDict([
+    # Layer 2: data issues
+    ("CONS-04", ("Data issue", "Hours of operation / shifts do not add up (more than 24 hours a day)", "Warning", "FV", True)),
+    ("CONS-05", ("Data issue", "Self/joint-assessment data older than two months (Verification Protocol; Helpdesk 360012920274)", "Warning", "FV", True)),
+    ("CONS-06", ("Data issue", "Verification started before the self/joint-assessment was submitted", "Warning", "V", True)),
+    # Layer 3: likelihood
+    # Layer 4: text quality
+    ("TEXT-01", ("Text quality", "Explanation contradicts the selection or the answer", "Warning", "FV", True)),
+    ("TEXT-02", ("Text quality", "Possible misspelling", "Info", "FV", True)),
+    ("TEXT-03", ("Text quality", "Text looks unfinished (ends mid-sentence or at the character limit)", "Warning", "FV", True)),
+    ("TEXT-04", ("Text quality", "Placeholder text instead of an answer", "Warning", "F", True)),
+    ("TEXT-05", ("Text quality", "Vague wording where a fact or number is expected", "Info", "FV", True)),
+    ("TEXT-06", ("Text quality", "The same text is repeated on many unrelated questions", "Info", "FV", True)),
+    ("TEXT-07", ("Text quality", "Explanation names a source but no specific evidence (record, document, sample)", "Info", "V", True)),
+    # Layer 5: report level
+    ("GAP-01", ("Missing information", "Key workforce information is blank", "Warning", "FV", True)),
+    ("GAP-02", ("Missing information", "Subcontracting, home work or agency-labour information is blank", "Warning", "FV", True)),
+    ("GAP-03", ("Missing information", "Country-specific question left blank", "Warning", "FV", True)),
+    ("WEAK-01", ("Weak replies", "Many explanations are very short or boilerplate", "Warning", "V", True)),
+    ("WEAK-04", ("Weak replies", "Many answers are 'Not applicable' / 'don't know'", "Info", "F", True)),
+])
+HINT_RULES = set()
+
+# ------------------------------------------------------------------ thresholds
+SA_MAX_DAYS = 61
+REPEAT_MIN = 5
+SHORT_EXPL = 20
+WEAK_SHORT_SHARE = 0.3
+NA_SHARE = 0.15
+
+
+PLACEHOLDER_TEXT = {"n/a", "na", "n.a.", "-", "--", ".", "..", "...", "ok", "okay", "test", "testing", "xxx", "xx", "x", "abc", "asdf",
+                    "as above", "same as above", "see above", "refer above", "same", "nil", "none", "tbd", "tba", "?", "no comment",
+                    "nothing", "yes", "no"}
+VAGUE = re.compile(r"\b(some|sometimes|as needed|as required|usually|normally|generally|approximately|approx\.?|around|roughly|"
+                   r"several|a few|few|many|often|occasionally|maybe|probably|etc\.?|and so on|more or less|almost)\b", re.I)
+UNFINISHED_END = re.compile(r"(\b(and|or|but|with|of|to|the|a|an|for|because|including|such as|which|that|from|by|in|on|at|is|are|was|were)"
+                            r"|[,;:/\-\u2013(&+])\s*$", re.I)
+SPECIFIC_EVIDENCE = re.compile(r"\b(record|register|payroll|pay ?slip|contract|policy|procedure|interview|card|file|log ?book|logbook|"
+                               r"certificate|licen[cs]e|report|minutes|list|roster|attendance|time ?sheet|receipt|invoice|permit|"
+                               r"agreement|training|letter|notice|photo|sample|sampled|reviewed \d|\d+ (workers|files|records|months|weeks))\b|\d", re.I)
+NEG_IN_TEXT = re.compile(r"\b(answer is not accurate|is inaccurate|was inaccurate|answer is incorrect|was incorrect|is wrong|corrected to|"
+                         r"was changed to|has been updated to|did not match|does not match|mismatch|misunderst\w*|"
+                         r"understood (it |the question )?wrong(ly)?|(answered|filled( in)?|selected) by mistake|wrongly (answered|selected|filled)|"
+                         r"did ?n[o']t understand the question)\b", re.I)
+POS_IN_TEXT = re.compile(r"\b(answer is accurate|is accurate|was accurate|confirmed accurate|matches the|consistent with the facility|no discrepancy|verified as correct)\b", re.I)
+NAME_LIKE = re.compile(r"name|address|e-?mail|phone|contact|website|license|licence|registration number|os id|coordinates|latitude|longitude", re.I)
+
+MISSPELL = {w.split(":")[0]: w.split(":")[1] for w in """
+acomodation:accommodation accomodation:accommodation accomodations:accommodations adress:address agreemnet:agreement
+allowence:allowance allowences:allowances anual:annual annualy:annually apprentic:apprentice aproved:approved
+assesment:assessment assessmet:assessment asessment:assessment atendance:attendance attendence:attendance avaiable:available
+availabe:available beacuse:because becuase:because benifit:benefit benifits:benefits buisness:business bussiness:business
+calender:calendar certifcate:certificate certificat:certificate comittee:committee commitee:committee committe:committee
+compensaton:compensation complience:compliance compliace:compliance contarct:contract contruction:construction
+dicrimination:discrimination discrimation:discrimination docuement:document documnet:document documentaion:documentation
+emergancy:emergency emergeny:emergency employe:employee employes:employees enviroment:environment environmnet:environment
+equipement:equipment equiptment:equipment excercise:exercise extinguiser:extinguisher extinguishor:extinguisher
+facilty:facility faciltiy:facility facitlity:facility goverment:government govermnent:government grievence:grievance
+greivance:grievance harrassment:harassment harasment:harassment hazardus:hazardous holliday:holiday hollidays:holidays
+immediatly:immediately independant:independent insurence:insurance intervew:interview interveiw:interview interviwed:interviewed
+lisence:license liscense:license maintainance:maintenance maintenence:maintenance managment:management managemnt:management
+maternaty:maternity maternety:maternity minimun:minimum mininum:minimum neccessary:necessary necesary:necessary occured:occurred
+occurence:occurrence overtme:overtime overtine:overtime paymnet:payment payrol:payroll payrolls:payrolls perfomance:performance
+permenant:permanent permanant:permanent posession:possession prefered:preferred procedue:procedure proceedure:procedure
+protecive:protective provied:provided recieve:receive recieved:received reciept:receipt recomend:recommend refered:referred
+registraton:registration regulaton:regulation relevent:relevant reponsible:responsible resposible:responsible salery:salary
+saftey:safety safty:safety schedual:schedule seperate:separate seperated:separated sucessful:successful suplier:supplier
+temporay:temporary temprary:temporary termiantion:termination therefor:therefore throught:through tranining:training
+trainning:training traning:training untill:until verifed:verified verfied:verified verificaton:verification verifcation:verification
+wokers:workers wokrers:workers workes:workers worke:worker wroker:worker wrokers:workers wich:which writen:written
+""".split()}
+WORD_RE = re.compile(r"[A-Za-z]+")
+
+
+def register(q):
+    """Hook the layers into the checker module q (vt_quality_checker)."""
+    for rid, (cat, title, sev, roles, public) in NEW_RULES.items():
+        q.RULES[rid] = (cat, title, sev)
+        if roles == "V":
+            q.V_ONLY.add(rid)
+        elif roles == "F":
+            q.F_ONLY.add(rid)
+    q.EXTRA_LAYERS.append(lambda chk: run_layers(q, chk))
+    q.REPORT_HOOKS.append(lambda chk, wb: write_overview(q, chk, wb))
+
+
+def internal(q):
+    return False
+
+
+
+# ------------------------------------------------------------------ helpers
+def ok_item(q, chk, it):
+    return it is not None and it.vis != 0 and it.mtype not in ("META", "Header", "MS Header", "Instructions", "CALCULATED") \
+        and chk.relevant(it) and not (chk.role == "F" and (it.key.startswith("vd-") or q.norm(it.vtype) == "verification only"))
+
+
+def first_item(chk, keys=None):
+    for k in keys or []:
+        if k in chk.by_key:
+            return chk.by_key[k]
+    return chk.items[0]
+
+
+
+
+def text_fields(q, chk):
+    """(item, field label, text) for free text the role is responsible for."""
+    out = []
+    for it in chk.items:
+        if not ok_item(q, chk, it):
+            continue
+        if chk.role == "F":
+            if it.dtype == "string" and isinstance(it.fac, str) and it.fac.strip() and not NAME_LIKE.search(str(it.text or "")) \
+                    and q.to_num(it.fac) is None and not it.opt_list:
+                out.append((it, "Facility Response (S)", it.fac))
+        else:
+            if isinstance(it.exp, str) and it.exp.strip():
+                out.append((it, "Verification Data (AH)", it.exp))
+            if it.key.startswith("vd-") and isinstance(it.fac, str) and it.fac.strip() and it.dtype == "string" \
+                    and not NAME_LIKE.search(str(it.text or "")) and not it.opt_list:
+                out.append((it, "Verification Details (S)", it.fac))
+    return out
+
+
+def strip_boiler(t):
+    t = re.sub(r"\breason\s*:", " ", t, flags=re.I)
+    t = re.sub(r"\bsource\s*:", " ", t, flags=re.I)
+    t = re.sub(r"facility walk[\s-]?through|worker interviews?|management interviews?|documentation review", " ", t, flags=re.I)
+    # stock phrases that name no record (common in verification explanations)
+    t = re.sub(r"\b(confirmed|verified|checked|updated) (on[\s-]?site|during (the )?verification)\b|\bmisunderst\w*\b|"
+               r"\bupdated accordingly\b|\bas per (the )?(verification|onsite)\b", " ", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip(" .,;:-")
+
+
+# ------------------------------------------------------------------ layers
+def run_layers(q, chk):
+    chk.likely = []          # rows for the 'Likely to change' sheet
+    layer2(q, chk)
+    layer4(q, chk)
+    layer5(q, chk)
+
+
+def layer2(q, chk):
+    I, has, effn = chk.item, chk.has, chk.effn
+    # CONS-04: hours of operation
+    for k in ("fp-bi-9", "fp-bi-10", "fp-bi-11"):
+        if has(k):
+            t = q.s(chk.eff(k))
+            nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", t)]
+            hrs = re.findall(r"(\d+(?:\.\d+)?)\s*(?:h\b|hrs?\b|hours?\b)", t, re.I)
+            shifts = re.search(r"(\d+)\s*shifts?", t, re.I)
+            bad = None
+            if k == "fp-bi-9" and nums and len(nums) == 1 and nums[0] > 24:
+                bad = f"{q.s(nums[0])} hours of operation per day"
+            elif shifts and hrs and int(shifts.group(1)) * max(float(h) for h in hrs) > 24 and len(hrs) == 1:
+                bad = f"{shifts.group(1)} shifts of {hrs[0]} hours"
+            if bad:
+                chk.add("CONS-04", I(k), f"{bad} is more than 24 hours a day. Check the hours per shift and whether shifts overlap.")
+    # CONS-05: data older than two months
+    if has("fp-bi-22"):
+        sub = q.to_date(chk.eff("fp-bi-22"))
+        if chk.role == "V" and has("vd-e4"):
+            start = q.to_date(chk.eff("vd-e4"))
+            if sub and start and start < sub:
+                chk.add("CONS-06", I("vd-e4"), f"Verification started {start}, before the self/joint-assessment was submitted ({sub}). "
+                        f"Check both dates: verification can only start on submitted data.")
+            if sub and start and (start - sub).days > SA_MAX_DAYS:
+                chk.add("CONS-05", I("fp-bi-22"), f"Self/joint-assessment submitted {sub}, verification started {start} "
+                        f"({(start - sub).days} days later). The Verification Protocol allows verifying data completed in the past two "
+                        f"months; the facility should re-open and update (Helpdesk 360012920274).")
+        elif chk.role == "F" and sub and (dt.date.today() - sub).days > SA_MAX_DAYS:
+            chk.add("CONS-05", I("fp-bi-22"), f"Submission date {sub} is more than two months ago. A verifier can only verify data completed "
+                    f"in the past two months: update the answers (headcounts especially) and the date before verification.", severity="Info")
+
+
+def layer4(q, chk):
+    fields = text_fields(q, chk)
+    for it, fld, t in fields:
+        tt = t.strip()
+        low = tt.lower()
+        # TEXT-04 placeholders (facility; the verifier side has SEL-15)
+        if chk.role == "F" and low.strip(" .") in PLACEHOLDER_TEXT and it.dtype == "string" \
+                and not re.search(r"-FAC-\d+$", q.s(it.num)):   # optional section comments: 'N/A' is a fine answer there
+            chk.add("TEXT-04", it, f"'{tt}' is not an answer. Describe the actual situation, or leave it for the verifier only if the "
+                    f"question does not apply.", field=fld)
+            continue
+        # TEXT-03 unfinished
+        if len(tt) >= 15 and (UNFINISHED_END.search(tt) or tt.endswith("...") or tt.rfind("(") > tt.rfind(")")
+                              or len(tt) >= getattr(q, "EXPLANATION_MAX_CHARS", 6000)):
+            chk.add("TEXT-03", it, f"Ends with '...{tt[-30:]}'. It looks cut off: finish the sentence.", field=fld)
+        # TEXT-02 misspellings
+        bad = sorted({w.lower() for w in WORD_RE.findall(tt) if w.lower() in MISSPELL})
+        if bad:
+            chk.add("TEXT-02", it, "Check spelling: " + ", ".join(f"'{w}' (→ {MISSPELL[w]})" for w in bad[:6]), field=fld)
+        # TEXT-05 vague (only where a fact is expected: explanations of corrections, facility descriptions)
+        v = VAGUE.findall(tt)
+        if v and (chk.role == "F" or chk.is_inaccurate(q.norm(it.sel))):
+            chk.add("TEXT-05", it, f"Vague wording ({', '.join(sorted({x.lower() for x in v})[:4])}). State what was found: numbers, "
+                    f"dates, how many workers/records.", field=fld)
+        # TEXT-01 contradiction between selection and explanation (verifier)
+        if chk.role == "V" and fld.startswith("Verification Data"):
+            sel = q.norm(it.sel)
+            if sel == "accurate" and NEG_IN_TEXT.search(tt) and not re.search(r"\bnot (inaccurate|incorrect|wrong)\b", low):
+                chk.add("TEXT-01", it, f"Selection is 'Accurate' but the explanation says '{NEG_IN_TEXT.search(tt).group(0)}'. "
+                        f"Either the selection or the explanation is wrong.", field=fld)
+            elif chk.is_inaccurate(sel) and POS_IN_TEXT.search(tt):
+                chk.add("TEXT-01", it, f"Selection is '{q.s(it.sel)}' but the explanation says '{POS_IN_TEXT.search(tt).group(0)}'.", field=fld)
+            # TEXT-07 generic evidence
+            if q.REASON_RE.search(tt) and q.SOURCE_RE.search(tt) and not SPECIFIC_EVIDENCE.search(strip_boiler(tt)) \
+                    and len(strip_boiler(tt).split()) < 12:
+                chk.add("TEXT-07", it, "The explanation names a source but no evidence: say which record, document or sample was "
+                        "checked and what it showed.", field=fld)
+        # TEXT-01 facility: 'No'/'0' parent with a describing text that says yes
+    # TEXT-06 copy-paste across unrelated questions
+    groups = defaultdict(list)
+    for it, fld, t in fields:
+        n = re.sub(r"\s+", " ", t.strip().lower())
+        if len(n) >= 15:
+            groups[n].append(it)
+    for n, its in groups.items():
+        blocks = {i.ms_key or i.key for i in its}
+        # parallel questions (same sub-code in every section, e.g. XX-FAC-1, XX-MGMT-7.1) may legitimately share an answer
+        codes = {(q.s(i.num).split("-") + ["", ""])[1] for i in its}
+        if len(blocks) >= REPEAT_MIN and len(codes) >= 3:
+            chk.add("TEXT-06", its[0], f"The same text is used on {len(blocks)} questions ({', '.join(q.s(i.num) for i in its[:5])}...): "
+                    f"'{q.short(n, 60)}'. Explanations should describe what was found for each question.")
+
+
+GAP_WORKFORCE = [("fp-ed-2", "total workers"), ("fp-ed-3", "male workers"), ("fp-wor-5", "permanent workers"), ("fp-wor-7", "temporary workers"),
+                 ("fp-ed-8", "foreign migrant workers"), ("fp-ed-9", "domestic migrant workers"), ("fp-ed-12", "workers under 18"),
+                 ("fp-ed-19", "supervisors")]
+GAP_SUPPLY = [("fp-sub-1", "subcontractors used"), ("fp-sub-2", "number of subcontractors"), ("fp-ed-16", "home workers"),
+              ("fp-wor-9", "agency/contract workers")]
+GAP_COUNTRY = {"bangladesh": [("wb-wag-105", "Workers' Participation and Welfare Funds"), ("wb-wag-106", "use of the WPF/WF")],
+               "indonesia": [("wb-wag-103", "wage structure and scale")], "cambodia": [("wb-wag-102", "piece rate level")]}
+
+
+def layer5(q, chk):
+    def blanks(lst):
+        out = []
+        for k, lab in lst:
+            it = chk.by_key.get(k)
+            if it is not None and ok_item(q, chk, it) and q.blank(chk.eff(it)) and (it.needs == 1 or it.vis == 1):
+                out.append((it, lab))
+        return out
+    b = blanks(GAP_WORKFORCE)
+    if b:
+        chk.add("GAP-01", b[0][0], "Blank: " + ", ".join(f"{lab} ({q.s(i.num)})" for i, lab in b) + ". Buyers and verifiers rely on these "
+                "figures; enter 0 where there are none.")
+    b = blanks(GAP_SUPPLY)
+    if b:
+        chk.add("GAP-02", b[0][0], "Blank: " + ", ".join(f"{lab} ({q.s(i.num)})" for i, lab in b) + ". Supply-chain information is part of "
+                "what buyers look for first.")
+    country = q.norm(chk.eff("fp-bi-7"))
+    b = blanks(GAP_COUNTRY.get(country, []))
+    if b:
+        chk.add("GAP-03", b[0][0], f"{q.s(chk.eff('fp-bi-7'))}: " + ", ".join(f"{lab} ({q.s(i.num)})" for i, lab in b) + " left blank.")
+    if chk.role == "V":
+        ex = [(it, strip_boiler(it.exp)) for it in chk.items if isinstance(it.exp, str) and it.exp.strip() and ok_item(q, chk, it)]
+        if len(ex) >= 20:
+            short_n = sum(1 for _, t in ex if len(t) < SHORT_EXPL)
+            if short_n / len(ex) >= WEAK_SHORT_SHARE:
+                chk.add("WEAK-01", ex[0][0], f"{short_n} of {len(ex)} explanations ({short_n / len(ex):.0%}) have under {SHORT_EXPL} characters "
+                        f"once 'Reason:' and the source are removed. Say what was checked and what it showed.")
+    else:
+        ans = [it for it in chk.items if ok_item(q, chk, it) and not q.blank(it.fac) and it.mtype not in ("MS Checklist Option",)]
+        na = [it for it in ans if q.norm(it.fac) in ("not applicable", "n/a", "na", "unknown", "don't know", "do not know", "not known")]
+        if len(ans) >= 50 and len(na) / len(ans) >= NA_SHARE:
+            chk.add("WEAK-04", na[0], f"{len(na)} of {len(ans)} answers ({len(na) / len(ans):.0%}) are 'Not applicable' or 'unknown'. Check "
+                    f"each really does not apply; verifiers will ask for evidence.")
+
+
+# ------------------------------------------------------------------ rating + overview sheet
+def rating(q, chk):
+    req = [it for it in chk.items if ok_item(q, chk, it) and it.mtype not in ("MS Checklist Option",)
+           and (it.needs == 1 if chk.role == "F" else (bool(it.vtype) and not q.blank(it.fac)))]
+    if chk.role == "F":
+        done = [it for it in req if not q.blank(it.fac)]
+        comp_label = "Required questions answered"
+    else:
+        done = [it for it in req if not q.blank(it.sel)]
+        comp_label = "Facility answers with a verification selection"
+    comp = len(done) / len(req) if req else None
+    defects = [x for x in chk.issues if x.rule not in HINT_RULES]
+    E = sum(x.severity == "Error" for x in defects)
+    W = sum(x.severity == "Warning" for x in defects)
+    I = sum(x.severity == "Info" for x in defects)
+    score = max(0, round(100 - min(50, 4 * E) - min(30, 1 * W) - min(10, 0.5 * I)))
+    grade = "A" if score >= 90 else "B" if score >= 75 else "C" if score >= 60 else "D"
+    ready = "Not ready" if E else ("Review" if W > 10 else "Ready")
+    return dict(comp=comp, comp_n=(len(done), len(req)), comp_label=comp_label, E=E, W=W, I=I, score=score, grade=grade, ready=ready)
+
+
+def write_overview(q, chk, wb):
+    from openpyxl.styles import Alignment, Font, PatternFill
+    rt = rating(q, chk)
+    chk.rating = rt
+    ws = wb.create_sheet("Overview", 0)
+    wrap = Alignment(wrap_text=True, vertical="top")
+    bold = Font(bold=True)
+    hdr = (Font(bold=True, color="FFFFFF"), PatternFill("solid", fgColor="1F3864"))
+    col = {"Ready": "C6EFCE", "Review": "FFE699", "Not ready": "F8CBAD", "A": "C6EFCE", "B": "E2EFDA", "C": "FFE699", "D": "F8CBAD"}
+    ws["A1"] = f"SLCP {q.ROLE_NAME[chk.role]} Tool - Quality check overview"
+    ws["A1"].font = Font(bold=True, size=14)
+    ws["A2"] = (f"{os.path.basename(chk.path)} · checked {dt.datetime.now():%Y-%m-%d %H:%M} · checker {q.CHECKER_VERSION} · "
+                f"{'internal build (with SLCP reference tables)' if internal(q) else 'public build'}")
+    rows = [("Readiness", rt["ready"], "Not ready = at least one Error (the SLCP platform blocks these). Review = more than 10 Warnings."),
+            ("Completeness", f"{rt['comp']:.0%}  ({rt['comp_n'][0]:,} of {rt['comp_n'][1]:,})" if rt["comp"] is not None else "n/a", rt["comp_label"] + "."),
+            ("Quality score", f"{rt['score']} / 100  (grade {rt['grade']})",
+             "100 minus 4 per Error (max 50), 1 per Warning (max 30), 0.5 per Info (max 10)."
+             + (" Hints about likely changes are not counted." if internal(q) else "") + " A self-check aid, not an SLCP rating."),
+            ("Errors / Warnings / Info", f"{rt['E']} / {rt['W']} / {rt['I']}", "Excluding likelihood hints." if internal(q) else "")]
+    for i, (k, v, note) in enumerate(rows, 4):
+        ws.cell(i, 1, k).font = bold
+        c = ws.cell(i, 2, v)
+        key = v.split()[0] if k == "Readiness" else (rt["grade"] if k == "Quality score" else None)
+        if key in col:
+            c.fill = PatternFill("solid", fgColor=col[key])
+        ws.cell(i, 3, note).alignment = wrap
+    r = len(rows) + 6
+    layers = [("Hard rules", lambda x: x.rule.split("-")[0] in ("DATA", "SPEC", "REL", "SEL", "LANG", "LEGAL", "ADV", "SYNC", "PLAUS")),
+              ("Data issues", lambda x: x.rule.startswith(("CONS", "HINT"))),
+              ("Text quality", lambda x: x.rule.startswith("TEXT")),
+              ("Missing / weak", lambda x: x.rule.startswith(("GAP", "WEAK")))]
+    for j, h in enumerate(["Layer", "Errors", "Warnings", "Info"], 1):
+        c = ws.cell(r, j, h)
+        c.font, c.fill = hdr
+    for name, f in layers:
+        r += 1
+        xs = [x for x in chk.issues if f(x)]
+        ws.cell(r, 1, name)
+        for j, sev in enumerate(("Error", "Warning", "Info"), 2):
+            n = sum(x.severity == sev for x in xs)
+            ws.cell(r, j, n or None)
+    r += 2
+    ws.cell(r, 1, "What is missing or weak").font = Font(bold=True, size=12)
+    panel = [x for x in chk.issues if x.rule.startswith(("GAP", "WEAK", "CONS-05", "TEXT-06"))]
+    if not panel:
+        r += 1
+        ws.cell(r, 1, "Nothing found.")
+    for x in panel:
+        r += 1
+        ws.cell(r, 1, x.rule)
+        ws.cell(r, 2, x.severity)
+        ws.cell(r, 3, x.msg).alignment = wrap
+    if chk.likely:
+        r += 2
+        ws.cell(r, 1, "Most likely to change at verification" if chk.role == "F" else "Answers most likely to be wrong").font = Font(bold=True, size=12)
+        r += 1
+        ws.cell(r, 1, "Full list on the 'Likely to change' sheet.")
+    for c_, w in zip("ABCD", (26, 30, 100, 10)):
+        ws.column_dimensions[c_].width = w
+'''
+
+
+def _load_layers():
+    """Register the embedded add-on checks (public build: there is no separate qc_layers.py file)."""
+    import types
+    m = types.ModuleType("qc_layers")
+    m.__file__ = __file__
+    exec(compile(_QC_LAYERS_SRC, "qc_layers", "exec"), m.__dict__)
+    sys.modules["qc_layers"] = m
+    m.register(sys.modules[__name__])
+    return True
+
+
+LAYERS_LOADED = _load_layers()
+
+
+def main(role=None):
+    ap = argparse.ArgumentParser(description="SLCP Facility / Verifier Tool quality checker")
+    ap.add_argument("tool", help="filled Facility or Verifier Tool .xlsm")
     ap.add_argument("-o", "--out", help="report .xlsx path")
+    ap.add_argument("--role", choices=["auto", "F", "V"], default=role or "auto",
+                    help="auto (default) = decide from the file; F = facility answers only; V = verifier")
     a = ap.parse_args()
     if not os.path.isfile(a.tool):
         sys.exit(f"File not found: {a.tool}")
     out = a.out or os.path.join(os.path.dirname(os.path.abspath(a.tool)),
-                                os.path.splitext(os.path.basename(a.tool))[0] + f" - QC Report {dt.date.today():%y%m%d}.xlsx")
+                                os.path.splitext(os.path.basename(a.tool))[0] + f" - {ROLE_NAME.get(a.role, 'auto')} QC Report {dt.date.today():%y%m%d}.xlsx")
     print(f"Reading {a.tool} ...")
-    chk = Checker(a.tool)
+    chk = Checker(a.tool, role=a.role)
     chk.run()
+    if a.role == "auto" and not a.out:
+        out = out.replace(" - auto QC Report ", f" - {ROLE_NAME[chk.role]} QC Report ")
     write_report(chk, out)
     n = defaultdict(int)
     for x in chk.issues:
         n[x.severity] += 1
-    print(f"{len(chk.items)} questions checked: {n['Error']} errors, {n['Warning']} warnings, {n['Info']} info")
+    print(f"{ROLE_NAME[chk.role]} Tool - {len(chk.items)} questions checked: {n['Error']} errors, {n['Warning']} warnings, {n['Info']} info")
     print(f"Report: {out}")
 
 

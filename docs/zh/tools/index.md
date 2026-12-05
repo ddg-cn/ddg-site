@@ -18,7 +18,7 @@ head:
 
 | 工具 | 用途 | 输入 | 步骤 | English |
 |------|------|------|------|------|
-| [🧾 **报告质检**](/zh/tools/report-qc.html) | 可同时拖入 Clarity、RBA、SMETA、amfori BSCI、EcoVadis 和 CDP 的 PDF，自动识别类型并检查。每类报告另有专门页面说明规则和数据含义（如 RBA 估算得分） | PDF（可多个、可混合） | ③ | [English](/en/report-qc.html) |
+| [🧾 **报告质检**](/zh/tools/report-qc.html) | 可同时拖入 amfori BSCI、CDP、Clarity、EcoVadis、RBA 和 SMETA 的 PDF，自动识别类型并检查。每类报告另有专门页面说明规则和数据含义（如 RBA 估算得分） | PDF（可多个、可混合） | ③ | [English](/en/report-qc.html) |
 | [🗂️ 报告数据提取](/zh/tools/data-extract.html) | 把多份报告、SLCP 工具和碳足迹表格整理成每类一张 Excel 表，列可自选 | PDF / .xlsx / .xlsm | ④ | [English](/en/data-extract.html) |
 
 ## 我要准备或检查自己的文件

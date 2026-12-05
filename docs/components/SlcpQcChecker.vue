@@ -6,21 +6,25 @@ const props = defineProps({ lang: { type: String, default: 'en' } })
 
 const T = {
   en: {
-    drop: 'Drop a filled SLCP Verifier Tool (.xlsm) here',
+    drop: 'Drop a filled SLCP Facility Tool or Verifier Tool (.xlsm) here',
     or: 'or',
     choose: 'Choose file',
     privacy: 'Runs entirely in your browser — the file is not uploaded anywhere.',
-    supports: 'Supports Verifier Tool 1.7.x.',
+    supports: 'Supports Facility Tool and Verifier Tool 1.7.x: the checker detects which one you uploaded.',
     runtime: 'Loading the checker (first time about 25 s, cached afterwards)…',
     packages: 'Loading the Excel reader…',
     checking: 'Checking {name}… (about 30 s for a full tool)',
     elapsed: '{s} s',
-    unsupported: 'This tool version is not supported yet. The checker currently supports SLCP Verifier Tool 1.7.x.',
-    not_tool: 'This does not look like a filled SLCP Verifier Tool (.xlsm). Please choose the tool file itself.',
+    unsupported: 'This tool version is not supported yet. The checker currently supports SLCP Facility and Verifier Tool 1.7.x.',
+    not_tool: 'This does not look like a filled SLCP Facility or Verifier Tool (.xlsm). Please choose the tool file itself.',
     error: 'The check could not finish.',
     load: 'The checker could not load. Check your internet connection and try again.',
     detail: 'Details',
     summary: '{n} questions checked in “{sheet}”',
+    role: { F: 'Facility Tool: facility checks', V: 'Verifier Tool: verifier checks' },
+    readiness: 'Readiness', completeness: 'Completeness', score: 'Self-check score',
+    ready: { Ready: 'Ready', Review: 'Review', 'Not ready': 'Not ready' },
+    scoreTip: '100 minus 4 per Error (max 50), 1 per Warning (max 30), 0.5 per Info (max 10). Not ready = at least one Error. A self-check aid, not an SLCP rating.',
     errors: 'Errors', warnings: 'Warnings', info: 'Info',
     download: 'Download Excel report',
     reportTip: 'Save the report in the same folder as the tool so the row links open the tool.',
@@ -33,21 +37,25 @@ const T = {
     sevName: { Error: 'Error', Warning: 'Warning', Info: 'Info' }
   },
   zh: {
-    drop: '将已填写的 SLCP 核查工具（.xlsm）拖到这里',
+    drop: '将已填写的 SLCP 工厂工具或核查工具（.xlsm）拖到这里',
     or: '或',
     choose: '选择文件',
     privacy: '检查完全在您的浏览器中进行，文件不会上传到任何地方。',
-    supports: '支持核查工具 1.7.x 版本。',
+    supports: '支持 1.7.x 版本的工厂工具和核查工具，程序会自动识别上传的是哪一种。',
     runtime: '正在加载质检程序（首次约 25 秒，之后会缓存）……',
     packages: '正在加载 Excel 读取组件……',
     checking: '正在检查 {name}……（完整工具约需 30 秒）',
     elapsed: '{s} 秒',
-    unsupported: '暂不支持此工具版本。目前支持 SLCP 核查工具 1.7.x。',
-    not_tool: '该文件看起来不是已填写的 SLCP 核查工具（.xlsm），请选择工具文件本身。',
+    unsupported: '暂不支持此工具版本。目前支持 SLCP 工厂工具和核查工具 1.7.x。',
+    not_tool: '该文件看起来不是已填写的 SLCP 工厂工具或核查工具（.xlsm），请选择工具文件本身。',
     error: '检查未能完成。',
     load: '质检程序加载失败，请检查网络连接后重试。',
     detail: '详细信息',
     summary: '已检查“{sheet}”中的 {n} 道题目',
+    role: { F: '工厂工具：按工厂自评规则检查', V: '核查工具：按核查员规则检查' },
+    readiness: '提交准备', completeness: '完成度', score: '自查得分',
+    ready: { Ready: '可以提交', Review: '建议复查', 'Not ready': '尚不能提交' },
+    scoreTip: '满分 100：每个错误扣 4 分（最多 50），每个警告扣 1 分（最多 30），每条提示扣 0.5 分（最多 10）。有任何错误即为“尚不能提交”。仅供自查，不是 SLCP 评级。',
     errors: '错误', warnings: '警告', info: '提示',
     download: '下载 Excel 报告',
     reportTip: '请将报告保存在工具文件所在的文件夹，行号链接即可直接打开工具中的对应行。',
@@ -175,12 +183,18 @@ onBeforeUnmount(() => { stopTimer(); if (worker) worker.terminate(); if (reportU
       <div class="head">
         <div>
           <div class="file">{{ fileName }}</div>
-          <div class="fine">{{ fmt(t.summary, { n: result.questions.toLocaleString(), sheet: result.sheet }) }}</div>
+          <div class="fine"><b v-if="result.role">{{ t.role[result.role] }}</b> · {{ fmt(t.summary, { n: result.questions.toLocaleString(), sheet: result.sheet }) }}</div>
         </div>
         <div class="actions">
           <a class="btn primary" :href="reportUrl" :download="reportName">⬇ {{ t.download }}</a>
           <button class="btn" @click="reset">{{ t.again }}</button>
         </div>
+      </div>
+
+      <div v-if="result.rating && result.rating.score != null" class="overview" :title="t.scoreTip">
+        <div class="ov" :class="'r-' + (result.rating.ready || '').replace(' ', '').toLowerCase()"><span class="fine">{{ t.readiness }}</span><b>{{ t.ready[result.rating.ready] || result.rating.ready }}</b></div>
+        <div class="ov" v-if="result.rating.comp != null"><span class="fine">{{ t.completeness }}</span><b>{{ Math.round(result.rating.comp * 100) }}%</b><span class="fine">{{ result.rating.comp_n[0].toLocaleString() }} / {{ result.rating.comp_n[1].toLocaleString() }}</span></div>
+        <div class="ov" :class="'g-' + (result.rating.grade || '').toLowerCase()"><span class="fine">{{ t.score }}</span><b>{{ result.rating.score }} / 100 · {{ result.rating.grade }}</b></div>
       </div>
 
       <div class="chips">
@@ -269,4 +283,10 @@ onBeforeUnmount(() => { stopTimer(); if (worker) worker.terminate(); if (reportU
 .pad { padding: 12px; }
 .clean { font-weight: 600; margin-top: 12px; }
 .notes { margin-top: 16px; font-size: .9em; }
+.overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 16px 0 0; }
+.ov { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 10px; background: var(--vp-c-bg-soft); border-left: 4px solid var(--vp-c-divider); }
+.ov b { font-size: 1.1em; }
+.ov.r-ready, .ov.g-a { border-left-color: var(--vp-c-green-1, #18794e); }
+.ov.r-review, .ov.g-b, .ov.g-c { border-left-color: var(--vp-c-warning-1); }
+.ov.r-notready, .ov.g-d { border-left-color: var(--vp-c-danger-1); }
 </style>

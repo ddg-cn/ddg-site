@@ -25,7 +25,7 @@ const NAMES = {
 const T = {
   en: {
     drop: 'Drop reports here', or: 'or', choose: 'Choose files',
-    accepts: 'PDF: Clarity, RBA, SMETA, amfori BSCI, EcoVadis, CDP · Excel (.xlsx / .xlsm / .xls / .xlsb) or CSV: SLCP Verifier / Facility Tool, carbon footprint forms. Mix types freely; each type gets its own table.',
+    accepts: 'PDF: amfori BSCI, CDP, Clarity, EcoVadis, RBA, SMETA · Excel (.xlsx / .xlsm / .xls / .xlsb) or CSV: SLCP Verifier / Facility Tool, carbon footprint forms. Mix types freely; each type gets its own table.',
     privacy: 'Runs entirely in your browser: files are read on your computer, nothing is uploaded or saved on the website.',
     loading: 'Loading the readers…', reading: 'Reading {name} ({i}/{n})…', load: 'The PDF or Excel reader could not load. Check your internet connection and try again.',
     scanned: '{name}: no text found; this looks like a scanned PDF.', unknown: '{name}: not recognised as one of the supported report types.',
@@ -38,7 +38,7 @@ const T = {
   },
   zh: {
     drop: '将报告拖到这里', or: '或', choose: '选择文件',
-    accepts: 'PDF：Clarity、RBA、SMETA、amfori BSCI、EcoVadis、CDP · Excel（.xlsx / .xlsm / .xls / .xlsb）或 CSV：SLCP 核查/工厂工具、碳足迹表格。可混合上传，每类报告单独成表。',
+    accepts: 'PDF：amfori BSCI、CDP、Clarity、EcoVadis、RBA、SMETA · Excel（.xlsx / .xlsm / .xls / .xlsb）或 CSV：SLCP 核查/工厂工具、碳足迹表格。可混合上传，每类报告单独成表。',
     privacy: '完全在您的浏览器中运行：文件在本机读取，不会上传，也不会保存在网站上。',
     loading: '正在加载读取组件……', reading: '正在读取 {name}（{i}/{n}）……', load: 'PDF 或 Excel 读取组件加载失败，请检查网络连接后重试。',
     scanned: '{name}：未读到文字，似乎是扫描件。', unknown: '{name}：不是支持的报告类型。',

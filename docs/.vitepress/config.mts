@@ -74,7 +74,7 @@ export default withMermaid(defineConfig({
               { text: '🧰 Country Reference', link: '/en/country-ref' },
               { text: '🧰 ESG Ratings at a Glance', link: '/en/esg-glance' },
               { text: '🧰 Social Compliance Programs', link: '/en/peer-programs' },
-              { text: '🧰 Battery Industry ESG Benchmark', link: '/en/benchmarks/battery' },
+              { text: '🧰 Battery Industry ESG Benchmark', link: '/en/tools#i-am-benchmarking-companies' },
             ],
           },
           {
@@ -182,7 +182,7 @@ export default withMermaid(defineConfig({
               { text: '🧰 国家与地区参考', link: '/zh/tools/country-ref' },
               { text: '🧰 气候与ESG评级一览', link: '/zh/tools/esg-glance' },
               { text: '🧰 社会责任审核项目一览', link: '/zh/tools/peer-programs' },
-              { text: '🧰 电池行业 ESG 对标', link: '/zh/benchmarks/battery' },
+              { text: '🧰 电池行业 ESG 对标', link: '/zh/tools/#我要做行业对标' },
             ],
           },
           {
@@ -277,10 +277,17 @@ export default withMermaid(defineConfig({
   },
 
   mermaid: {
-    theme: 'neutral',
+    theme: 'base',
     // System fonts are available at once, so mermaid measures labels with the same font it renders
     fontFamily: 'Arial, "Microsoft YaHei", "PingFang SC", sans-serif',
-    themeVariables: { fontFamily: 'Arial, "Microsoft YaHei", "PingFang SC", sans-serif' },
+    // Light business blue, matching the site's blocks and tables
+    themeVariables: {
+      fontFamily: 'Arial, "Microsoft YaHei", "PingFang SC", sans-serif',
+      primaryColor: '#eaf2fb', primaryBorderColor: '#4a7fb8', primaryTextColor: '#1b2b40',
+      secondaryColor: '#dbe8f7', tertiaryColor: '#f4f8fd',
+      lineColor: '#4a7fb8', clusterBkg: '#f4f8fd', clusterBorder: '#9dbbe0',
+      edgeLabelBackground: '#ffffff',
+    },
     htmlLabels: false,
     flowchart: { padding: 12, wrappingWidth: 220, htmlLabels: false },
   },

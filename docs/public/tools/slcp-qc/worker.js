@@ -1,4 +1,4 @@
-// Runs the SLCP Verifier Tool Quality Checker (Python) in the browser with Pyodide.
+// Runs the SLCP Tool Quality Checker (Python) in the browser with Pyodide. It detects a Facility or Verifier Tool itself.
 // The workbook is only ever held in this worker's memory - nothing is uploaded.
 /* global importScripts, loadPyodide */
 const PYODIDE = "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/";
@@ -25,7 +25,7 @@ def run_check(path):
     c = q.Checker(path)
     c.run()
     base = os.path.splitext(os.path.basename(path))[0]
-    report = os.path.join(os.path.dirname(path), f"{base} - QC Report {datetime.date.today():%y%m%d}.xlsx")
+    report = os.path.join(os.path.dirname(path), f"{base} - {q.ROLE_NAME[c.role]} QC Report {datetime.date.today():%y%m%d}.xlsx")
     q.write_report(c, report)
     issues = sorted(c.issues, key=lambda x: (q.SEV_ORDER[x.severity], x.item.order if x.item else 0, x.rule))
     rows = []
@@ -34,7 +34,10 @@ def run_check(path):
         rows.append(dict(sev=x.severity, rule=x.rule, cat=q.RULES[x.rule][0], title=q.RULES[x.rule][1],
                          section=(it.section if it else ""), num=(it.num if it else ""), key=(it.key if it else ""),
                          row=(it.row if it else None), field=x.field, msg=x.msg, text=(q.short(it.text, 200) if it else "")))
+    rt = getattr(c, "rating", None) or {}
+    rating = dict(ready=rt.get("ready"), comp=rt.get("comp"), comp_n=rt.get("comp_n"), score=rt.get("score"), grade=rt.get("grade"))
     return json.dumps(dict(version=q.CHECKER_VERSION, sheet=c.dct_sheet, questions=len(c.items), issues=rows,
+                           role=c.role, rating=rating,
                            notes=[dict(rule=r, msg=m) for r, m in c.skipped],
                            rules=[dict(id=k, cat=v[0], title=v[1], sev=v[2]) for k, v in q.RULES.items()],
                            report=report))

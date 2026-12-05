@@ -33,11 +33,26 @@ const groups = computed(() => {
 const count = computed(() => visible.value.filter(i => done.value[i.id]).length)
 const reset = () => { const d = { ...done.value }; visible.value.forEach(i => delete d[i.id]); done.value = d }
 const roleLabel = computed(() => props.roles.find(r => r.k === role.value)?.label || '')
-// Print only this checklist: mark it, hide everything else for the print, then clear the mark.
+// Print only this checklist. Hiding the rest with visibility keeps its layout, so the whole
+// page length printed as blank sheets. Instead take everything off the page except the chain
+// of containers that leads to the checklist: those lose their margins and offsets for the print.
 const root = ref(null)
 const printMe = () => {
-  const b = document.body; root.value.classList.add('ck-print'); b.classList.add('ck-printing')
-  const done = () => { b.classList.remove('ck-printing'); root.value?.classList.remove('ck-print'); window.removeEventListener('afterprint', done) }
+  const b = document.body, el = root.value
+  const path = [], hidden = []
+  for (let n = el; n && n !== b; n = n.parentElement) {
+    if (n !== el) path.push(n)
+    for (const sib of n.parentElement ? n.parentElement.children : []) {
+      if (sib !== n) { sib.classList.add('ck-hide'); hidden.push(sib) }
+    }
+  }
+  path.forEach(n => n.classList.add('ck-path'))
+  el.classList.add('ck-print'); b.classList.add('ck-printing')
+  const done = () => {
+    b.classList.remove('ck-printing'); el.classList.remove('ck-print')
+    path.forEach(n => n.classList.remove('ck-path')); hidden.forEach(n => n.classList.remove('ck-hide'))
+    window.removeEventListener('afterprint', done)
+  }
   window.addEventListener('afterprint', done); window.print()
 }
 const num = computed(() => { const m = {}; let k = 0; groups.value.forEach(g => g.items.forEach(i => { m[i.id] = ++k })); return m })
@@ -101,8 +116,12 @@ const num = computed(() => { const m = {}; let k = 0; groups.value.forEach(g => 
 
 <style>
 @media print {
-  body.ck-printing * { visibility: hidden; }
-  body.ck-printing .ck-print, body.ck-printing .ck-print * { visibility: visible; }
-  body.ck-printing .ck-print { position: absolute; left: 0; top: 0; width: 100%; }
+  body.ck-printing .ck-hide { display: none !important; }
+  body.ck-printing .ck-path {
+    margin: 0 !important; padding: 0 !important; border: 0 !important;
+    position: static !important; transform: none !important;
+    width: auto !important; max-width: none !important; min-height: 0 !important; height: auto !important;
+  }
+  body.ck-printing .ck-print { margin: 0; }
 }
 </style>

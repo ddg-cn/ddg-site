@@ -11,7 +11,7 @@ import { DD_PHASES, DD_ROLES, ddItems } from '../components/dd/checklist.js'
 
 <style>
 .dd-m { background: var(--vp-c-brand-soft); border-left: 3px solid var(--vp-c-brand-1); padding: 1px 6px; border-radius: 3px; }
-.dd-o { background: var(--vp-c-default-soft); border-left: 3px solid var(--vp-c-text-3); padding: 1px 6px; border-radius: 3px; }
+.dd-o { background: #f1f2f4; border-left: 3px solid var(--vp-c-text-3); padding: 1px 6px; border-radius: 3px; }
 </style>
 
 # 供应链尽责管理实操指南

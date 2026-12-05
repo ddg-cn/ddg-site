@@ -1,7 +1,7 @@
 ---
 aside: false
 title: 报告质检
-description: 拖入任意 Clarity、RBA、SMETA、amfori BSCI、EcoVadis 或 CDP PDF，在浏览器中检查，自动识别报告类型
+description: 拖入任意 amfori BSCI、CDP、Clarity、EcoVadis、RBA 或 SMETA PDF，在浏览器中检查，自动识别报告类型
 head:
   - - meta
     - name: robots
@@ -14,7 +14,7 @@ import ReportQc from '../../components/ReportQc.vue'
 
 # 🧾 报告质检
 
-所有 PDF 报告检查集中在一处。可同时拖入 **Clarity、RBA、SMETA、amfori BSCI、EcoVadis 和 CDP** 的 PDF：自动识别每个文件的类型，检查内容与各自专门页面相同；同类报告之间还会互相核对。
+所有 PDF 报告检查集中在一处。可同时拖入 **amfori BSCI、CDP、Clarity、EcoVadis、RBA 和 SMETA** 的 PDF：自动识别每个文件的类型，检查内容与各自专门页面相同；同类报告之间还会互相核对。
 
 <ClientOnly>
   <ReportQc kind="auto" lang="zh" />
@@ -35,12 +35,12 @@ PDF 在浏览器中读取，不会上传到任何服务器。首次检查会下�
 
 | 报告 | 专门页面（规则与说明） |
 |---|---|
+| amfori BSCI 审核报告 | [amfori BSCI 审核报告质检](/zh/tools/bsci-qc.html) |
+| CDP 问卷回答 | [CDP 问卷回答质检](/zh/tools/cdp-qc.html) |
 | Bureau Veritas CLARITY 现场审核及自评报告 | [Clarity 审核报告质检](/zh/tools/clarity-qc.html) |
+| EcoVadis 问卷（Survey Full） | [EcoVadis 问卷质检](/zh/tools/ecovadis-qc.html) |
 | RBA VAP 验证审核报告（完整版及摘要版），含估算得分 | [RBA 审核报告质检](/zh/tools/rba-qc.html) |
 | SMETA 7 审核报告及 CAPR | [SMETA 审核报告质检](/zh/tools/smeta-qc.html) |
-| amfori BSCI 审核报告 | [amfori BSCI 审核报告质检](/zh/tools/bsci-qc.html) |
-| EcoVadis 问卷（Survey Full） | [EcoVadis 问卷质检](/zh/tools/ecovadis-qc.html) |
-| CDP 问卷回答 | [CDP 问卷回答质检](/zh/tools/cdp-qc.html) |
 
 
 ---

@@ -16,7 +16,7 @@ Pick the job you have in hand. Every tool runs in your browser: the file is read
 
 | Tool | What it does | Input | Step | 中文 |
 |------|--------------|-------|------|------|
-| [🧾 **Report QC**](/en/report-qc.html) | Drop any mix of Clarity, RBA, SMETA, amfori BSCI, EcoVadis and CDP PDFs; each file's type is detected and checked. Each report type has its own page with the rules and what the figures mean (such as the RBA estimated score) | PDF (several, mixed) | 3 | [中文](/zh/tools/report-qc.html) |
+| [🧾 **Report QC**](/en/report-qc.html) | Drop any mix of amfori BSCI, CDP, Clarity, EcoVadis, RBA and SMETA PDFs; each file's type is detected and checked. Each report type has its own page with the rules and what the figures mean (such as the RBA estimated score) | PDF (several, mixed) | 3 | [中文](/zh/tools/report-qc.html) |
 | [🗂️ Report Data Extractor](/en/data-extract.html) | Turn many reports, SLCP tools and carbon footprint forms into one Excel table per type, with the columns you pick | PDF / .xlsx / .xlsm | 4 | [中文](/zh/tools/data-extract.html) |
 
 ## I am preparing or checking our own documents
@@ -24,7 +24,7 @@ Pick the job you have in hand. Every tool runs in your browser: the file is read
 | Tool | What it does | Input | Step | 中文 |
 |------|--------------|-------|------|------|
 | [📚 Policy Consistency Check](/en/policy-qc.html) | A set of policies, manuals, procedures and forms: the same rule with different numbers, wrong document names or codes, terms defined two ways, retention periods, PRC statutory minimums | .docx / PDF / .txt (several) | 1 | [中文](/zh/tools/policy-qc.html) |
-| [🧪 SLCP Verifier Tool QC](/en/slcp-qc.html) | Filled offline SLCP Verifier Tool 1.7.x, including the SLCP platform's automated data quality checks | .xlsm | 3 | [中文](/zh/tools/slcp-qc.html) |
+| [🧪 SLCP Tool QC](/en/slcp-qc.html) | Filled offline SLCP Facility Tool or Verifier Tool 1.7.x (detected automatically); the Verifier check includes the SLCP platform's automated data quality checks | .xlsm | 3 | [中文](/zh/tools/slcp-qc.html) |
 | [🌡️ Carbon Footprint Form Check](/en/carbon-qc.html) | Product carbon footprint forms (EU battery CFR template, customer PCF templates, LCI sheets) checked against the standard you pick (EU battery, PEF, ISO 14067, GHG Protocol, PACT, Catena-X, TfS): dataset vs component, TeR / GeR / TiR / P, DQR arithmetic, factor ranges, quantity × EF | .xlsx / .xlsm (several) | 3 | [中文](/zh/tools/carbon-qc.html) |
 
 ## I am screening countries, suppliers or programmes

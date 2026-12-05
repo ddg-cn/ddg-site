@@ -1,0 +1,30 @@
+/* Site-wide light business blue for blocks, tables and soft shades
+   (same palette the Responsible Exit guide introduced). */
+.vp-doc {
+  --vp-c-bg-soft: #eaf2fb;
+  --vp-c-default-soft: #dbe8f7;
+  --vp-c-brand-soft: #dbe8f7;
+  --vp-c-tip-soft: #eaf2fb;
+  --vp-c-note-soft: #eaf2fb;
+  --vp-custom-block-tip-bg: #eaf2fb;
+  --vp-custom-block-info-bg: #eaf2fb;
+  --vp-custom-block-note-bg: #eaf2fb;
+  --vp-custom-block-details-bg: #eaf2fb;
+  --vp-code-block-bg: #eaf2fb;
+}
+.dark .vp-doc {
+  --vp-c-bg-soft: #16253a;
+  --vp-c-default-soft: #1d3050;
+  --vp-c-brand-soft: #1d3050;
+  --vp-c-tip-soft: #16253a;
+  --vp-c-note-soft: #16253a;
+  --vp-custom-block-tip-bg: #16253a;
+  --vp-custom-block-info-bg: #16253a;
+  --vp-custom-block-note-bg: #16253a;
+  --vp-custom-block-details-bg: #16253a;
+  --vp-code-block-bg: #16253a;
+}
+.vp-doc th { background-color: #d6e4f5; }
+.dark .vp-doc th { background-color: #1d3050; }
+.vp-doc tr:nth-child(2n) { background-color: #f6f9fd; }
+.dark .vp-doc tr:nth-child(2n) { background-color: #121e30; }

@@ -1,7 +1,7 @@
 ---
 aside: false
 title: Report QC
-description: Drop any Clarity, RBA, SMETA, amfori BSCI, EcoVadis or CDP PDF and check it in your browser; the report type is detected automatically
+description: Drop any amfori BSCI, CDP, Clarity, EcoVadis, RBA or SMETA PDF and check it in your browser; the report type is detected automatically
 head:
   - - meta
     - name: robots
@@ -14,7 +14,7 @@ import ReportQc from '../components/ReportQc.vue'
 
 # 🧾 Report QC
 
-One place for all PDF report checks. Drop any mix of **Clarity, RBA, SMETA, amfori BSCI, EcoVadis and CDP** PDFs: each file's type is detected and it gets the same checks as on its own page. Reports of the same type are also compared with each other.
+One place for all PDF report checks. Drop any mix of **amfori BSCI, CDP, Clarity, EcoVadis, RBA and SMETA** PDFs: each file's type is detected and it gets the same checks as on its own page. Reports of the same type are also compared with each other.
 
 <ClientOnly>
   <ReportQc kind="auto" lang="en" />
@@ -35,12 +35,12 @@ The PDF is read inside your browser and is not uploaded to any server. The first
 
 | Report | Own page (rules and notes) |
 |---|---|
+| amfori BSCI audit report | [amfori BSCI Audit Report QC](/en/bsci-qc.html) |
+| CDP questionnaire response | [CDP Response QC](/en/cdp-qc.html) |
 | Bureau Veritas CLARITY field audit and self-assessment | [Clarity Audit Report QC](/en/clarity-qc.html) |
+| EcoVadis questionnaire (Survey Full) | [EcoVadis Questionnaire QC](/en/ecovadis-qc.html) |
 | RBA VAP validated audit (full and summary), with estimated score | [RBA Audit Report QC](/en/rba-qc.html) |
 | SMETA 7 audit report and CAPR | [SMETA Audit Report QC](/en/smeta-qc.html) |
-| amfori BSCI audit report | [amfori BSCI Audit Report QC](/en/bsci-qc.html) |
-| EcoVadis questionnaire (Survey Full) | [EcoVadis Questionnaire QC](/en/ecovadis-qc.html) |
-| CDP questionnaire response | [CDP Response QC](/en/cdp-qc.html) |
 
 
 ---
