@@ -14,7 +14,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--card:#16212f;--ink:#e3e9f0;--mute:#9aa8b6;--line:#2a3a4d;--brand:#6ea8ff;--brand-soft:#1d3050;--rec:#ff6b6b;--ok:#5fd08f;--warn:#ffb74d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 header h1{font-size:16px;margin:0;flex:1;min-width:140px}
 select,input,textarea,button{font:inherit;color:inherit}
 select,input[type=text],textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 9px;width:100%}
@@ -22,7 +22,9 @@ textarea{min-height:84px;resize:vertical}
 button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 12px;cursor:pointer}
 button.pri{background:var(--brand);border-color:var(--brand);color:#fff}
 button:disabled{opacity:.5;cursor:default}
-nav{display:flex;gap:4px;padding:8px 16px;overflow-x:auto;background:var(--bg);position:sticky;top:53px;z-index:4}
+/* header, tabs and the status line stay together at the top, so messages like "Downloading model…" stay in view while the page scrolls */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+nav{display:flex;gap:4px;padding:8px 16px;overflow-x:auto;background:var(--bg)}
 nav button{border-radius:999px;white-space:nowrap}
 nav button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 main{max-width:860px;margin:0 auto;padding:8px 16px 120px}
@@ -30,7 +32,9 @@ main{max-width:860px;margin:0 auto;padding:8px 16px 120px}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .row>*{flex:1;min-width:120px}
 .mute{color:var(--mute);font-size:13px}
-.status{font-size:13px;color:var(--mute);padding:6px 16px}
+.status{font-size:13px;color:var(--mute);padding:0 16px 6px;max-width:860px;margin:0 auto}
+.status:empty{display:none}
+#status:not(:empty){color:var(--ink)}
 #mic{width:96px;height:96px;border-radius:50%;border:none;background:var(--rec);color:#fff;font-size:15px;font-weight:600;display:block;margin:8px auto;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 #mic.on{animation:pulse 1.2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(198,40,40,.5)}100%{box-shadow:0 0 0 22px rgba(198,40,40,0)}}
@@ -60,6 +64,7 @@ details.crit{margin-left:6px}details.crit>summary{font-weight:600;padding:5px 0;
 </style>
 </head>
 <body>
+<div class="top">
 <header>
   <h1>🎙️ <span data-i18n="title">Smart audit checklist</span></h1>
   <select id="auditSel" style="max-width:240px"></select>
@@ -73,6 +78,7 @@ details.crit{margin-left:6px}details.crit>summary{font-weight:600;padding:5px 0;
 </nav>
 <div class="status" id="status"></div>
 <div class="status hide" id="progWrap"><div class="prog"><div id="prog"></div></div></div>
+</div>
 
 <main>
 <!-- RECORD -->
@@ -83,10 +89,11 @@ details.crit{margin-left:6px}details.crit>summary{font-weight:600;padding:5px 0;
       <label style="max-width:150px"><span class="mute" data-i18n="speechLang">Speech language</span>
         <select id="asrLang"><option value="auto">Auto</option><option value="chinese">中文</option><option value="english">English</option></select></label>
       <label style="max-width:150px"><span class="mute" data-i18n="model">Speech model</span>
-        <select id="asrSize"><option value="base">Base (fast)</option><option value="small">Small (accurate)</option></select></label>
+        <select id="asrSize"><option value="base">Base (fast)</option><option value="small">Small (accurate)</option><option value="turbo">Large (best, GPU)</option></select></label>
     </div>
     <button id="mic" data-i18n="tap">Tap to talk</button>
     <p class="mute" style="text-align:center;margin:0" data-i18n="micHint">Speak one or more findings. Tap again to stop.</p>
+    <p class="mute" style="text-align:center;margin:4px 0 0;font-size:12px" data-i18n="asrHint">Words come out wrong? Choose the speech language instead of Auto, and try Small. Large needs a computer with a graphics card (about 600 MB, downloaded once).</p>
   </div>
   <div class="card">
     <div class="row">
@@ -160,6 +167,6 @@ details.crit{margin-left:6px}details.crit>summary{font-weight:600;padding:5px 0;
 
 <datalist id="itemList"></datalist>
 <datalist id="topicList"></datalist>
-<script type="module" src="js/app.js?v=4"></script>
+<script type="module" src="js/app.js?v=6"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 // Builds the audit report as a self-contained HTML page (print or save as PDF from the browser).
-import { blobDataURL } from './store.js?v=4'
+import { blobDataURL } from './store.js?v=6'
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 const SEV = ['Priority', 'Major', 'Minor', 'Risk', 'OFI']

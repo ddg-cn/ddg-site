@@ -1,5 +1,5 @@
 {
- "version": "b96267be1944",
+ "version": "257e70bd06a9",
  "sections": [
   {
    "code": "A",
@@ -261,7 +261,11 @@
     "wage withholding",
     "bond",
     "delayed wages",
-    "exit penalty"
+    "exit penalty",
+    "medical examination fee",
+    "pre-employment medical",
+    "health check cost",
+    "medical check costs"
    ],
    "keywords_zh": [
     "招聘费",
@@ -276,7 +280,9 @@
     "扣工资",
     "保证金",
     "压工资",
-    "离职罚款"
+    "离职罚款",
+    "入职体检费",
+    "体检费用由员工"
    ],
    "examples_en": [
     "Three migrant workers paid 2,000 yuan each to the labour agent before starting",
@@ -285,7 +291,9 @@
     "New hires had to pay a 300 yuan deposit for the factory badge",
     "New workers pay 300 yuan deposit for uniforms",
     "First month wages held until worker leaves",
-    "Workers paid agents for the job"
+    "Workers paid agents for the job",
+    "Job applicants paid for their own pre-employment medical examination and were not reimbursed",
+    "The cost of the health check required for hiring was borne by the workers instead of the employer"
    ],
    "examples_zh": [
     "好几个外地工人入职前给中介交了两千块",
@@ -294,7 +302,9 @@
     "新员工办厂牌要先交三百块押金",
     "新员工交300块工衣押金",
     "压一个月工资，离职才发",
-    "工人给中介交了介绍费"
+    "工人给中介交了介绍费",
+    "新员工入职体检费用由员工自行承担，工厂未报销",
+    "招聘时要求的健康检查费用由求职者支付"
    ],
    "docs": [
     "Recruitment agency contracts",
@@ -493,7 +503,9 @@
     "Contract says 5,000 yuan penalty for leaving before contract ends",
     "Workers fined for refusing Sunday overtime",
     "Resignations not approved during peak season",
-    "Overtime is scheduled with no consent"
+    "Overtime is scheduled with no consent",
+    "The resignation notice period required of probation workers is longer than the legal maximum",
+    "Workers who resign without the full notice period forfeit their last month's wages"
    ],
    "examples_zh": [
     "辞职要提前三个月申请",
@@ -502,7 +514,9 @@
     "合同写着提前走要赔五千块违约金",
     "拒绝周日加班要罚款",
     "旺季辞职不批",
-    "加班直接排班不征求意见"
+    "加班直接排班不征求意见",
+    "试用期员工辞职须提前15天通知，超过法定的3天",
+    "员工未提前30天提出辞职即被扣发当月工资"
    ],
    "docs": [
     "Employment contracts",
@@ -580,7 +594,12 @@
     "contract explained",
     "offer letter",
     "no contract",
-    "contract copy"
+    "contract copy",
+    "labour contract",
+    "labor contract",
+    "appointment letter",
+    "copy of the contract",
+    "fixed-term contract"
    ],
    "keywords_zh": [
     "劳动合同",
@@ -590,19 +609,27 @@
     "合同没解释",
     "录用通知",
     "没签合同",
-    "合同副本"
+    "合同副本",
+    "书面合同"
    ],
    "examples_en": [
     "Vietnamese workers only have a Chinese contract they cannot read",
     "Migrant workers first saw the contract after arriving at the factory",
     "Contract does not state wage deductions or dormitory fees",
-    "Workers say nobody explained the contract, they just signed it"
+    "Workers say nobody explained the contract, they just signed it",
+    "The facility did not issue written employment contracts to its workers",
+    "Labour contracts do not include all the employment terms required by law",
+    "Workers did not receive a copy of their signed employment contract",
+    "Appointment letters were not issued to 2 of 20 sampled workers"
    ],
    "examples_zh": [
     "越南工人只拿到中文合同，看不懂",
     "外劳到了工厂才第一次看到合同",
     "合同里没写扣款和住宿费",
-    "工人说合同没人解释，直接叫签字"
+    "工人说合同没人解释，直接叫签字",
+    "工厂未与部分员工签订书面劳动合同",
+    "劳动合同缺少法定必备条款",
+    "员工未持有劳动合同的副本"
    ],
    "docs": [
     "Employment contracts",
@@ -798,13 +825,18 @@
     "No records kept for workers who left last quarter",
     "Personnel files are destroyed as soon as workers leave",
     "Resignation reasons are not documented",
-    "Personnel files are kept in an open cabinet anyone can access"
+    "Personnel files are kept in an open cabinet anyone can access",
+    "Termination of workers absent for several days was not handled as the law requires",
+    "Dismissed workers were not given written notice or a reason for the dismissal",
+    "Personnel files and service books of workers were not kept up to date"
    ],
    "examples_zh": [
     "上季度离职的人一点记录都没有",
     "工人一走档案就销毁了",
     "离职原因没有任何记录",
-    "人事档案放在谁都能拿的柜子里"
+    "人事档案放在谁都能拿的柜子里",
+    "员工连续旷工数日即被单方解除合同，程序不符合法律规定",
+    "解雇员工时未书面通知，也未说明理由"
    ],
    "docs": [
     "Personnel files",
@@ -1028,7 +1060,9 @@
     "Agency workers' ages were never verified by the factory",
     "No ID copies kept in personnel files",
     "ID copy photo does not match the worker",
-    "HR only checks the age on the application form"
+    "HR only checks the age on the application form",
+    "The facility has no procedure for registering juvenile workers with the labour bureau",
+    "No parental consent records were kept for workers under 18"
    ],
    "examples_zh": [
     "好几个工人档案里没有身份证复印件",
@@ -1037,7 +1071,9 @@
     "派遣工的年龄工厂从来没核实过",
     "人事档案里没有身份证复印件",
     "身份证复印件照片和本人对不上",
-    "人事只看申请表上填的年龄"
+    "人事只看申请表上填的年龄",
+    "未成年工未到劳动部门登记",
+    "未保存未成年工的监护人同意书"
    ],
    "docs": [
     "ID copies",
@@ -1139,7 +1175,9 @@
     "juvenile worker",
     "16-17",
     "prohibited work",
-    "night shift"
+    "night shift",
+    "juvenile workers",
+    "young workers"
    ],
    "keywords_zh": [
     "未成年工",
@@ -1152,7 +1190,8 @@
     "16到17岁",
     "登记",
     "禁忌作业",
-    "夜班"
+    "夜班",
+    "未成年工体检"
    ],
    "examples_en": [
     "A 17-year-old is operating a punch press",
@@ -1161,7 +1200,9 @@
     "Young workers not registered with the labour bureau as required",
     "Two 17-year-olds work night shift",
     "Juvenile workers not registered with labour bureau",
-    "Young worker handles solvents in the spraying room"
+    "Young worker handles solvents in the spraying room",
+    "Juvenile workers did not receive the required health examination before starting work",
+    "Periodic health checks for young workers were not arranged as the law requires"
    ],
    "examples_zh": [
     "十七岁的工人在开冲床",
@@ -1170,7 +1211,9 @@
     "未成年工没有按规定去劳动局登记",
     "两个17岁的在上夜班",
     "未成年工没到劳动局登记",
-    "未成年工在喷漆房接触溶剂"
+    "未成年工在喷漆房接触溶剂",
+    "未成年工上岗前未进行健康检查",
+    "未按规定为未成年工定期安排体检"
    ],
    "docs": [
     "Young worker register",
@@ -1464,7 +1507,11 @@
     "60 hours per week",
     "comprehensive working hours",
     "special working hour approval",
-    "excessive overtime"
+    "excessive overtime",
+    "overtime hours exceeded",
+    "monthly overtime",
+    "exceeded the legal limit",
+    "working hours exceeded"
    ],
    "keywords_zh": [
     "超时",
@@ -1479,7 +1526,10 @@
     "每月36小时",
     "综合计算工时",
     "特殊工时审批",
-    "超时加班"
+    "超时加班",
+    "加班超时",
+    "月加班",
+    "超过36小时"
    ],
    "examples_en": [
     "Time records show molding workers did 75 hours a week in October",
@@ -1488,7 +1538,11 @@
     "Monthly overtime is 120 hours against the legal 36",
     "Overtime reached 120 hours last month",
     "Working hour approval expired",
-    "Workers work 72 hours a week in peak season"
+    "Workers work 72 hours a week in peak season",
+    "Monthly overtime of sampled workers exceeded the legal limit of 36 hours",
+    "Annual overtime hours of several workers were above the legal maximum",
+    "Daily working hours including overtime exceeded the legal daily limit on some days",
+    "Total weekly hours exceeded 60 hours in the reviewed months"
    ],
    "examples_zh": [
     "注塑工十月份每周干了七十五个小时",
@@ -1497,7 +1551,10 @@
     "每月加班一百二十小时，法定才三十六",
     "上个月加班120小时",
     "综合工时审批过期了",
-    "旺季每周干72个小时"
+    "旺季每周干72个小时",
+    "抽查员工的月加班时间超过法定36小时",
+    "部分员工每日工作时间超过法定上限",
+    "员工全年加班时数超过法定上限"
    ],
    "docs": [
     "Time cards",
@@ -1552,7 +1609,9 @@
     "Warehouse staff worked 25 consecutive days",
     "Workers worked 21 days in a row",
     "No rest day during peak season",
-    "Sunday shown off in records but workers said they worked"
+    "Sunday shown off in records but workers said they worked",
+    "Workers worked more than six consecutive days without a rest day",
+    "The rest period between two working days was shorter than the legal minimum"
    ],
    "examples_zh": [
     "出货前工人连续上了十四天",
@@ -1561,7 +1620,9 @@
     "仓库员工连续上了二十五天",
     "工人连续上了21天班",
     "旺季没有休息日",
-    "记录上周日休息但工人说上班了"
+    "记录上周日休息但工人说上班了",
+    "员工连续工作超过6天没有休息日",
+    "两个工作日之间的休息时间不足法定要求"
    ],
    "docs": [
     "Attendance records",
@@ -1653,13 +1714,17 @@
     "Lunch break is only 20 minutes on the assembly line",
     "Workers cannot take annual leave during peak season",
     "No paid annual leave given to workers with over one year service",
-    "Workers worked through the national holiday without choice"
+    "Workers worked through the national holiday without choice",
+    "Resigned workers were not paid for their unused annual leave",
+    "The facility did not grant paid annual leave to eligible workers"
    ],
    "examples_zh": [
     "流水线午饭只给二十分钟",
     "旺季年假一律不批",
     "干满一年的工人也没有带薪年假",
-    "国庆节工人被要求上班"
+    "国庆节工人被要求上班",
+    "离职员工未休年假未折算工资",
+    "工厂未给符合条件的员工安排带薪年休假"
    ],
    "docs": [
     "Leave records",
@@ -1881,7 +1946,9 @@
     "Weekday overtime paid as a flat 10 yuan per hour",
     "Weekend overtime paid at normal rate",
     "Piece-rate workers get no overtime premium",
-    "Holiday work paid at 200 instead of 300 percent"
+    "Holiday work paid at 200 instead of 300 percent",
+    "Overtime hours worked on Sundays were not recorded and were paid in cash at the normal rate",
+    "One sampled worker was not fully compensated for overtime worked"
    ],
    "examples_zh": [
     "周六加班按平时工资算，没有给双倍",
@@ -1890,7 +1957,9 @@
     "平时加班一小时就给十块钱",
     "周末加班按平时工资算",
     "计件工没有加班费",
-    "法定假日只按200%付"
+    "法定假日只按200%付",
+    "周日加班未记入考勤，以现金按正常工资支付",
+    "部分员工加班费未足额支付"
    ],
    "docs": [
     "Payroll records",
@@ -1921,7 +1990,11 @@
     "final pay",
     "withheld wages",
     "wage arrears",
-    "leaver payment"
+    "leaver payment",
+    "severance",
+    "final settlement",
+    "termination payment",
+    "resigned workers"
    ],
    "keywords_zh": [
     "拖欠工资",
@@ -1930,19 +2003,27 @@
     "离职结算",
     "压工资",
     "欠薪",
-    "押一个月工资"
+    "押一个月工资",
+    "经济补偿",
+    "离职工资",
+    "结清工资"
    ],
    "examples_en": [
     "September wages were paid on 25 October, ten days late",
     "Company holds one month's wages as a standing deposit",
     "Resigned workers wait two months for final pay",
-    "Bonus withheld until year end"
+    "Bonus withheld until year end",
+    "Final settlement was not paid to resigned workers on time",
+    "Termination pay was made at the end of the month instead of on the last working day as required",
+    "Severance pay did not include meal and transport allowances as the law requires"
    ],
    "examples_zh": [
     "九月工资十月二十五号才发，晚了十天",
     "公司一直压着工人一个月工资",
     "离职的人等了两个月才结工资",
-    "奖金扣着要到年底才发"
+    "奖金扣着要到年底才发",
+    "离职员工的工资未在法定期限内结清",
+    "经济补偿金计算未包含伙食和交通补贴"
    ],
    "docs": [
     "Payroll records",
@@ -2018,7 +2099,9 @@
     "probation",
     "medical insurance",
     "work injury insurance",
-    "coverage"
+    "coverage",
+    "housing provident fund",
+    "endowment insurance"
    ],
    "keywords_zh": [
     "社保",
@@ -2032,7 +2115,8 @@
     "试用期",
     "医疗保险",
     "工伤保险",
-    "参保"
+    "参保",
+    "住房公积金"
    ],
    "examples_en": [
     "Only 40% of workers are enrolled in social insurance",
@@ -2041,7 +2125,10 @@
     "Pension deducted from wages but not paid to the bureau for four months",
     "Only 40 percent of workers have social insurance",
     "Probation workers not insured",
-    "Work injury insurance missing"
+    "Work injury insurance missing",
+    "Not all employees were enrolled in all five types of social insurance",
+    "The facility did not contribute to the housing provident fund for its employees",
+    "Social insurance contributions were based on the minimum wage instead of actual earnings"
    ],
    "examples_zh": [
     "只有四成工人买了社保",
@@ -2050,7 +2137,10 @@
     "工资里扣了养老保险但四个月没交给社保局",
     "只有四成员工买了社保",
     "试用期不买社保",
-    "没有工伤保险"
+    "没有工伤保险",
+    "工厂未为全部员工缴纳五项社会保险",
+    "工厂未为员工缴存住房公积金",
+    "社保缴费基数低于员工实际工资"
    ],
    "docs": [
     "Social insurance payment receipts",
@@ -2337,7 +2427,11 @@
     "gender restriction",
     "pregnancy test",
     "hometown",
-    "hiring"
+    "hiring",
+    "disabled workers",
+    "disabled persons",
+    "persons with disabilities",
+    "disability employment"
    ],
    "keywords_zh": [
     "歧视",
@@ -2352,7 +2446,10 @@
     "性别限制",
     "孕检",
     "籍贯",
-    "录用"
+    "录用",
+    "残疾人",
+    "残保金",
+    "残疾人就业保障金"
    ],
    "examples_en": [
     "Job ad says female only, aged 18 to 30",
@@ -2361,7 +2458,10 @@
     "Uyghur workers are not offered team leader positions",
     "Job ad says women under 35 only",
     "Pregnancy test in pre-employment medical",
-    "Workers from certain provinces not hired"
+    "Workers from certain provinces not hired",
+    "The facility does not employ the legally required share of disabled workers and does not pay the disability employment fund",
+    "No persons with disabilities were employed during the assessment period, against the legal quota",
+    "Recruitment notices limited security guard jobs to men aged 25 to 40"
    ],
    "examples_zh": [
     "招聘广告写只招18到30岁女性",
@@ -2370,7 +2470,9 @@
     "少数民族工人不能当组长",
     "招聘广告写只要35岁以下女性",
     "入职体检有孕检",
-    "某些省份的人不招"
+    "某些省份的人不招",
+    "工厂残疾人就业人数未达到法定比例，也未缴纳残疾人就业保障金",
+    "评估期内未安排残疾人就业"
    ],
    "docs": [
     "Recruitment advertisements",
@@ -2475,7 +2577,9 @@
     "Supervisors' relatives are never disciplined",
     "Workers fined 50 yuan for being late",
     "Supervisors deduct pay for quality defects",
-    "No written disciplinary procedure"
+    "No written disciplinary procedure",
+    "Disciplinary actions were not recorded in the workers' personnel files",
+    "The disciplinary procedure does not let workers defend themselves before a sanction"
    ],
    "examples_zh": [
     "处分记录上没有工人签字",
@@ -2484,7 +2588,9 @@
     "主管的亲戚犯错从来不处理",
     "迟到罚50块",
     "品质问题组长直接扣钱",
-    "没有书面的奖惩制度"
+    "没有书面的奖惩制度",
+    "纪律处分未记录在员工档案中",
+    "纪律程序没有给员工申辩的机会"
    ],
    "docs": [
     "Disciplinary procedure",
@@ -2576,13 +2682,15 @@
     "Disabled worker's request for an adjusted workstation ignored for three months",
     "No assessment records for disabled workers",
     "Wheelchair user cannot reach the canteen on the second floor",
-    "No review of whether accommodations actually work"
+    "No review of whether accommodations actually work",
+    "No special arrangements or accommodation are provided for workers with physical disabilities"
    ],
    "examples_zh": [
     "残疾工人申请调整工位三个月没人理",
     "残疾员工没有任何评估记录",
     "坐轮椅的工人上不了二楼食堂",
-    "便利措施有没有效果从来没评估"
+    "便利措施有没有效果从来没评估",
+    "工厂没有为残疾员工提供无障碍设施或特别安排"
    ],
    "docs": [
     "Disability assessment records",
@@ -2650,7 +2758,11 @@
     "union membership",
     "worker committee",
     "workers congress",
-    "union chair"
+    "union chair",
+    "union",
+    "ilo standards",
+    "bipartite",
+    "workers committee"
    ],
    "keywords_zh": [
     "工会",
@@ -2661,7 +2773,8 @@
     "员工委员会",
     "职代会",
     "员工代表",
-    "工会主席"
+    "工会主席",
+    "职工代表"
    ],
    "examples_en": [
     "Union chairman was appointed by the HR manager",
@@ -2670,7 +2783,11 @@
     "Union membership is compulsory and fees auto-deducted",
     "Union chairman is the HR manager",
     "No elections, members appointed by management",
-    "Workers do not know who their representatives are"
+    "Workers do not know who their representatives are",
+    "Workers were not free to form a trade union of their choosing, as all unions must join the national federation",
+    "The facility complies with national law but not with ILO standards on freedom of association",
+    "There is no union or elected worker representative at the facility",
+    "The bipartite cooperation body required by law has not been set up"
    ],
    "examples_zh": [
     "工会主席是人事经理指定的",
@@ -2679,7 +2796,10 @@
     "强制入会，会费直接从工资扣",
     "工会主席是人事经理",
     "没有选举，成员是管理层指定的",
-    "工人不知道谁是员工代表"
+    "工人不知道谁是员工代表",
+    "员工不能自由组建自己选择的工会，工会须隶属全国总工会",
+    "工厂未成立工会，也没有民主选举的员工代表",
+    "未按法律规定成立劳资协商机构"
    ],
    "docs": [
     "Union election records",
@@ -2765,13 +2885,17 @@
     "Production manager sits on the worker committee",
     "Company pays the union chairman's salary and expenses",
     "Management approves union meeting agendas",
-    "Minutes show managers chair worker representative meetings"
+    "Minutes show managers chair worker representative meetings",
+    "Worker committee members were appointed by management rather than democratically elected",
+    "Labour-management meetings were not held regularly and had only one worker representative"
    ],
    "examples_zh": [
     "生产经理是员工委员会成员",
     "公司出工会主席的工资和经费",
     "工会开会议程要管理层审批",
-    "会议记录显示工人代表会是经理主持的"
+    "会议记录显示工人代表会是经理主持的",
+    "员工委员会成员由管理层指定，未经民主选举",
+    "劳资会议未定期召开，只有一名员工代表"
    ],
    "docs": [
     "Union meeting minutes",
@@ -3654,7 +3778,12 @@
     "government submission",
     "registry",
     "violation notice",
-    "building permit"
+    "building permit",
+    "occupancy permit",
+    "usage permit",
+    "construction completion",
+    "fire protection acceptance",
+    "building certificate"
    ],
    "keywords_zh": [
     "许可证",
@@ -3666,19 +3795,28 @@
     "备案",
     "整改通知",
     "建筑工程许可",
-    "证书"
+    "证书",
+    "竣工验收",
+    "建设工程规划许可"
    ],
    "examples_en": [
     "Fire acceptance certificate for the new warehouse building is not available",
     "Occupational disease hazard declaration was not filed with the local health bureau",
     "The pressure vessel use registration expired last March",
-    "No register of H&S permits with expiry dates is kept"
+    "No register of H&S permits with expiry dates is kept",
+    "The building has no occupancy or usage permit from the authority",
+    "The construction completion acceptance report for the building was not available",
+    "The approval of the building construction plan was not obtained for the new sheds",
+    "The fire protection acceptance certificate was not provided for review"
    ],
    "examples_zh": [
     "新仓库没有消防验收合格证明",
     "职业病危害项目没有向卫健委申报",
     "压力容器使用登记证去年三月就过期了",
-    "厂里没有安全许可证照清单，也不知道哪些快到期"
+    "厂里没有安全许可证照清单，也不知道哪些快到期",
+    "厂房未取得建设工程竣工验收报告",
+    "厂房未取得消防验收合格证明",
+    "新建车间未办理规划和施工许可"
    ],
    "docs": [
     "H&S permit and license registry",
@@ -3712,7 +3850,10 @@
     "pressure vessel",
     "elevator",
     "operator certificate",
-    "annual inspection"
+    "annual inspection",
+    "safety officer",
+    "chemical officer",
+    "qualification certificate"
    ],
    "keywords_zh": [
     "特种作业证",
@@ -3730,7 +3871,8 @@
     "锅炉",
     "压力容器",
     "电梯",
-    "年检"
+    "年检",
+    "安全管理人员证书"
    ],
    "examples_en": [
     "Two electricians do not hold valid electrical operator licenses",
@@ -3739,7 +3881,10 @@
     "Clinic nurse's practising license is not registered to this site",
     "Forklift driver has no licence",
     "Boiler inspection expired last year",
-    "Crane not registered"
+    "Crane not registered",
+    "Food service workers did not have valid health certificates",
+    "The facility has no certified chemical safety officer as required by law",
+    "The person in charge of work safety does not hold the safety management qualification certificate"
    ],
    "examples_zh": [
     "两个电工没有电工操作证",
@@ -3748,7 +3893,9 @@
     "医务室护士执业证没有注册在本厂",
     "叉车司机没有证",
     "锅炉年检去年就过期了",
-    "行车没登记"
+    "行车没登记",
+    "食堂员工未持有效健康证",
+    "安全生产负责人未取得安全生产知识和管理能力考核合格证"
    ],
    "docs": [
     "Special operator certificates",
@@ -4052,7 +4199,13 @@
     "solvent",
     "explosion-proof",
     "vapor",
-    "open flame"
+    "open flame",
+    "against the wall",
+    "against walls",
+    "stacked",
+    "gap between",
+    "combustible",
+    "diesel"
    ],
    "keywords_zh": [
     "易燃",
@@ -4064,19 +4217,28 @@
     "溶剂",
     "防爆",
     "油气",
-    "明火"
+    "明火",
+    "靠墙堆放",
+    "墙距",
+    "可燃"
    ],
    "examples_en": [
     "Workers smoking next to the solvent storage room",
     "Thinner drums stored in the production area without ventilation",
     "Welding done in the warehouse without a hot work permit",
-    "Non explosion-proof lights in the paint mixing room"
+    "Non explosion-proof lights in the paint mixing room",
+    "Materials in the warehouse were stacked against the walls and pillars with no clearance",
+    "The gap between stacked goods and the walls was less than the required 0.5 metre",
+    "Diesel containers were stored next to the boiler and generator without separation"
    ],
    "examples_zh": [
     "有人在溶剂仓旁边抽烟",
     "天那水桶放在车间里，没有通风",
     "在仓库里电焊没开动火证",
-    "调漆房用的不是防爆灯"
+    "调漆房用的不是防爆灯",
+    "仓库货物紧靠墙壁和柱子堆放，未留出间距",
+    "货物与墙的距离小于0.5米",
+    "柴油桶存放在锅炉房和发电机旁，未隔离"
    ],
    "docs": [
     "Hot work permits",
@@ -4101,7 +4263,14 @@
     "distribution box",
     "blocked panel",
     "grounding",
-    "electric shock"
+    "electric shock",
+    "electrical box",
+    "electric box",
+    "switch box",
+    "distribution panel",
+    "grounded",
+    "rubber mat",
+    "insulation cover"
    ],
    "keywords_zh": [
     "配电箱",
@@ -4112,19 +4281,32 @@
     "私拉乱接",
     "配电柜前堆物",
     "接地",
-    "触电"
+    "触电",
+    "电箱",
+    "电柜",
+    "绝缘垫"
    ],
    "examples_en": [
     "Distribution box door left open with live parts exposed",
     "Frayed power cord on the cutting machine",
     "Material stacked in front of the electrical panel",
-    "Temporary wiring hanging from the ceiling"
+    "Temporary wiring hanging from the ceiling",
+    "Electrical distribution panels were not fitted with inner insulation covers",
+    "Electrical boxes in the workshop were not kept closed and locked, with wiring exposed",
+    "No warning sign was posted on several electrical switch boxes",
+    "No rubber mats were provided in front of the electrical panels",
+    "Some equipment in the maintenance room is not properly grounded"
    ],
    "examples_zh": [
     "配电箱门开着，带电部分露出来",
     "裁床电源线破皮了",
     "配电柜前面堆满了货",
-    "天花板上私拉的临时电线"
+    "天花板上私拉的临时电线",
+    "配电箱未安装内部绝缘挡板",
+    "车间电箱未上锁，电线外露",
+    "配电箱上没有张贴当心触电警示标识",
+    "配电柜前未铺设绝缘胶垫",
+    "维修间部分设备未接地"
    ],
    "docs": [
     "Electrical inspection records",
@@ -4248,7 +4430,11 @@
     "safety shoes",
     "not wearing",
     "charged for PPE",
-    "wrong PPE"
+    "wrong PPE",
+    "ear plugs",
+    "masks",
+    "boots",
+    "personal protective equipment"
    ],
    "keywords_zh": [
     "劳保用品",
@@ -4266,13 +4452,19 @@
     "Workers at the chemical dipping tank wear cotton gloves instead of chemical gloves",
     "Grinding operators not wearing safety glasses",
     "Company deducts 20 yuan for replacement masks",
-    "Spray painters use dust masks instead of respirators"
+    "Spray painters use dust masks instead of respirators",
+    "Workers in the noisy area did not wear the ear plugs provided",
+    "About 10% of workers in the washing section were not wearing gloves and masks",
+    "The facility did not provide dust masks to all workers exposed to dust"
    ],
    "examples_zh": [
     "浸槽工人戴的是棉纱手套不是防化手套",
     "打磨工没戴护目镜",
     "换口罩要扣20块钱",
-    "喷漆工戴的是普通口罩不是防毒面具"
+    "喷漆工戴的是普通口罩不是防毒面具",
+    "高噪音区域的员工未佩戴发放的耳塞",
+    "洗水车间部分员工未戴手套和口罩",
+    "工厂未为接触粉尘的员工配发防尘口罩"
    ],
    "docs": [
     "PPE matrix",
@@ -4649,13 +4841,17 @@
     "Extinguisher pressure gauge in the red zone",
     "Fire hydrant cabinet blocked by finished goods",
     "Extinguishers not inspected since August",
-    "Fire hose missing from the cabinet on the third floor"
+    "Fire hose missing from the cabinet on the third floor",
+    "Firefighting equipment was not clearly marked as required",
+    "Fire extinguishers were blocked by goods and not easily accessible"
    ],
    "examples_zh": [
     "灭火器压力表在红区",
     "消火栓箱被成品挡住",
     "灭火器从八月份就没检查",
-    "三楼消防栓里没有水带"
+    "三楼消防栓里没有水带",
+    "消防器材未按要求设置明显标识",
+    "灭火器被货物遮挡，不便取用"
    ],
    "docs": [
     "Monthly extinguisher inspection records",
@@ -4791,13 +4987,17 @@
     "No ERT members on the night shift",
     "ERT list includes people who left the company",
     "ERT members cannot be identified on the floor",
-    "Factory has no emergency response team"
+    "Factory has no emergency response team",
+    "The facility has no designated team to respond to fire emergencies",
+    "The firefighting team members were not trained in rescue skills"
    ],
    "examples_zh": [
     "夜班没有应急队员",
     "应急队名单里有已经离职的人",
     "现场分不出谁是应急队员",
-    "工厂根本没有成立应急队"
+    "工厂根本没有成立应急队",
+    "工厂没有指定的义务消防队",
+    "义务消防队员未接受救援技能培训"
    ],
    "docs": [
     "ERT roster by shift",
@@ -5371,7 +5571,9 @@
     "first aider",
     "monthly check",
     "eye wash",
-    "stretcher"
+    "stretcher",
+    "first aid",
+    "first-aid"
    ],
    "keywords_zh": [
     "急救箱",
@@ -5388,13 +5590,19 @@
     "First aid kit on the 2nd floor is empty",
     "First aid box locked and the key holder is off today",
     "Expired medicine found in the first aid kit",
-    "No trained first aiders on night shift"
+    "No trained first aiders on night shift",
+    "First aid kits were not fully stocked with the required supplies",
+    "The facility has not appointed or trained enough first aiders",
+    "Inspection records of the first aid kits were not kept"
    ],
    "examples_zh": [
     "二楼急救箱是空的",
     "急救箱锁着，拿钥匙的人今天休息",
     "急救箱里的药过期了",
-    "夜班没有培训过的急救员"
+    "夜班没有培训过的急救员",
+    "急救箱药品不齐全",
+    "工厂未指定或培训足够的急救员",
+    "未保存急救箱的检查记录"
    ],
    "docs": [
     "First aid kit inventory and inspection records",
@@ -5511,7 +5719,9 @@
     "cabinet",
     "ventilation",
     "spill tray",
-    "locked"
+    "locked",
+    "chemical containers",
+    "chemicals"
    ],
    "keywords_zh": [
     "化学品清单",
@@ -5537,7 +5747,9 @@
     "Acids and alkalis stored together in the warehouse",
     "No secondary containment under the solvent drums",
     "Chemical store is unlocked and anyone can walk in",
-    "Flammable liquids kept next to the electrical panel"
+    "Flammable liquids kept next to the electrical panel",
+    "Chemical containers in the workshop had no safety labels",
+    "Diesel drums for the generator were stored without secondary containment"
    ],
    "examples_zh": [
     "化学品清单和现场不一致",
@@ -5548,7 +5760,9 @@
     "溶剂桶下面没有防泄漏托盘",
     "化学品仓没上锁谁都能进",
     "易燃液体放在配电箱旁边",
-    "危化品仓没有通风"
+    "危化品仓没有通风",
+    "车间化学品容器没有安全标签",
+    "发电机用柴油桶未设置二次防泄漏容器"
    ],
    "docs": [
     "Chemical inventory",
@@ -5592,7 +5806,12 @@
     "secondary containment",
     "chemical storage",
     "spill",
-    "drip tray"
+    "drip tray",
+    "not labelled",
+    "not labeled",
+    "no label",
+    "safety label",
+    "labels"
    ],
    "keywords_zh": [
     "SDS",
@@ -5615,7 +5834,10 @@
     "泄漏",
     "托盘",
     "中文SDS",
-    "过期SDS"
+    "过期SDS",
+    "没有标签",
+    "安全标签",
+    "未贴标签"
    ],
    "examples_en": [
     "SDS only in English, workers cannot read them",
@@ -5630,7 +5852,10 @@
     "Chemical drums stored with no spill tray",
     "SDS only in English",
     "SDS older than five years",
-    "Decanted chemicals unlabelled"
+    "Decanted chemicals unlabelled",
+    "Glue and dyeing agents used on site were not labelled",
+    "Oil containers in the repair room had no content label",
+    "Chemicals were not labelled in the local language"
    ],
    "examples_zh": [
     "SDS只有英文，工人看不懂",
@@ -5645,7 +5870,10 @@
     "化学品桶没放托盘",
     "SDS只有英文版",
     "SDS是五年前的",
-    "分装的化学品没标签"
+    "分装的化学品没标签",
+    "现场使用的胶水和染料没有标签",
+    "维修间的机油桶没有标识内容",
+    "化学品标签不是当地语言"
    ],
    "docs": [
     "SDS file",
@@ -5864,7 +6092,9 @@
     "Re-examination cost deducted from worker's wage",
     "Grinding workers never had occupational health checks",
     "No exit medicals for workers leaving noisy jobs",
-    "Health check results not given to workers"
+    "Health check results not given to workers",
+    "Workers exposed to noise did not receive pre-employment, periodic and exit occupational health examinations",
+    "An occupational disease hazard assessment has not been carried out in the past three years"
    ],
    "examples_zh": [
     "接触噪音的工人没做听力检查",
@@ -5876,7 +6106,9 @@
     "复查费从工资里扣",
     "打磨工从没做过职业体检",
     "噪声岗位离职没做离岗体检",
-    "体检结果没告诉工人"
+    "体检结果没告诉工人",
+    "接触噪声的员工未进行岗前、在岗和离岗职业健康检查",
+    "近三年未开展职业病危害现状评价"
    ],
    "docs": [
     "Occupational health exam records",
@@ -6066,13 +6298,17 @@
     "Belt guard removed from the compressor",
     "Press light curtain bypassed with tape",
     "Sewing machines missing needle guards and pulley covers",
-    "Cutting machine interlock disabled to speed up production"
+    "Cutting machine interlock disabled to speed up production",
+    "The air compressor was not fenced off",
+    "Safety warning signs were missing on two new cutting machines"
    ],
    "examples_zh": [
     "空压机皮带防护罩拆掉了",
     "冲床光栅被胶布短接",
     "缝纫机没有护针和皮带轮罩",
-    "为了赶产量把裁床联锁拆了"
+    "为了赶产量把裁床联锁拆了",
+    "空压机周围未设置防护栏",
+    "两台新裁床上没有安全警示标识"
    ],
    "docs": [
     "Machine safeguard inspection records",
@@ -6453,7 +6689,9 @@
     "food license",
     "flies",
     "refrigerator",
-    "food sample"
+    "food sample",
+    "food service",
+    "food preparation"
    ],
    "keywords_zh": [
     "食堂",
@@ -6465,19 +6703,26 @@
     "食品经营许可证",
     "苍蝇",
     "冰箱",
-    "留样"
+    "留样",
+    "厨工"
    ],
    "examples_en": [
     "Raw meat and cooked food stored together in the fridge",
     "Kitchen staff not wearing hair nets or gloves",
     "Expired cooking oil found in the store",
-    "Canteen food business license expired"
+    "Canteen food business license expired",
+    "The canteen seats only a small part of the workforce",
+    "Food service workers did not have annual health examinations",
+    "Insect killers in the food preparation area were not working"
    ],
    "examples_zh": [
     "冰箱里生肉和熟食放在一起",
     "厨房员工没戴帽子手套",
     "仓库里有过期的食用油",
-    "食堂的食品经营许可证过期了"
+    "食堂的食品经营许可证过期了",
+    "食堂座位远不能满足员工就餐需要",
+    "食堂员工未进行年度健康检查",
+    "备餐区的灭蝇灯损坏"
    ],
    "docs": [
     "Food business license",
@@ -6546,7 +6791,8 @@
     "not updated",
     "incomplete scope",
     "young workers",
-    "contractors"
+    "contractors",
+    "risk analysis"
    ],
    "keywords_zh": [
     "风险评估",
@@ -6563,13 +6809,18 @@
     "Risk assessment does not cover the dormitory and canteen",
     "No risk assessment after new chemicals were introduced",
     "Risk assessment ignores earthquake and workplace violence",
-    "Risk levels not ranked"
+    "Risk levels not ranked",
+    "The occupational health and safety risk assessment covers production processes only, not maintenance or office work",
+    "The risk assessment did not include young workers and pregnant workers",
+    "The dyeing building was left out of the current risk analysis"
    ],
    "examples_zh": [
     "风险评估没有包括宿舍和食堂",
     "引进新化学品后没有重新评估",
     "风险评估没考虑地震和工作场所暴力",
-    "风险没有分级"
+    "风险没有分级",
+    "职业健康安全风险评估只覆盖生产工序，未包括维修和办公区域",
+    "风险评估未包括未成年工和孕妇等特殊群体"
    ],
    "docs": [
     "Risk assessment reports",
@@ -6593,7 +6844,12 @@
     "EHS manager",
     "organization chart",
     "appointment letter",
-    "emergency roles"
+    "emergency roles",
+    "osh committee",
+    "safety committee",
+    "ohs committee",
+    "osh officer",
+    "safety officer"
    ],
    "keywords_zh": [
     "职责",
@@ -6602,17 +6858,26 @@
     "安全主任",
     "组织架构",
     "任命书",
-    "应急职责"
+    "应急职责",
+    "安全委员会",
+    "安全生产委员会",
+    "安全管理人员"
    ],
    "examples_en": [
     "No appointed senior manager responsible for H&S",
     "Safety officer's responsibilities are not documented",
-    "Emergency roles not defined"
+    "Emergency roles not defined",
+    "The OSH committee members were not updated after the secretary resigned",
+    "The OSH committee has no elected worker members",
+    "The facility does not employ the number of qualified OSH officers required by law"
    ],
    "examples_zh": [
     "没有任命负责安全的高层",
     "安全员职责没有书面规定",
-    "应急职责没有明确"
+    "应急职责没有明确",
+    "安全委员会秘书离职后未更新成员",
+    "安全委员会没有员工选举产生的代表",
+    "专职安全管理人员人数和资质不符合法律要求"
    ],
    "docs": [
     "Appointment letters",
@@ -6740,13 +7005,17 @@
     "New workers start on the line without safety training",
     "Training records signed but workers say they never attended",
     "ERT had no training this year",
-    "Training only in Mandarin; minority workers don't understand"
+    "Training only in Mandarin; minority workers don't understand",
+    "The legally required OSH training was not given to the director and managers",
+    "Valid occupational safety training certificates were not available for review"
    ],
    "examples_zh": [
     "新员工没培训就上线了",
     "培训记录签了名，工人说没参加过",
     "应急队今年没有培训",
-    "培训只讲普通话，少数民族工人听不懂"
+    "培训只讲普通话，少数民族工人听不懂",
+    "厂长和管理人员未参加法定的安全生产培训",
+    "未能提供有效的职业安全培训证书"
    ],
    "docs": [
     "Training plan",
@@ -6812,7 +7081,9 @@
     "emergency number",
     "hazard label",
     "signage missing",
-    "ERT list posted"
+    "ERT list posted",
+    "warning signs",
+    "signage"
    ],
    "keywords_zh": [
     "警示标识",
@@ -6820,17 +7091,26 @@
     "应急电话",
     "危害标签",
     "标识缺失",
-    "应急队名单张贴"
+    "应急队名单张贴",
+    "警示牌",
+    "告知卡"
    ],
    "examples_en": [
     "No PPE requirement signs at the chemical area",
     "Emergency phone numbers not posted",
-    "Noise area has no hearing protection sign"
+    "Noise area has no hearing protection sign",
+    "No warning signs about wearing masks or gloves were posted in the workshop",
+    "Occupational hazard warning signs were not posted where noise, dust and chemicals are present",
+    "No slippery floor warning was posted on wet surfaces",
+    "Warning signs on machinery were not in the workers' language"
    ],
    "examples_zh": [
     "化学品区没有劳保佩戴标识",
     "没有张贴应急电话",
-    "噪音区没有戴耳塞的标识"
+    "噪音区没有戴耳塞的标识",
+    "车间未张贴佩戴口罩和手套的警示标识",
+    "存在噪声、粉尘和化学品的岗位未设置职业病危害警示标识",
+    "湿滑地面没有防滑警示"
    ],
    "docs": [
     "Signage inspection"

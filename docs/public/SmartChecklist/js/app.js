@@ -1,7 +1,7 @@
-import * as S from './store.js?v=4'
-import { buildIndex, serializeIndex, restoreIndex, place, needsReview, suggestSeverity, missingQuantity, addExample } from './match.js?v=4'
-import { extract, QUICK_LABELS } from './extract.js?v=4'
-import { buildReport, toCSV } from './report.js?v=4'
+import * as S from './store.js?v=6'
+import { buildIndex, serializeIndex, restoreIndex, place, needsReview, suggestSeverity, missingQuantity, addExample } from './match.js?v=6'
+import { extract, QUICK_LABELS } from './extract.js?v=6'
+import { buildReport, toCSV } from './report.js?v=6'
 
 const $ = s => document.querySelector(s)
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
@@ -18,6 +18,8 @@ const I18N = {
     pvSkipped: '已跳过 {n} 句寒暄或网页文字。', pvHint: '请检查每一条：取消勾选不是发现的内容，必要时修改文字或条款。',
     rQuestion: '没有回答的问题', rPositive: '听起来是符合的，若属于发现请勾选', rVague: '与清单条款都不太相关',
     unsure: '不确定，请选择条款', join: '⤒ 与上一条合并', outside: '标签之外', lblUnknown: '标签未识别', insLabel: '插入标签：',
+    asrHint: '识别不准？请选定语音语言（不要用自动），并试试 Small。Large 需要带显卡的电脑（约 600 MB，只下载一次）。',
+    silent: '没有听到说话声。请检查麦克风，靠近一点再说。', quiet: '录音音量很低，文字可能不准：请把手机拿近一些。',
     srcTag: { interview: '访谈', document: '文件', online: '网络评价（未核实）', observation: '现场' } },
 }
 const SRC_EN = { interview: 'Interview', document: 'Document', online: 'Online review (unverified)', observation: 'Observation' }
@@ -33,7 +35,7 @@ function applyI18n() {
 }
 
 // ---------- worker bridge ----------
-const worker = new Worker(new URL('./worker.js?v=2', import.meta.url), { type: 'module' })
+const worker = new Worker(new URL('./worker.js?v=4', import.meta.url), { type: 'module' })
 let seq = 0; const waiting = new Map()
 worker.onmessage = ({ data }) => {
   if (data.type === 'progress') { showProgress(data.task, data.pct); return }
@@ -62,8 +64,16 @@ const itemLabel = it => `${it.id} · ${uiLang === 'zh' ? it.title_zh : it.title_
 async function init() {
   try { uiLang = localStorage.getItem('sc-lang') || (navigator.language.startsWith('zh') ? 'zh' : 'en') } catch {}
   $('#uiLang').value = uiLang; applyI18n()
+  // Speech settings are remembered. "Auto" guesses the language from the first seconds and often guesses
+  // wrong on short or mixed Chinese/English clips, so the first default follows the interface language.
+  try {
+    $('#asrLang').value = localStorage.getItem('sc-asr-lang') || (uiLang === 'zh' ? 'chinese' : 'auto')
+    $('#asrSize').value = localStorage.getItem('sc-asr-size') || 'base'
+  } catch {}
+  $('#asrLang').onchange = e => { try { localStorage.setItem('sc-asr-lang', e.target.value) } catch {} }
+  $('#asrSize').onchange = e => { try { localStorage.setItem('sc-asr-size', e.target.value) } catch {} }
   status('Loading checklist…')
-  data = await (await fetch('data/checklist.json')).json()
+  data = await (await fetch('data/checklist.json', { cache: 'no-cache' })).json()
   fillLists()
   await loadAudits()
   status(L('prep', 'Preparing the matching model…'))
@@ -111,9 +121,9 @@ function insertLabel(l) {
 // Index vectors built ahead of time (tests/build_index.mjs) so the first start is instant.
 async function loadPrebuilt() {
   try {
-    const meta = await (await fetch('data/index.json')).json()
+    const meta = await (await fetch('data/index.json', { cache: 'no-cache' })).json()
     if (meta.version !== data.version) return null
-    const flat = new Float32Array(await (await fetch('data/index.bin')).arrayBuffer())
+    const flat = new Float32Array(await (await fetch('data/index.bin', { cache: 'no-cache' })).arrayBuffer())
     return restoreIndex(data.items, { owner: meta.owner, dim: meta.dim, flat })
   } catch { return null }
 }
@@ -136,7 +146,8 @@ let rec = null, chunks = []
 $('#mic').onclick = async () => {
   if (rec) { rec.stop(); return }
   try {
-    const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+    // mono, with the browser's own noise suppression, echo cancellation and level control switched on
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, noiseSuppression: true, echoCancellation: true, autoGainControl: true } })
     chunks = []
     rec = new MediaRecorder(stream)
     rec.ondataavailable = e => chunks.push(e.data)
@@ -154,14 +165,44 @@ async function transcribe(blob) {
   status(L('transcribing', 'Transcribing on this device…'))
   const ctx = new AudioContext({ sampleRate: 16000 })
   const buf = await ctx.decodeAudioData(await blob.arrayBuffer()); ctx.close()
-  const audio = buf.getChannelData(0).slice()
+  const { audio, peak } = prepAudio(buf.getChannelData(0))
+  if (!audio) { status(L('silent', 'No speech heard. Check the microphone and speak closer to it.')); return }
   const t0 = performance.now()
   try {
-    const text = await call('asr', { audio, language: $('#asrLang').value, size: $('#asrSize').value }, [audio.buffer])
+    let text = await call('asr', { audio, language: $('#asrLang').value, size: $('#asrSize').value }, [audio.buffer])
+    text = dropHallucinations(text)
+    if (!text) { status(L('silent', 'No speech heard. Check the microphone and speak closer to it.')); return }
     const box = $('#note'); box.value = (box.value ? box.value.trim() + '\n' : '') + text
     box.dataset.transcript = (box.dataset.transcript ? box.dataset.transcript + '\n' : '') + text
-    status(`${L('transcribed', 'Transcribed')} (${((performance.now() - t0) / 1000).toFixed(1)} s). ${L('check', 'Check the text, then place it.')}`)
+    status(`${L('transcribed', 'Transcribed')} (${((performance.now() - t0) / 1000).toFixed(1)} s). ${L('check', 'Check the text, then place it.')}` +
+      (peak < 0.05 ? ' ' + L('quiet', 'The recording was very quiet, so the text may be wrong: hold the phone closer.') : ''))
   } catch (e) { status('Speech recognition failed: ' + e.message) }
+}
+
+// Cut silence at both ends (Whisper invents text such as "Thank you." or "谢谢观看" on silence) and
+// raise quiet recordings to a normal level. Returns { audio: null } when nothing louder than the noise floor was heard.
+function prepAudio(raw) {
+  const N = raw.length, win = 1600   // 0.1 s frames at 16 kHz
+  let peak = 0
+  for (let i = 0; i < N; i++) { const a = Math.abs(raw[i]); if (a > peak) peak = a }
+  if (peak < 0.003) return { audio: null, peak }
+  const rms = []
+  for (let i = 0; i < N; i += win) { let s = 0; const e = Math.min(N, i + win); for (let j = i; j < e; j++) s += raw[j] * raw[j]; rms.push(Math.sqrt(s / (e - i))) }
+  const sorted = [...rms].sort((a, b) => a - b), floor = sorted[Math.floor(sorted.length * 0.1)] || 0
+  const loud = Math.max(floor * 3, peak * 0.05)
+  let a = rms.findIndex(r => r > loud), b = rms.length - 1 - [...rms].reverse().findIndex(r => r > loud)
+  if (a < 0) return { audio: null, peak }
+  a = Math.max(0, a - 3); b = Math.min(rms.length - 1, b + 3)   // keep 0.3 s either side
+  const out = raw.slice(a * win, Math.min(N, (b + 1) * win))
+  const gain = Math.min(10, 0.9 / peak)
+  if (gain > 1.05) for (let i = 0; i < out.length; i++) out[i] *= gain
+  return { audio: out, peak }
+}
+
+// Phrases Whisper is known to produce from silence or noise; dropped when they are all there is.
+const HALLU = /^(?:thank you\.?|thanks for watching!?|please subscribe\.?|you|bye\.?|谢谢观看[。！]?|谢谢[。！]?|请不吝点赞订阅转发打赏支持明镜与点点栏目|字幕由amara\.org社区提供|字幕志愿者.*|中文字幕.*|by .*字幕.*)$/i
+function dropHallucinations(text) {
+  return String(text || '').split(/\n+/).map(s => s.trim()).filter(s => s && !HALLU.test(s)).join('\n').trim()
 }
 
 $('#photo').onchange = async e => {

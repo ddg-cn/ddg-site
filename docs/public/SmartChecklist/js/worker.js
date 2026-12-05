@@ -7,7 +7,7 @@ env.allowLocalModels = false
 env.useBrowserCache = true
 
 const EMBED_MODEL = 'Xenova/multilingual-e5-small'
-const ASR_MODELS = { base: 'onnx-community/whisper-base', small: 'onnx-community/whisper-small' }
+const ASR_MODELS = { base: 'onnx-community/whisper-base', small: 'onnx-community/whisper-small', turbo: 'onnx-community/whisper-large-v3-turbo' }
 
 let embedder = null, asr = null, asrName = null
 const device = ('gpu' in navigator) ? 'webgpu' : 'wasm'
@@ -26,6 +26,16 @@ async function getASR(size) {
   if (!asr || asrName !== size) {
     const id = ASR_MODELS[size] || ASR_MODELS.base
     const opts = { progress_callback: progress('asr') }
+    if (asr && asr.dispose) { try { await asr.dispose() } catch {} }
+    asr = null
+    if (size === 'turbo') {
+      // large-v3-turbo is much better at Mandarin and mixed Chinese/English, but needs a GPU (WebGPU)
+      const adapter = device === 'webgpu' ? await navigator.gpu.requestAdapter().catch(() => null) : null
+      if (!adapter) throw new Error('The Large model needs WebGPU (recent Chrome or Edge on a computer with a graphics card). Choose Small instead.')
+      asr = await pipeline('automatic-speech-recognition', id, { ...opts, device: 'webgpu', dtype: { encoder_model: 'fp16', decoder_model_merged: 'q4' } })
+      asrName = size
+      return asr
+    }
     try {
       asr = await pipeline('automatic-speech-recognition', id, { ...opts, device, dtype: device === 'webgpu' ? { encoder_model: 'fp32', decoder_model_merged: 'q4' } : 'q8' })
     } catch (e) {

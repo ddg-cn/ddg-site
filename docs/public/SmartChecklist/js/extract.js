@@ -15,13 +15,15 @@
 //   5. Each finding gets a proposed item; questions nobody answered, statements that sound compliant and
 //      text that matches no item well are kept but left unticked for the auditor.
 
-import { placeVec, needsReview } from './match.js?v=4'
+import { placeVec, needsReview } from './match.js?v=6'
 
 // Quick labels offered as buttons above the text box: [label en, label zh]. Each resolves through resolveTopic.
+// The eight topics flagged most often in SLCP verification reports (about 5,000 VRFs, Dec 2026): wages,
+// working hours, four health & safety areas (fire, permits, machines and electrical, chemicals), PPE and
+// occupational health, and worker representation. Every other topic still works when typed (TOPIC_WORDS).
 export const QUICK_LABELS = [
-  ['Forced labour', '强迫劳动'], ['Young workers', '童工'], ['Hours', '工时'], ['Wages', '工资'],
-  ['Harassment', '骚扰'], ['Union', '工会'], ['Fire', '消防'], ['Injury', '工伤'], ['Chemicals', '化学品'],
-  ['Machines', '机器'], ['Dormitory', '宿舍'], ['Environment', '环境'], ['Ethics', '商业道德'], ['Privacy', '隐私'],
+  ['Wages', '工资'], ['Hours', '工时'], ['Fire', '消防'], ['Permits', '证照'],
+  ['Machines', '机器'], ['Chemicals', '化学品'], ['PPE', '劳保'], ['Union', '工会'],
 ]
 
 // ---------- labels ----------
@@ -32,20 +34,28 @@ const TOPIC_WORDS = [
   [['A2'], 'child labour|child labor|young workers|juvenile|students|interns|apprentices|童工|未成年工|未成年|学生工|实习生|青年工人'],
   [['A3'], 'hours|working hours|work hours|overtime hours|rest|rest days|leave|holidays|工时|工作时间|加班时间|休息|休假|假期|请假'],
   [['A3', 'A4'], 'overtime|ot|加班'],
-  [['A4'], 'wages|wage|pay|salary|payroll|benefits|social insurance|deductions|bonus|工资|薪资|薪酬|薪水|待遇|福利|社保|社会保险|扣款|奖金|最低工资'],
-  [['A5'], 'harassment|discrimination|abuse|treatment|respect|骚扰|歧视|虐待|打骂|骂人|人道待遇|管理方式'],
-  [['A6'], 'union|unions|association|collective bargaining|worker committee|工会|结社|集体谈判|职工代表'],
+  [['A4'], 'wages|wage|pay|salary|payroll|benefits|social insurance|deductions|bonus|housing fund|provident fund|severance|工资|薪资|薪酬|薪水|待遇|福利|社保|社会保险|扣款|奖金|最低工资|公积金|住房公积金|经济补偿'],
+  [['A5'], 'harassment|discrimination|abuse|treatment|respect|disability|disabled|骚扰|歧视|虐待|打骂|骂人|人道待遇|管理方式|残疾人'],
+  [['A6'], 'union|unions|association|collective bargaining|worker committee|workers committee|worker representative|worker representatives|bipartite|工会|结社|集体谈判|职工代表|员工代表'],
   [['A.M', 'B.M', 'C.M', 'D.M'], 'management system|management systems|管理体系'],
   [['A.M', 'B.M'], 'grievance|grievances|complaints|suggestion box|投诉|申诉|意见箱'],
   [['B'], 'health and safety|h&s|hse|ehs|safety|安全|健康安全|职业健康安全'],
   [['B2'], 'fire|fire safety|emergency|emergencies|exits|evacuation|drills|消防|应急|疏散|逃生|安全出口|演习'],
   [['B3'], 'injury|injuries|accident|accidents|occupational disease|work injury|工伤|事故|职业病'],
-  [['B4'], 'chemicals|chemical|hygiene|industrial hygiene|noise|dust|ppe|exposure|化学品|化学|卫生|工业卫生|噪音|噪声|粉尘|劳保|劳保用品|防护用品|职业危害'],
+  [['B4'], 'hygiene|industrial hygiene|noise|dust|exposure|卫生|工业卫生|噪音|噪声|粉尘|职业危害'],
+  [['B4', 'C2'], 'chemicals|chemical|化学品|化学'],
+  // PPE use sits under B1 (B1-13/14); noise, dust and health checks under B4
+  [['B1', 'B4'], 'ppe|personal protective equipment|protective equipment|劳保|劳保用品|防护用品|个人防护|职业健康'],
   [['B5'], 'ergonomics|lifting|manual handling|standing|体力|搬运|人体工学|久站'],
-  [['B6'], 'machines|machine|machinery|guarding|guards|lockout|机器|机械|设备|防护罩|机器防护'],
+  // "machines" in reports also covers electrical panels, forklifts, boilers and special equipment (B1-02/10/12)
+  [['B6', 'B1'], 'machines|machine|machinery|equipment|机器|机械|设备|机电'],
+  [['B6'], 'guarding|guards|lockout|防护罩|机器防护'],
+  [['B1'], 'electrical|electric|electricity|电气|用电|配电'],
+  // building, fire and H&S permits and certificates (B1-01/02), environmental permits (C1), legal registers
+  [['B1', 'C1', 'B.M', 'A.M'], 'permits|permit|licences|licenses|licence|license|certificates|证照|许可证|执照|资质'],
   [['B7'], 'dorm|dorms|dormitory|dormitories|hostel|housing|accommodation|canteen|food|toilets|toilet|drinking water|sanitation|宿舍|住宿|食堂|饭堂|伙食|厕所|卫生间|饮用水|洗手间'],
   [['C'], 'environment|environmental|环境|环保'],
-  [['C1'], 'permits|permit|eia|环评|排污许可|环境许可'],
+  [['C1'], 'eia|environmental permit|environmental permits|环评|排污许可|环境许可'],
   [['C2', 'C3'], 'waste|hazardous waste|废物|废弃物|固废|危废|危险废物'],
   [['C2'], 'hazardous substances|有害物质|危险化学品'],
   [['C4'], 'air|air emissions|emissions|exhaust|废气|排放|废气排放'],
@@ -119,7 +129,8 @@ const UI_WORDS = 'was this review helpful|helpful|unhelpful|report|reply|replies
 const NOISE_LINE = [
   new RegExp(`^(?:(?:${UI_WORDS})\\b|(?:${UI_WORDS})|[\\s\\d()（）:：·|/.,，?？-])+$`, 'i'),
   /\b(former|current) (employee|contractor|intern)\b/i,
-  /(在职员工|离职员工|前员工|现员工)/,
+  // review-site tags such as "离职员工 · 普工"; short lines only, and not the 现员工 inside 发现员工 / 体现员工
+  /^[^。！？!?]{0,24}(?:在职员工|离职员工|前员工|(?<![发出体实])现员工)[^。！？!?]{0,24}$/,
   /^[\s★☆✩✭⭐\d./\-年月日:：,，()（）]*$/,
 ]
 const NOISE_INLINE = [/[★☆✩✭⭐]+/g, /\b\d{4}[-/.]\d{1,2}[-/.]\d{1,2}\b/g, /\d{4}年\d{1,2}月\d{1,2}日?/g, /\b(rating|评分)\s*[:：]?\s*\d(\.\d)?\b/gi]
@@ -173,8 +184,25 @@ function clauses(sent) {
     .split(/[，,](?!\d{3}\b)\s*|\s*(?:、?(?=但是|不过|而且|并且|另外|此外|同时还?|还有))|;\s*|\s+(?=(?:and|but|while|plus|whereas)\s+(?:the|a|an|two|three|four|five|\d+|some|most|many|no|all|workers?|staff|there|they|we|it|its|management|supervisors?|overtime|wages?|payroll|records?)\b)/i)
     .map(s => (s || '').trim().replace(/^(?:and|but|while|plus|whereas|但是|不过|而且|并且|另外|此外|同时还?|还有)[\s,，]*/i, '').trim())
     .filter(Boolean)
+  // Written reports open with how the evidence was gathered: "Based on document review, it was noted that …",
+  // "经文件审核和管理层访谈，发现…". That opening is not a finding of its own, so it stays with the clause after it.
+  // The same goes for verdict words ("The response is inaccurate because", "Filled in error") and for a clause
+  // that ends in "that" / "because". An opener can itself be a list ("During document review, management,
+  // workers interview"), so it keeps absorbing the next clause until it says something.
+  for (let i = 0; i < parts.length - 1; ) {
+    if (opener(parts[i])) parts.splice(i, 2, parts[i] + (isZh(parts[i]) ? '，' : ', ') + parts[i + 1])
+    else i++
+  }
   return parts.length ? parts : [body]
 }
+const opener = s => OPENER_EN.test(s) || OPENER_ZH.test(s) || VERDICT.test(s) || /\b(?:that|because|as follows)\s*:?$/i.test(s) ||
+  (EVIDENCE_ONLY.test(s) && !FINDING_WORD.test(s))
+const FINDING_WORD = /\b(?:not|no|without|never|failed|exceed\w*|expired|missing|lack\w*|insufficient|only)\b|没有|未|无|不/i
+const OPENER_EN = /^(?:based on|base on|per|as per|through|during|according to|upon|from|via|by|as verified through)\b(?!.*\b(?:not|no|without|never|failed|exceed\w*|expired|missing|lack\w*|noted|found|observed|saw|showed|revealed|is|are|was|were|had|has)\b).{0,120}$/i
+// a clause made only of evidence sources: "management", "workers interview", "floor visits"
+const EVIDENCE_ONLY = /^(?:and\s+)?(?:the\s+)?(?:documents?|documentation|records?|site|onsite|on-site|facility|factory|floor|management|workers?'?|employees?'?|hr|personnel|time|payroll)?\s*(?:reviews?|interviews?|observations?|tours?|walk-?throughs?|visits?|confirmation|declaration|inspection)?(?:\s+(?:and|&)\s+[\w' ]{0,40})?$/i
+const VERDICT = /^(?:(?:the\s+)?(?:facility|factory)(?:'s)?\s+(?:original\s+)?(?:response|answer)|(?:the\s+)?(?:response|answer)|filled in error|input error|updated during verification|misunderstanding|mistake|the (?:facility|factory) selected incorrectly)\b[^,]{0,40}$/i
+const OPENER_ZH = /^(?:经|通过|根据|依据|在)?[^，。]{0,24}(?:审核|审查|查看|检查|访谈|巡查|观察|核查|面谈|走访)(?:中|时|后)?(?:发现|得知|确认)?$/
 
 // ---------- step 1+2: lines -> units ----------
 const LABEL_RE = /^\s*(?:#([^\s#:：，,。]{1,30})\s*[:：]?|[【\[]([^【】\[\]]{1,30})[】\]]\s*[:：]?|([A-Za-z][A-Za-z0-9 &/'.-]{0,30}?|[一-鿿][一-鿿0-9A-Za-z]{0,9}|[A-EX](?:\d|\.?M)?(?:-\d{2})?)\s*[:：])\s*/
